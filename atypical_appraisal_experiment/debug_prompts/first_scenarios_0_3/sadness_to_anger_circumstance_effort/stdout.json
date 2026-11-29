@@ -1,0 +1,53 @@
+{
+  "id": "sample_0003__to_anger",
+  "source_sampleid": "sample_0003",
+  "source_emotion": "sadness",
+  "emotion": "anger",
+  "seed_event": "My Gran passed away.",
+  "scenario": "The person’s Gran passed away following a decline in health. Throughout this period, the person frequently looked over Gran's medical records, revisited discussions with doctors, and reviewed what might have been overlooked. They had some general understanding of Gran’s condition but were questioning the specific factors and timing of lapses in her care. Gran’s health deteriorated despite efforts by medical professionals and family members to arrange treatments and support. Her worsening condition was linked to inadequate monitoring and delays in timely medical intervention that could potentially have been addressed earlier. In the days following her passing, the person spent significant time sorting through Gran’s belongings, managing phone calls from relatives, and organizing the logistics of her funeral.",
+  "appraisals": {
+    "attention": {
+      "value": 2,
+      "scenario_expansion": "The person kept glancing at Gran's medical records and timelines, revisiting conversations with doctors and evaluating what had been overlooked.",
+      "appraisal_expansion": "The person found it difficult to disengage from these details, feeling drawn to repeatedly examine how things had unfolded."
+    },
+    "certainty": {
+      "value": 2,
+      "scenario_expansion": "The person had a general understanding of Gran’s condition but was left questioning exactly when and why critical lapses had occurred in her care.",
+      "appraisal_expansion": "The person had a foggy sense of the overall situation, yet lingering gaps in specific explanations left parts of the story feeling incomplete."
+    },
+    "effort": {
+      "value": 3,
+      "scenario_expansion": "The person spent days sorting through Gran's belongings, fielding phone calls from relatives, and preparing for the logistics of the funeral.",
+      "appraisal_expansion": "The person experienced the demands as mentally and physically exhausting, requiring constant focus and energy to manage."
+    },
+    "pleasantness": {
+      "value": 0,
+      "appraisal_expansion": "The person felt that the event was deeply upsetting and devoid of any positive aspects or relief."
+    },
+    "responsibility_control": {
+      "value": 0,
+      "scenario_expansion": "Gran's health deteriorated despite the best efforts of medical professionals and family members to arrange treatments and care.",
+      "appraisal_expansion": "The person saw the outcome as beyond their ability to influence or steer, with decisions and circumstances largely out of their hands."
+    },
+    "circumstance": {
+      "value": 0,
+      "scenario_expansion": "Gran's condition worsened due to inadequate monitoring and gaps in timely medical intervention that could have been addressed earlier.",
+      "appraisal_expansion": "The person felt that different actions or more attentive care could have significantly altered the progression of events leading to Gran's death."
+    }
+  },
+  "original_appraisal_values": {
+    "attention": 2,
+    "certainty": 2,
+    "effort": 2,
+    "pleasantness": 0,
+    "responsibility_control": 0,
+    "circumstance": 3
+  },
+  "converted_appraisal_values": {
+    "effort": 3,
+    "circumstance": 0
+  },
+  "source_file": "/home/jiawen/AppraisalBench_6dim/atypical_appraisal_framing/2d/seed/sadness_to_anger_circumstance_effort.jsonl",
+  "model": "gpt-4o"
+}

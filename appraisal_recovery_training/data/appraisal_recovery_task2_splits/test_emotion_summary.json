@@ -1,0 +1,16 @@
+{
+  "name": "atypical",
+  "source_split": "appraisal_recovery_training/data/appraisal_recovery_task2_splits/test_unfiltered.jsonl",
+  "source_scenarios": "atypical/dialog/combined_scenarios.jsonl",
+  "source_dialogs": "atypical/dialog/dialogs.jsonl",
+  "num_split_rows": 273,
+  "num_unique_scenarios": 183,
+  "num_scenarios_written": 183,
+  "num_dialogs_written": 183,
+  "missing_scenarios": 0,
+  "missing_dialogs": 0,
+  "outputs": {
+    "scenarios": "appraisal_recovery_training/data/appraisal_recovery_task2_splits/test_emotion_scenarios.jsonl",
+    "dialogs": "appraisal_recovery_training/data/appraisal_recovery_task2_splits/test_emotion_dialogs.jsonl"
+  }
+}

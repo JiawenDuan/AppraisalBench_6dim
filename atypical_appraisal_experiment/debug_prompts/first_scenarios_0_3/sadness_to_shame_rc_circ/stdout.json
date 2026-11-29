@@ -1,0 +1,53 @@
+{
+  "id": "sample_0003__to_shame",
+  "source_sampleid": "sample_0003",
+  "source_emotion": "sadness",
+  "emotion": "shame",
+  "seed_event": "My Gran passed away.",
+  "scenario": "The person's Gran had been in declining health for several months, and the doctors had explained that her condition was untreatable. Gran passed away recently. The person replayed their last conversation with her, trying to recall any signs they might have missed or actions they could have taken differently. Earlier in the week, there had been an opportunity to check on Gran when they knew she wasn't feeling well, but the person did not follow up. Despite explanations from the doctors about the progression of her condition, the person remained unclear about how quickly her health might have deteriorated in the days leading up to her death. Since her passing, the person found it challenging to stay focused and productive at work, as their thoughts often wandered back to memories of Gran.",
+  "appraisals": {
+    "attention": {
+      "value": 2,
+      "scenario_expansion": "The person replayed the last conversation they’d had with Gran, trying to recall any signs they might have missed or ways they could have acted differently.",
+      "appraisal_expansion": "The person found themself returning to the situation repeatedly, as if stepping away completely from those thoughts did not feel warranted."
+    },
+    "certainty": {
+      "value": 2,
+      "scenario_expansion": "Though the doctors had explained the condition’s progression, the person still felt unclear about how quickly things might have changed in the past few days.",
+      "appraisal_expansion": "While the person understood the general trajectory of Gran’s illness, the sudden turn this week still felt vaguely unpredictable and incomplete in its explanation."
+    },
+    "effort": {
+      "value": 2,
+      "scenario_expansion": "The person struggled to stay productive at work, their thoughts frequently drifting back to Gran and the missed opportunity earlier in the week.",
+      "appraisal_expansion": "The person felt like holding focus on other tasks took more energy than usual, as remembering and processing the situation stayed unusually active in their mind."
+    },
+    "pleasantness": {
+      "value": 0,
+      "appraisal_expansion": "The person viewed the event as deeply distressing and devoid of anything positive."
+    },
+    "responsibility_control": {
+      "value": 3,
+      "scenario_expansion": "The person had missed an opportunity to check on their Gran earlier that week, despite knowing she hadn't been feeling well.",
+      "appraisal_expansion": "The person believed that their decision not to visit or call sooner contributed to the situation and left them wondering whether doing so might have made a difference."
+    },
+    "circumstance": {
+      "value": 3,
+      "scenario_expansion": "Gran had been in declining health for several months, and the doctors had explained that her condition was ultimately untreatable.",
+      "appraisal_expansion": "The person understood that the eventual outcome was unavoidable and that no one could have changed what happened in the end."
+    }
+  },
+  "original_appraisal_values": {
+    "attention": 2,
+    "certainty": 2,
+    "effort": 2,
+    "pleasantness": 0,
+    "responsibility_control": 0,
+    "circumstance": 3
+  },
+  "converted_appraisal_values": {
+    "responsibility_control": 3,
+    "circumstance": 3
+  },
+  "source_file": "/home/jiawen/AppraisalBench_6dim/atypical_appraisal_framing/2d/seed/sadness_to_shame_rc_circ.jsonl",
+  "model": "gpt-4o"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "sample_0016__to_joy",
+  "source_sampleid": "sample_0016",
+  "source_emotion": "shame",
+  "emotion": "joy",
+  "seed_event": "I was caught under pricing a watermelon in a local supermarket. I did it because I was feeling not too well at the time. I never went back to do shopping there.",
+  "scenario": "The person was shopping at a local supermarket and, while at the checkout, deliberately entered the numbers for a watermelon. The item's label matched the input, but the price entered was incorrect. The transaction was routine and completed quickly without any extra effort. After leaving the checkout and walking toward the exit, the person glanced at the receipt and lingered on the watermelon line before putting it away. Although the person had access to the correct pricing information, they made the mistake due to being distracted and not feeling well at the time. Following this incident, the person chose not to return to the supermarket for shopping again.",
+  "appraisals": {
+    "attention": {
+      "value": 2,
+      "scenario_expansion": "The person glanced at the checkout receipt again while walking to the exit, lingering briefly on the watermelon line before tucking it away.",
+      "appraisal_expansion": "The person wasn’t fully ready to set aside thoughts of the checkout, allowing their mind to hover on the discrepancy longer than necessary."
+    },
+    "certainty": {
+      "value": 2,
+      "scenario_expansion": "The item's label matched the number input during checkout, confirming the mistake in plain terms once the person reviewed the receipt.",
+      "appraisal_expansion": "The person felt reasonably clear about where the error had occurred, as visual confirmation on the receipt aligned with their memory of the input."
+    },
+    "effort": {
+      "value": 0,
+      "scenario_expansion": "The checkout process was routine and quick, requiring no extra mental or physical energy from the person to complete.",
+      "appraisal_expansion": "The person felt that the event happened without requiring any noticeable effort from them to handle or respond to it."
+    },
+    "pleasantness": {
+      "value": 3,
+      "appraisal_expansion": "The person experienced the encounter as lighthearted and unexpectedly amusing rather than problematic or stressful."
+    },
+    "responsibility_control": {
+      "value": 3,
+      "scenario_expansion": "The underpricing happened because the person deliberately keyed in the numbers for the watermelon and could have checked their input more carefully.",
+      "appraisal_expansion": "The person acknowledged that their own action was directly tied to the situation and that they could have avoided or corrected it if they had been more attentive at the time."
+    },
+    "circumstance": {
+      "value": 0,
+      "scenario_expansion": "The person had access to the correct pricing information but made a mistake due to their distracted state, which was influenced by feeling unwell.",
+      "appraisal_expansion": "The person regarded the situation as one that someone else—such as a staff member—could reasonably have prevented by double-checking the entered price."
+    }
+  },
+  "original_appraisal_values": {
+    "attention": 1,
+    "certainty": 1,
+    "effort": 1,
+    "pleasantness": 0,
+    "responsibility_control": 2,
+    "circumstance": 1
+  },
+  "converted_appraisal_values": {
+    "pleasantness": 3,
+    "responsibility_control": 3
+  },
+  "generation_appraisal_values": {
+    "attention": 2,
+    "certainty": 2,
+    "effort": 0,
+    "pleasantness": 3,
+    "responsibility_control": 3,
+    "circumstance": 0
+  },
+  "source_file": "/home/jiawen/AppraisalBench_6dim/atypical_appraisal_framing/2d/seed/shame_to_joy_pleasant_rc.jsonl",
+  "model": "gpt-4o"
+}

@@ -1,0 +1,15 @@
+{
+  "output_root": "appraisal_recovery_training/evaluation/holdout_data",
+  "files": {
+    "atypical_emotion_recognition": "appraisal_recovery_training/evaluation/holdout_data/atypical_emotion_recognition.jsonl",
+    "atypical_appraisal_inference": "appraisal_recovery_training/evaluation/holdout_data/atypical_appraisal_inference.jsonl",
+    "typical_emotion_recognition": "appraisal_recovery_training/evaluation/holdout_data/typical_emotion_recognition.jsonl",
+    "typical_appraisal_inference": "appraisal_recovery_training/evaluation/holdout_data/typical_appraisal_inference.jsonl"
+  },
+  "counts": {
+    "atypical_emotion_recognition": 183,
+    "atypical_appraisal_inference": 273,
+    "typical_emotion_recognition": 572,
+    "typical_appraisal_inference": 929
+  }
+}

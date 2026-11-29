@@ -1,0 +1,134 @@
+Sentence_id	Prior_Emotion	Sentence	flagged	gpt_prediction	Attention	Certainty	Effort	Pleasant	Responsibility_Control	Circumstance
+218	Fear	I felt ... when an aeroplane I was on hit a heavy turbulence and dropped a long way down suddenly.	0	Fear	1	0	3	0	0	3
+276	Fear	I felt ... when I went to the bank for a meeting with the manager about a loan application, wondering with apprehension what black marks may have accrued on my credit history.	0	Fear	3	0	2	0	1	1
+230	Fear	I felt ... when walking home alone late at night. I had to walk down a dark alley way and felt very vulnerable and ... of being followed.	0	Fear	3	0	2	0	1	2
+217	Fear	I felt ... when I first flew on a plane.	0	Joy	3	1	1	2	1	0
+280	Fear	I felt ... when I had to drive along a flooded road on a dark night. I was ... that I would have an accident or that my car would break down.	0	Fear	3	0	3	0	0	3
+242	Fear	I felt ... when a man grabbed me on the bus and didn't want to let me go. People around stared at both of us doing nothing. Eventually I managed to escape.	0	Fear	3	0	3	0	0	0
+240	Fear	I felt ... when I was having a heart attack. I was ... that I would die. It was such a horrible feeling as I did not know what was happening, I was so ...	0	Fear	3	0	3	0	0	2
+214	Fear	I felt ... when I recently opened the door of my house at nighttime to find a stranger at the door who seemed to know an awful lot about me and my family and was asking for directions. I was very unnerved and phoned the police to report the incident. From being unnerved, I then became very ... for my safety.	0	Fear	2	1	3	0	1	1
+260	Fear	I felt ... when I was being bullied at work and didn't think there was going to be an end to it.	0	Sadness	0	1	3	0	0	0
+227	Fear	I felt ... when I turned around and couldn't see my son.	0	Fear	3	0	3	0	1	1
+250	Fear	I felt ... when I cycled down a mountain in Scotland.	0	Joy	2	2	1	2	3	1
+200	Fear	I felt ... when we were making a long journey and my husband, who was driving, failed to see a lorry pulling out in front of us. I yelled and he acted, which saved us, but I still was ...	0	Fear	3	1	3	0	1	0
+256	Fear	I felt ... when I was attacked by a huge dog while walking to my working place.	0	Fear	3	1	3	0	0	1
+273	Fear	I felt ... a huge spider just plopped on down on the sofa besides me, staring me out.	0	Fear	2	2	3	0	0	2
+229	Fear	I felt ... when I nearly got ran over.	0	Fear	2	1	3	0	0	0
+251	Fear	I felt ... when I was riding my motor scooter too fast and saw that I was going to hit a car. I hit the car and was not badly hurt but it was a ... experience.	0	Fear	3	0	3	0	3	0
+236	Fear	I felt ... when starting to open an envelope that I presumed contained the results of a hospital test I had taken recently.	0	Fear	3	0	2	0	1	2
+262	Fear	I felt ... when I woke up from having a nightmare. When I awoke I felt ... in the dark and had to put the lights on and give myself some time to calm down.	0	Fear	2	0	3	0	1	3
+206	Fear	I felt ... when trying to go to the top of a set of high stairs to ride a water ride. The height made me ...	0	Fear	1	1	3	0	2	0
+249	Fear	I felt ... because I had to have a general anaesthetic for an operation.	0	Fear	2	0	2	0	0	2
+269	Fear	I felt ... when my son came out in a purple rash all over his body. The doctor didn't know what it was, nor did A&E. It was the not knowing how to help him that was worst.	0	Fear	3	0	3	0	0	2
+266	Fear	I felt ... when I could hear shouting outside my house. I really didn’t want to hear it, and I was ... to look out of the window. I was very ... and couldn’t settle and my breathing wasn’t very good.	0	Fear	1	0	3	0	1	0
+243	Fear	I felt ... because I was walking around in the dark.	0	Fear	3	0	2	0	2	1
+241	Fear	I felt ... before doing my driving test. I had taken important exams before and wasn't ... but for some reason my driving test was really ...	0	Fear	3	0	3	0	1	1
+195	Fear	I felt ... when I was climbing up a very high ladder and when I got to the top I panicked and froze. I had to be talked down by the man footing the ladder as I could not look down or move properly.	0	Fear	1	0	3	0	1	2
+252	Fear	I felt ... because I was knocked off my bike by a car, and trapped between my bike and the car, on the edge of a steep verge. There was a moment when you didn't know which way it was going to go.	0	Fear	2	0	3	0	0	1
+186	Fear	I felt ... because my grand daughter was born via emergency C section.	0	Fear	2	1	2	1	0	3
+189	Fear	I felt ... when I had to walk back alone after a night out in London, having recently been reading a lot of news about an increase in the occurrence of stabbings in the capital.	0	Fear	3	0	2	0	1	2
+209	Fear	I felt ... when it was dark and I was in an unknown area.	0	Fear	3	0	3	0	1	2
+258	Fear	I felt ... when I thought I had lost my wallet.	0	Fear	3	0	1	0	1	2
+190	Fear	I felt ... because I woke up one night recently and was convinced there was someone in my bedroom. I was ... to even breathe and was listening so closely to establish if indeed, there was someone in the room. After what seemed like an age, I ventured out of the bed and checked everywhere in the room, but found nobody. The ... that I felt affected me badly, so much so that I was unable to sleep any more that night.	0	Fear	3	0	3	0	1	2
+222	Fear	I felt ... because I had to climb a high ladder.	0	Fear	2	0	3	0	1	1
+232	Fear	I felt ... because there was a very loud and unexpected bang behind me.	0	Fear	2	0	1	0	0	2
+233	Fear	I felt ... when on one of my first airline flights when we hit some air turbulence and the plane was bouncing up and down.	0	Fear	2	0	3	0	0	2
+265	Fear	I felt ... when I was last interviewed for a job.	0	Fear	2	1	1	0	1	1
+192	Fear	I felt ... on the last flight I took because there was a lot of turbulence the plane wasn't very big and it kept dropping. Some children were crying and it really ... me.	0	Fear	2	0	3	0	0	2
+278	Fear	I felt ... when there was an unexplained withdrawal from my bank account and thought I was being fleeced. It was eventually corrected.	0	Fear	3	0	3	0	0	2
+182	Fear	I felt ... because I was delivering leaflets around a run down housing estate and there was a a menacing atmosphere.	0	Fear	2	0	1	0	1	1
+202	Fear	"I felt ... when I got told there was an irregularity in my heart ECG called ""long QT"" after a regular check up conducted by a nurse who couldn't give me more information at the time because of not being qualified. While waiting for a doctor to give me further information, I started to feel intermittent pain in my chest a couple of days later, I felt like I could be having a heart attack at any moment, although I wasn't certain whether it was also psychosomatic because I was ... about it and I didn't want to call an ambulance wasting their time either, this pain went on for quite a few days on and off and gave me constant ... I had a ... of literally dropping dead, since I read online that this was a genuine risk with ""long QT"" and it caused ... especially since I live alone. A friend and neighbour were given a key and checked up on me regularly, but it didn't take the ... away. I also ensured I carried my phone with me, even to the toilet and I was reluctant to exercise, every time the pain increased I felt a lot of ... wondering if this is going to be it, it made me feel almost sick inside down to the stomach. PS: I was taking a medication that was said to have possibly caused the issue and after quickly cutting down (faster than advised by my doctor) my ECG was fine again just over a week later and the pain stopped. I am autistic if that has any relevance."	0	Fear	3	0	3	0	0	3
+205	Fear	I felt ... when I was trapped in a subway train in New York with a crazy person threatening me and my friends with a broken bottle.	0	Fear	3	0	3	0	0	0
+203	Fear	I felt ... when my partner's four year old daughter went missing in a supermarket.	0	Fear	3	0	3	0	0	1
+219	Fear	I felt ... when I had to go into hospital for an angiogram. I was ... that something would go wrong and I would die. It was a horrible feeling.	0	Fear	3	0	3	0	0	2
+270	Fear	I felt ... when I had to climb a ladder to do a job on the gutters.	0	Fear	2	1	2	0	0	1
+208	Fear	I felt ... when I was ten years old and trying to get to sleep after staying up late, unknown to my parents, to watch a late night hammer horror film.	0	Fear	2	1	2	0	2	1
+223	Fear	I felt ... when I lay awake during the night and kept hearing unusual sounds coming from downstairs, though I tried to rationalise them so as not to get up and investigate.	0	Fear	2	0	3	0	0	2
+196	Fear	I felt ... when climbing some rocks because of the height and the danger of slipping.	0	Fear	3	0	3	0	3	1
+238	Fear	I felt ... when walking alone after dark in an unknown area.	0	Fear	3	0	2	0	2	1
+268	Fear	I felt ... when I was a boy living with my Mother. On one occasion she did not come home at the expected time. I was alone in the house at quite a young age. I was about seven or eight at the time. It was not for another couple of hours before she eventually came home.	0	Fear	2	0	3	0	0	1
+237	Fear	I felt ... when I saw someone else got stabbed near me in Cartagena in Colombia.	0	Fear	2	0	2	0	0	1
+216	Fear	I felt ... because my son had a lump come up under his arm. It turned out to be benign, but it is ... when you see your child ill for any reason.	0	Fear	3	1	3	0	0	3
+267	Fear	I felt ... when I watched a scary movie at the night.	0	Fear	2	1	1	0	2	1
+210	Fear	I felt ... when I realised the brake pads on my car were noisy. I felt very unsafe. I made an appointment with the garage to resolve the problem.	0	Fear	3	0	3	0	0	2
+248	Fear	I felt ... when I did a bungee jump. It was the first time I had done an extreme sport and I was ... of the height of the jump.	0	Fear	3	0	2	0	2	1
+264	Fear	I felt ... because a fight broke out in a bar where I was drinking	0	Fear	3	0	2	0	0	0
+194	Fear	I felt ... because there was potential for some bad weather in my area about a month ago and I was very ... that it might cause some damage it wasn't as severe and no damage in the end thankfully.	0	Fear	3	0	3	0	0	3
+279	Fear	I felt ... when I had to remove a large spider from the house.	0	Fear	2	2	2	0	1	0
+281	Fear	I felt ... when walking around Lima, Peru after midnight when there was a blackout. I felt very vulnerable to being mugged.	0	Fear	3	0	3	0	0	2
+865	Fear	I felt … because my 8 week old son had problems breathing and was turning blue.	0	Fear	3	0	3	0	0	3
+837	Fear	I felt … when I was taking my dog for a walk and another lady was walking a dog that wasn’t on a lead when the dog saw my dog it ran over and was snarling and barking at it.	0	Fear	2	2	2	0	0	0
+839	Fear	I felt … when I heard someone walking around downstairs but I knew I was home alone.	0	Fear	3	0	2	0	0	1
+858	Fear	I feel … because life is an unknown, and it's not knowing in life that brings me fear. It's … sometimes. I feel it everyday.	0	Fear	1	0	3	0	0	3
+841	Fear	I felt … when a couple were arguing right outside my living room window and I heard one of them smack into the window. I was … they were going to damage my house (that’s rented so I’d be forced to pay for the damage) but I was also … I’d be included in the argument then.	0	Fear	3	0	2	0	0	0
+823	Fear	I felt … because someone was yelling at me in a threatening manner when I did something wrong.	0	Fear	1	1	3	0	1	0
+889	Fear	I felt … when my friends baby started choking, she froze and started panicking, I took the baby off her turned it upside down and slapped its back a few times she coughed a few times then calmed down and started breathing normally.	0	Fear	3	0	2	0	1	2
+835	Fear	I felt … when awaiting the email results of an important and very expensive accountancy exam I had taken a few months previously.	0	Fear	3	0	1	0	0	1
+890	Fear	I felt … because I saw how some men treat women, especially in African countries and being a woman I don't want to find myself in any danger of being raped, or killed.	0	Fear	2	1	1	0	0	0
+817	Fear	I felt … when our kitten escaped in the late evening and we thought he was lost.	0	Fear	3	0	3	0	0	2
+871	Fear	I felt … because I watched a … inducing movie on TV late in the night.	0	Fear	3	2	0	0	3	0
+852	Fear	I felt … when my partner was in hospital. He was really really ill and I was … they weren't going to find out why.	0	Fear	3	0	3	0	0	1
+815	Fear	I felt … when housesitting a cottage in the countryside a few autumns ago for some friends who had gone abroad. That particular weekend was rather windy;  I was all alone and there were all sorts of strange sounds making me uneasy.	0	Fear	2	0	2	0	0	2
+870	Fear	I felt … when I had to appear as a witness in court when I knew the person on trial.	0	Fear	1	1	2	0	0	2
+857	Fear	I felt … that I would not score that good in my last exam because of what my family will say.	0	Fear	1	0	3	0	1	0
+836	Fear	I felt … when my grandmother didn't answer the door when I visited. I was … that she was ill or had had a fall.	0	Fear	3	0	3	0	0	1
+875	Fear	I felt … while hanging onto the side rope of a raft in a white water rapid with a rock coming up very quickly with my name on it.	0	Fear	3	0	3	0	1	2
+847	Fear	I felt … when standing on the river bank at Cantley Christmas Eve, about to take a photo, the fear of falling in.	0	Fear	3	0	2	0	2	2
+856	Fear	I was once … when on my first flight abroad I experienced a spell of air turbulence.	0	Fear	2	0	2	0	0	2
+861	Fear	I felt … when I thought I had lost my purse in town.	0	Fear	2	0	3	0	1	1
+863	Fear	I felt … when I saw a gigantic spider in the bath.	0	Fear	2	2	3	0	0	2
+822	Fear	I felt … when I took my cat to the vet because I thought she was going to die.	0	Fear	3	0	3	0	1	2
+820	Fear	I felt … when my youngest son went into hospital for another set of tests and I was scared that it would be something life threatening.	0	Fear	3	0	3	0	0	3
+880	Fear	I felt … when I was abseiling down a cliff-face.	0	Fear	3	1	2	2	3	1
+824	Fear	I felt … when I was zip lining in Costa Rica. I was up really really high and I looked down on the middle of a line this gave me … that I was going to fall and ultimately die.	0	Fear	3	0	3	0	2	2
+886	Fear	I felt … when a dog came barking and growling at me when I was out walking.	0	Fear	3	0	2	0	0	2
+845	Fear	I felt … when a fight broke out in a bar, I was in and had my girlfriend with me and couldn’t think how to get out.	0	Fear	3	0	2	0	0	1
+842	Fear	I felt … because a car was driving down the wrong side of the road straight towards my car and I thought we were going to have a serious head on crash.	0	Fear	3	0	2	0	0	1
+854	Fear	I felt … during a very heavy thunderstorm.	0	Fear	1	1	1	0	0	2
+853	Fear	I felt … when I walked down a dark alley.	0	Fear	3	0	2	0	2	2
+826	Fear	I felt … as a child when I wandered off from my parents in a busy department store.	0	Fear	2	1	2	0	2	0
+810	Fear	I felt … when I was on a small plane and there was a lot of turbulence.	0	Fear	2	0	2	0	0	3
+869	Fear	I felt … when I thought I had lost my wallet.	0	Fear	3	0	2	0	1	2
+844	Fear	I felt … when I was in a high place during a trip.	0	Fear	3	1	1	1	2	1
+827	Fear	I felt … when I was walking in a large city at night on my own.	0	Fear	2	0	2	0	1	2
+873	Fear	I felt … earlier this evening when a car failed to stop at a road junction and nearly hit me on my cycle.	0	Fear	2	0	2	0	0	1
+872	Fear	I felt … because we were driving fast in the rain in order to get somewhere before it shut, and the driver was going over the speed limit.	0	Fear	2	1	2	0	1	1
+855	Fear	I felt … when I was on a flight as I am … of flying.	0	Fear	2	0	3	1	1	2
+885	Fear	I felt … when I first realised that the UK may not leave the EU with a deal and my … was, and still is, that I may struggle to feed my family if there are shortages/delays and that I slowly need to build a supply of non-perishable goods just in case.	0	Fear	2	0	3	0	0	1
+843	Fear	I felt … when I was climbing a tall tower.	0	Fear	3	1	2	1	3	1
+892	Fear	I feel a lot of … to stay alone at home.	0	Fear	2	0	3	1	0	2
+868	Fear	I felt … when as a teenager, my best friend talked me into going on a rollercoaster where you hang underneath in a seat with your feet free and the coaster went upside down once or twice and I felt intense … as I had a thing about heights as it was. I have been on coasters since and felt uneasy but that time I felt pure …	0	Fear	2	0	3	0	2	1
+879	Fear	I felt … when a drunk man kept knocking at my door and shouting at me late at night.	0	Fear	3	2	1	0	0	0
+814	Fear	I felt … when my daughter was getting bullied at school and I thought she was in danger.	0	Fear	3	0	3	0	0	1
+816	Fear	I felt … when I found out my mum was terminal and I didn't know how I would cope without her.	0	Sadness	3	0	3	0	0	3
+833	Fear	I felt … because my youngest daughter ran off when my other daughter was using a public toilet. I didn't know whether to run after her or stay with my other daughter and was very scared.	0	Fear	3	0	3	0	0	1
+874	Fear	I felt … when crossing over a swing bridge that goes over the river Mersey. I have … of deep water.	0	Fear	3	0	2	0	2	2
+891	Fear	I felt … when I was walking home alone late at night. I walked by a couple of really drunk guys, they behaved aggressively and I thought they were about to get into a fight. I did not feel 100% safe until I got home.	0	Fear	2	0	2	0	0	1
+830	Fear	I felt … just before I was about to crash into a car on my motorbike.	0	Fear	3	0	3	0	1	2
+859	Fear	I felt … when there was something wrong with the car and I had to drive it to the garage and hope it made it there.  Now I'm waiting for the call to tell me the diagnosis and cost.	0	Fear	3	0	2	0	0	2
+884	Fear	I felt … when I saw a snake on a path I was walking and I have a bad phobia of them. I froze and felt total ….	0	Fear	2	1	3	0	0	2
+888	Fear	I felt … when I watched a series on Netflix about a stalker and then got … in the house on my own.	0	Fear	2	1	2	0	1	1
+834	Fear	I felt … when I walked alone at the night and saw that someone was walking after me.	0	Fear	3	0	2	0	1	0
+813	Fear	I felt … when I went to a haunted house event on Halloween in which we had to walk around a stately home in the dark. There were actors dressed in halloween costume waiting in the dark to scare people as they walked past. At one stage we were required to enter a dark room one at a time and although I knew that they are only actors I felt absolute ….	0	Fear	3	1	2	0	2	0
+811	Fear	I felt … when the vehicle I was in got stuck in a ditch in bandit country in South America.	0	Fear	3	1	2	0	0	1
+887	Fear	I felt … when cycling home after a long ride one evening, unaware how dark it had become, and thus relying on some very weak led lights that I'd never tested in complete darkness - I could barely see ten feet ahead of me.	0	Fear	3	0	2	0	2	2
+831	Fear	I felt … when I was younger, I helped my Father on a building site and I needed to be on a scaffolding platform about 20 feet off the ground. While it wasn't very high, it was very wobbly and that was the first time I had ever had a … of heights. Ever since then, I have not been happy with being high up on anything.	0	Fear	2	0	3	0	1	1
+851	Fear	I felt … being approached by an aggressive beggar who refused to listen to my no.	0	Fear	2	1	1	0	0	0
+883	Fear	I felt … when I was attacked by a big dog, while walking in a park.	0	Fear	3	0	3	0	0	2
+821	Fear	I felt … when I momentarily lost sight of my son in a shop.	0	Fear	3	0	3	0	0	1
+850	Fear	I felt … when my mum was taken into the hospital.	0	Sadness	3	0	1	0	0	3
+832	Fear	I felt … because I had to give a presentation at work.	0	Fear	2	1	2	0	0	2
+877	Fear	I felt … when walking home in the dark.	0	Fear	3	0	2	0	2	2
+866	Fear	I felt … when I folded up my washing from the washing line and picked up the pile to take it inside and a huge spider ran out from the washing and on to my arm.	0	Fear	3	2	2	0	0	2
+867	Fear	I felt … when a horse bolted with me, the saddle slipped and I could see I was going to get badly injured when I would eventually fall off.	0	Fear	3	0	2	0	0	2
+878	Fear	I experienced … when as a child I came home from school and my mother was not there. In those days I lived alone with her.  It was several hours before she finally returned.	0	Fear	0	0	3	0	0	2
+848	Fear	I felt … one day a few years ago, I heard of a car crash near where my wife and children would be driving and, when I couldn't get hold of them, I … that they had been in the crash and been injured or worse. It was the worst … of my life until I finally heard from them and they were fine, just couldn't answer the phone.	0	Fear	3	0	3	0	0	2
+825	Fear	I felt … when I couldn't get in touch with a friend who was very ill and felt … he had got worse.	0	Fear	3	0	2	0	0	2
+881	Fear	I felt … today when up the step ladder pruning a tree - the worry of slipping and falling off.	0	Fear	3	0	2	0	2	2
+818	Fear	I felt … when I thought my son could be in trouble when mountain climbing.	0	Fear	3	0	2	0	0	1
+864	Fear	I felt … when I had walked home from a bar before my partner and couldn't find my key when I got to the front door, it was cold and dark.	0	Fear	3	0	2	0	1	2
+838	Fear	I felt … because I thought I had left the oven on and left the house with our kittens inside. I went back and it was off after all.	0	Fear	3	0	2	0	1	1
+819	Fear	I feel … of becoming well known because of posting many photos on social media.  I like to remain as a private person and not be recognised just because I have posted online.	0	Fear	2	1	1	0	2	1
+840	Fear	I felt … when I took my cat to the vet and there was a huge dog in there not being well controlled by its owner, so I waited outside until it had gone.	0	Fear	3	1	1	0	0	1
+882	Fear	I felt … when I was out late at night and was aware that some dangerous people were around.	0	Fear	3	0	2	0	1	1
+860	Fear	I felt … when crossing a very high rope bridge whilst on my gap year;  I don't like heights, and it felt very flimsy.	0	Fear	3	0	1	0	2	1

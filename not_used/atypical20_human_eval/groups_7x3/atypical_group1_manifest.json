@@ -1,0 +1,100 @@
+[
+  {
+    "scenario_order": 1,
+    "sample_id": "sample_0542__to_disgust",
+    "cohort": "clear_cue_missed",
+    "source_emotion": "joy",
+    "target_emotion": "disgust",
+    "converted_appraisal_values": {
+      "pleasantness": 0,
+      "attention": 0
+    },
+    "group": 1,
+    "group_scenario_order": 1,
+    "original_scenario_order": 1
+  },
+  {
+    "scenario_order": 2,
+    "sample_id": "sample_0388__to_anger",
+    "cohort": "clear_cue_missed",
+    "source_emotion": "fear",
+    "target_emotion": "anger",
+    "converted_appraisal_values": {
+      "certainty": 3,
+      "circumstance": 0
+    },
+    "group": 1,
+    "group_scenario_order": 2,
+    "original_scenario_order": 2
+  },
+  {
+    "scenario_order": 3,
+    "sample_id": "sample_0415__to_anger",
+    "cohort": "clear_cue_missed",
+    "source_emotion": "fear",
+    "target_emotion": "anger",
+    "converted_appraisal_values": {
+      "certainty": 3,
+      "circumstance": 0
+    },
+    "group": 1,
+    "group_scenario_order": 3,
+    "original_scenario_order": 3
+  },
+  {
+    "scenario_order": 4,
+    "sample_id": "sample_0930__to_anger",
+    "cohort": "clear_cue_missed",
+    "source_emotion": "sadness",
+    "target_emotion": "anger",
+    "converted_appraisal_values": {
+      "effort": 3,
+      "circumstance": 0
+    },
+    "group": 1,
+    "group_scenario_order": 4,
+    "original_scenario_order": 4
+  },
+  {
+    "scenario_order": 5,
+    "sample_id": "sample_0251__to_anger",
+    "cohort": "clear_cue_missed",
+    "source_emotion": "sadness",
+    "target_emotion": "anger",
+    "converted_appraisal_values": {
+      "effort": 3,
+      "circumstance": 0
+    },
+    "group": 1,
+    "group_scenario_order": 5,
+    "original_scenario_order": 5
+  },
+  {
+    "scenario_order": 6,
+    "sample_id": "sample_0447__to_fear",
+    "cohort": "clear_cue_missed",
+    "source_emotion": "anger",
+    "target_emotion": "fear",
+    "converted_appraisal_values": {
+      "certainty": 0,
+      "circumstance": 3
+    },
+    "group": 1,
+    "group_scenario_order": 6,
+    "original_scenario_order": 6
+  },
+  {
+    "scenario_order": 7,
+    "sample_id": "sample_0353__to_fear",
+    "cohort": "clear_cue_missed",
+    "source_emotion": "anger",
+    "target_emotion": "fear",
+    "converted_appraisal_values": {
+      "certainty": 0,
+      "circumstance": 3
+    },
+    "group": 1,
+    "group_scenario_order": 7,
+    "original_scenario_order": 7
+  }
+]

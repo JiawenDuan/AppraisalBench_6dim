@@ -1,0 +1,8 @@
+Cleared /home/jiawen/AppraisalBench_6dim/atypical_appraisal_experiment/debug/debug_eval/task24_question_v4/*.jsonl
+GPT-4o question generation: /home/jiawen/miniconda3/envs/appbench/bin/python /home/jiawen/AppraisalBench_6dim/atypical_appraisal_experiment/generate_missing_task24_questions_gpt4o.py --scenarios /home/jiawen/AppraisalBench_6dim/atypical_appraisal_experiment/combined_scenarios_stratified_one_per_pair.jsonl --dialogs /home/jiawen/AppraisalBench_6dim/atypical_appraisal_experiment/debug/debug_dialog/dialog_v4.jsonl --output-dir /home/jiawen/AppraisalBench_6dim/atypical_appraisal_experiment/debug/debug_eval/task24_question_v4 --workers 16 --model gpt-4o
+combined=16 missing_task_rows=96 model=gpt-4o workers=16 output_dir=/home/jiawen/AppraisalBench_6dim/atypical_appraisal_experiment/debug/debug_eval/task24_question_v4
+progress completed=25/96 failed=0
+progress completed=50/96 failed=0
+progress completed=75/96 failed=0
+progress completed=96/96 failed=0
+done completed=96 failed=0

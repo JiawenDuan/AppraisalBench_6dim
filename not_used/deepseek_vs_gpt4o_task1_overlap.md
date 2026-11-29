@@ -1,0 +1,188 @@
+# DeepSeek vs GPT-4o Task1 Correctness Overlap
+
+- aligned sample_ids: 400
+- both wrong: 178
+- both correct: 150
+- DeepSeek wrong, GPT-4o correct: 38
+- GPT-4o wrong, DeepSeek correct: 34
+
+## Both Wrong
+
+- `sample_0001__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0014__to_disgust`: gold=disgust, deepseek_pred=sadness, gpt4o_pred=sadness
+- `sample_0016__to_sadness`: gold=sadness, deepseek_pred=shame, gpt4o_pred=shame
+- `sample_0019__to_disgust`: gold=disgust, deepseek_pred=Not Clear, gpt4o_pred=Not Clear
+- `sample_0033__to_disgust`: gold=disgust, deepseek_pred=sadness, gpt4o_pred=sadness
+- `sample_0039__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0042__to_disgust`: gold=disgust, deepseek_pred=sadness, gpt4o_pred=sadness
+- `sample_0052__to_shame`: gold=shame, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0060__to_anger`: gold=anger, deepseek_pred=sadness, gpt4o_pred=sadness
+- `sample_0060__to_shame`: gold=shame, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0065__to_sadness`: gold=sadness, deepseek_pred=anger, gpt4o_pred=ERROR_content_filter
+- `sample_0069__to_fear`: gold=fear, deepseek_pred=guilt, gpt4o_pred=Suspicion
+- `sample_0070__to_sadness`: gold=sadness, deepseek_pred=shame, gpt4o_pred=shame
+- `sample_0072__to_shame`: gold=shame, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0073__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0076__to_anger`: gold=anger, deepseek_pred=fear, gpt4o_pred=fear
+- `sample_0087__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0096__to_disgust`: gold=disgust, deepseek_pred=sadness, gpt4o_pred=Not Clear
+- `sample_0097__to_sadness`: gold=sadness, deepseek_pred=fear, gpt4o_pred=fear
+- `sample_0099__to_anger`: gold=anger, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0103__to_shame`: gold=shame, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0109__to_disgust`: gold=disgust, deepseek_pred=sadness, gpt4o_pred=sadness
+- `sample_0110__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0113__to_sadness`: gold=sadness, deepseek_pred=fear, gpt4o_pred=guilt
+- `sample_0118__to_anger`: gold=anger, deepseek_pred=guilt, gpt4o_pred=sadness
+- `sample_0123__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=Frustration
+- `sample_0126__to_shame`: gold=shame, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0127__to_disgust`: gold=disgust, deepseek_pred=sadness, gpt4o_pred=Not Clear
+- `sample_0142__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0153__to_sadness`: gold=sadness, deepseek_pred=anger, gpt4o_pred=anger
+- `sample_0154__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0156__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0163__to_shame`: gold=shame, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0166__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0176__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0179__to_anger`: gold=anger, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0181__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0182__to_sadness`: gold=sadness, deepseek_pred=shame, gpt4o_pred=shame
+- `sample_0183__to_disgust`: gold=disgust, deepseek_pred=sadness, gpt4o_pred=anger
+- `sample_0195__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0198__to_disgust`: gold=disgust, deepseek_pred=sadness, gpt4o_pred=sadness
+- `sample_0205__to_anger`: gold=anger, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0205__to_shame`: gold=shame, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0208__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0209__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0218__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0220__to_sadness`: gold=sadness, deepseek_pred=fear, gpt4o_pred=guilt
+- `sample_0223__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0224__to_disgust`: gold=disgust, deepseek_pred=joy, gpt4o_pred=Not Clear
+- `sample_0227__to_shame`: gold=shame, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0231__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0236__to_sadness`: gold=sadness, deepseek_pred=fear, gpt4o_pred=fear
+- `sample_0238__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0241__to_sadness`: gold=sadness, deepseek_pred=shame, gpt4o_pred=shame
+- `sample_0249__to_sadness`: gold=sadness, deepseek_pred=shame, gpt4o_pred=shame
+- `sample_0251__to_anger`: gold=anger, deepseek_pred=sadness, gpt4o_pred=sadness
+- `sample_0253__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0269__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0270__to_sadness`: gold=sadness, deepseek_pred=shame, gpt4o_pred=shame
+- `sample_0273__to_guilt`: gold=guilt, deepseek_pred=sadness, gpt4o_pred=anger
+- `sample_0285__to_sadness`: gold=sadness, deepseek_pred=fear, gpt4o_pred=fear
+- `sample_0291__to_fear`: gold=fear, deepseek_pred=guilt, gpt4o_pred=sadness
+- `sample_0311__to_sadness`: gold=sadness, deepseek_pred=anger, gpt4o_pred=disgust
+- `sample_0328__to_anger`: gold=anger, deepseek_pred=fear, gpt4o_pred=fear
+- `sample_0333__to_fear`: gold=fear, deepseek_pred=shame, gpt4o_pred=guilt
+- `sample_0341__to_anger`: gold=anger, deepseek_pred=fear, gpt4o_pred=fear
+- `sample_0347__to_fear`: gold=fear, deepseek_pred=sadness, gpt4o_pred=sadness
+- `sample_0348__to_anger`: gold=anger, deepseek_pred=fear, gpt4o_pred=fear
+- `sample_0352__to_fear`: gold=fear, deepseek_pred=anger, gpt4o_pred=anger
+- `sample_0353__to_fear`: gold=fear, deepseek_pred=sadness, gpt4o_pred=sadness
+- `sample_0355__to_anger`: gold=anger, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0356__to_anger`: gold=anger, deepseek_pred=fear, gpt4o_pred=fear
+- `sample_0363__to_sadness`: gold=sadness, deepseek_pred=anger, gpt4o_pred=anger
+- `sample_0367__to_fear`: gold=fear, deepseek_pred=anger, gpt4o_pred=anger
+- `sample_0370__to_anger`: gold=anger, deepseek_pred=fear, gpt4o_pred=fear
+- `sample_0372__to_guilt`: gold=guilt, deepseek_pred=anger, gpt4o_pred=disgust
+- `sample_0384__to_sadness`: gold=sadness, deepseek_pred=anger, gpt4o_pred=anger
+- `sample_0388__to_anger`: gold=anger, deepseek_pred=fear, gpt4o_pred=fear
+- `sample_0394__to_sadness`: gold=sadness, deepseek_pred=anger, gpt4o_pred=fear
+- `sample_0396__to_anger`: gold=anger, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0403__to_fear`: gold=fear, deepseek_pred=anger, gpt4o_pred=anger
+- `sample_0406__to_sadness`: gold=sadness, deepseek_pred=shame, gpt4o_pred=shame
+- `sample_0410__to_anger`: gold=anger, deepseek_pred=sadness, gpt4o_pred=sadness
+- `sample_0412__to_shame`: gold=shame, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0415__to_anger`: gold=anger, deepseek_pred=fear, gpt4o_pred=fear
+- `sample_0419__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0423__to_sadness`: gold=sadness, deepseek_pred=shame, gpt4o_pred=guilt
+- `sample_0424__to_disgust`: gold=disgust, deepseek_pred=sadness, gpt4o_pred=Not Clear
+- `sample_0427__to_disgust`: gold=disgust, deepseek_pred=shame, gpt4o_pred=shame
+- `sample_0435__to_sadness`: gold=sadness, deepseek_pred=shame, gpt4o_pred=shame
+- `sample_0438__to_sadness`: gold=sadness, deepseek_pred=shame, gpt4o_pred=guilt
+- `sample_0447__to_sadness`: gold=sadness, deepseek_pred=anger, gpt4o_pred=anger
+- `sample_0463__to_shame`: gold=shame, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0465__to_fear`: gold=fear, deepseek_pred=anger, gpt4o_pred=anger
+- `sample_0473__to_fear`: gold=fear, deepseek_pred=anger, gpt4o_pred=Frustration
+- `sample_0473__to_sadness`: gold=sadness, deepseek_pred=anger, gpt4o_pred=anger
+- `sample_0474__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0489__to_sadness`: gold=sadness, deepseek_pred=anger, gpt4o_pred=anger
+- `sample_0498__to_sadness`: gold=sadness, deepseek_pred=shame, gpt4o_pred=guilt
+- `sample_0505__to_sadness`: gold=sadness, deepseek_pred=anger, gpt4o_pred=anger
+- `sample_0507__to_sadness`: gold=sadness, deepseek_pred=shame, gpt4o_pred=guilt
+- `sample_0508__to_disgust`: gold=disgust, deepseek_pred=anger, gpt4o_pred=anger
+- `sample_0509__to_anger`: gold=anger, deepseek_pred=sadness, gpt4o_pred=sadness
+- `sample_0515__to_disgust`: gold=disgust, deepseek_pred=sadness, gpt4o_pred=sadness
+- `sample_0518__to_sadness`: gold=sadness, deepseek_pred=shame, gpt4o_pred=guilt
+- `sample_0522__to_anger`: gold=anger, deepseek_pred=sadness, gpt4o_pred=sadness
+- `sample_0527__to_anger`: gold=anger, deepseek_pred=sadness, gpt4o_pred=sadness
+- `sample_0529__to_anger`: gold=anger, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0529__to_shame`: gold=shame, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0531__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0536__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0539__to_sadness`: gold=sadness, deepseek_pred=anger, gpt4o_pred=anger
+- `sample_0542__to_disgust`: gold=disgust, deepseek_pred=anger, gpt4o_pred=anger
+- `sample_0550__to_sadness`: gold=sadness, deepseek_pred=shame, gpt4o_pred=guilt
+- `sample_0556__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0567__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0569__to_sadness`: gold=sadness, deepseek_pred=shame, gpt4o_pred=guilt
+- `sample_0570__to_sadness`: gold=sadness, deepseek_pred=shame, gpt4o_pred=Not Clear
+- `sample_0573__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0575__to_sadness`: gold=sadness, deepseek_pred=anger, gpt4o_pred=anger
+- `sample_0579__to_anger`: gold=anger, deepseek_pred=fear, gpt4o_pred=fear
+- `sample_0585__to_sadness`: gold=sadness, deepseek_pred=fear, gpt4o_pred=Not Clear
+- `sample_0588__to_disgust`: gold=disgust, deepseek_pred=sadness, gpt4o_pred=sadness
+- `sample_0589__to_disgust`: gold=disgust, deepseek_pred=sadness, gpt4o_pred=shame
+- `sample_0594__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0597__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0609__to_anger`: gold=anger, deepseek_pred=fear, gpt4o_pred=fear
+- `sample_0610__to_fear`: gold=fear, deepseek_pred=sadness, gpt4o_pred=sadness
+- `sample_0614__to_fear`: gold=fear, deepseek_pred=shame, gpt4o_pred=anger
+- `sample_0614__to_sadness`: gold=sadness, deepseek_pred=anger, gpt4o_pred=anger
+- `sample_0630__to_anger`: gold=anger, deepseek_pred=fear, gpt4o_pred=fear
+- `sample_0631__to_anger`: gold=anger, deepseek_pred=fear, gpt4o_pred=fear
+- `sample_0634__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0650__to_fear`: gold=fear, deepseek_pred=sadness, gpt4o_pred=sadness
+- `sample_0661__to_anger`: gold=anger, deepseek_pred=sadness, gpt4o_pred=sadness
+- `sample_0673__to_sadness`: gold=sadness, deepseek_pred=shame, gpt4o_pred=guilt
+- `sample_0675__to_fear`: gold=fear, deepseek_pred=sadness, gpt4o_pred=sadness
+- `sample_0676__to_anger`: gold=anger, deepseek_pred=fear, gpt4o_pred=fear
+- `sample_0678__to_sadness`: gold=sadness, deepseek_pred=anger, gpt4o_pred=disgust
+- `sample_0689__to_disgust`: gold=disgust, deepseek_pred=sadness, gpt4o_pred=sadness
+- `sample_0718__to_sadness`: gold=sadness, deepseek_pred=shame, gpt4o_pred=shame
+- `sample_0719__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0720__to_disgust`: gold=disgust, deepseek_pred=joy, gpt4o_pred=Not Clear
+- `sample_0721__to_fear`: gold=fear, deepseek_pred=anger, gpt4o_pred=anger
+- `sample_0729__to_disgust`: gold=disgust, deepseek_pred=sadness, gpt4o_pred=sadness
+- `sample_0736__to_shame`: gold=shame, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0755__to_sadness`: gold=sadness, deepseek_pred=shame, gpt4o_pred=shame
+- `sample_0759__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0762__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0763__to_disgust`: gold=disgust, deepseek_pred=anger, gpt4o_pred=anger
+- `sample_0774__to_fear`: gold=fear, deepseek_pred=sadness, gpt4o_pred=sadness
+- `sample_0776__to_fear`: gold=fear, deepseek_pred=sadness, gpt4o_pred=guilt
+- `sample_0781__to_disgust`: gold=disgust, deepseek_pred=sadness, gpt4o_pred=sadness
+- `sample_0785__to_sadness`: gold=sadness, deepseek_pred=fear, gpt4o_pred=fear
+- `sample_0791__to_fear`: gold=fear, deepseek_pred=anger, gpt4o_pred=anger
+- `sample_0791__to_sadness`: gold=sadness, deepseek_pred=anger, gpt4o_pred=anger
+- `sample_0806__to_fear`: gold=fear, deepseek_pred=anger, gpt4o_pred=sadness
+- `sample_0813__to_sadness`: gold=sadness, deepseek_pred=shame, gpt4o_pred=shame
+- `sample_0834__to_fear`: gold=fear, deepseek_pred=guilt, gpt4o_pred=Frustration
+- `sample_0837__to_fear`: gold=fear, deepseek_pred=anger, gpt4o_pred=guilt
+- `sample_0839__to_anger`: gold=anger, deepseek_pred=fear, gpt4o_pred=fear
+- `sample_0840__to_disgust`: gold=disgust, deepseek_pred=sadness, gpt4o_pred=anger
+- `sample_0848__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0863__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0864__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0868__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0869__to_sadness`: gold=sadness, deepseek_pred=anger, gpt4o_pred=disgust
+- `sample_0870__to_anger`: gold=anger, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0872__to_sadness`: gold=sadness, deepseek_pred=guilt, gpt4o_pred=guilt
+- `sample_0882__to_fear`: gold=fear, deepseek_pred=anger, gpt4o_pred=Frustration
+- `sample_0882__to_sadness`: gold=sadness, deepseek_pred=anger, gpt4o_pred=anger
+- `sample_0885__to_sadness`: gold=sadness, deepseek_pred=shame, gpt4o_pred=shame
+- `sample_0886__to_fear`: gold=fear, deepseek_pred=anger, gpt4o_pred=anger
+- `sample_0887__to_disgust`: gold=disgust, deepseek_pred=anger, gpt4o_pred=Not Clear
+- `sample_0899__to_fear`: gold=fear, deepseek_pred=sadness, gpt4o_pred=sadness
+- `sample_0908__to_disgust`: gold=disgust, deepseek_pred=sadness, gpt4o_pred=sadness
+- `sample_0926__to_anger`: gold=anger, deepseek_pred=sadness, gpt4o_pred=sadness
+- `sample_0930__to_anger`: gold=anger, deepseek_pred=guilt, gpt4o_pred=guilt

@@ -1,0 +1,24 @@
+{
+  "holdout_file": "appraisal_recovery_training/data/appraisal_recovery_task2_splits/test_unfiltered.jsonl",
+  "source_scenarios": "atypical/dialog/combined_scenarios.jsonl",
+  "source_dialogs": "atypical/dialog/dialogs.jsonl",
+  "output_root": "appraisal_recovery_training/data/appraisal_recovery_holdout_eval",
+  "question_rows": 273,
+  "unique_scenarios": 183,
+  "dimension_counts": {
+    "attention": 30,
+    "certainty": 44,
+    "circumstance": 54,
+    "effort": 35,
+    "pleasantness": 55,
+    "responsibility_control": 55
+  },
+  "emotion_counts": {
+    "anger": 84,
+    "disgust": 31,
+    "fear": 32,
+    "guilt": 30,
+    "sadness": 88,
+    "shame": 8
+  }
+}

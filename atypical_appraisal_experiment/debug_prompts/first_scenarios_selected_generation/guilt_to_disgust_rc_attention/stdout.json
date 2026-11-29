@@ -1,0 +1,61 @@
+{
+  "id": "sample_0001__to_disgust",
+  "source_sampleid": "sample_0001",
+  "source_emotion": "guilt",
+  "emotion": "disgust",
+  "seed_event": "I could not help a friend when she was really in need of help because I had already promised to be somewhere else that week and could not let that person down.",
+  "scenario": "The person was unable to assist a friend who needed help urgently because of a prior commitment scheduled for that same week. The friend's emergency arose suddenly, conflicting with plans that had been finalized weeks earlier by someone else. While discussing the situation, the person momentarily looked away as if wanting to disengage from the topic. Fully aware of the timing and the overlap between the two obligations, the person sent a brief email to notify another contact about a last-minute change in plans.",
+  "appraisals": {
+    "attention": {
+      "value": 0,
+      "scenario_expansion": "The person briefly looked away from the conversation as if eager to disengage from anything related to the friend's unmet need.",
+      "appraisal_expansion": "The person saw no reason to continue focusing on the friend's situation, deciding it was easier to focus on their other commitment."
+    },
+    "certainty": {
+      "value": 3,
+      "scenario_expansion": "The person had no doubts about the timing of their prior commitment and exactly how it conflicted with the friend's need for help.",
+      "appraisal_expansion": "The person immediately understood how both schedules overlapped and felt absolutely sure about the impossibility of helping their friend that week."
+    },
+    "effort": {
+      "value": 1,
+      "scenario_expansion": "The person forwarded a quick email to notify another contact of the last-minute change in plans.",
+      "appraisal_expansion": "The person understood their role as minor, involving minimal effort without further commitment or follow-up."
+    },
+    "pleasantness": {
+      "value": 0,
+      "appraisal_expansion": "The person saw the decision to prioritize their prior commitment as necessary but deeply unpleasant due to what it caused in the larger situation."
+    },
+    "responsibility_control": {
+      "value": 0,
+      "scenario_expansion": "The person's schedule for that week had been planned and finalized by someone else long before their friend's request was made.",
+      "appraisal_expansion": "The person felt their role in the situation was passive and rooted in preexisting circumstances, leaving them no chance to influence the outcome."
+    },
+    "circumstance": {
+      "value": 0,
+      "scenario_expansion": "The friend's emergency arose at the last moment, clashing with arrangements that had been locked in weeks earlier by others involved.",
+      "appraisal_expansion": "The person interpreted the conflict as something caused entirely by circumstances beyond either person's control."
+    }
+  },
+  "original_appraisal_values": {
+    "attention": 1,
+    "certainty": 3,
+    "effort": 0,
+    "pleasantness": 0,
+    "responsibility_control": 2,
+    "circumstance": 1
+  },
+  "converted_appraisal_values": {
+    "responsibility_control": 0,
+    "attention": 0
+  },
+  "generation_appraisal_values": {
+    "attention": 0,
+    "certainty": 3,
+    "effort": 1,
+    "pleasantness": 0,
+    "responsibility_control": 0,
+    "circumstance": 0
+  },
+  "source_file": "/home/jiawen/AppraisalBench_6dim/atypical_appraisal_framing/2d/seed/guilt_to_disgust_rc_attention.jsonl",
+  "model": "gpt-4o"
+}

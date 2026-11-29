@@ -1,0 +1,54 @@
+{
+  "created_at": "20260519_001556",
+  "random_seed": 20260520,
+  "emotion_source_dataset": "1emotion_recognition_base",
+  "appraisal_source_dataset": "3appraisal_inference_base",
+  "excluded_from_datasets": [
+    "emotion_recognition_kk",
+    "emotion_recognition_jx"
+  ],
+  "excluded_scenario_ids": [
+    "sample_0105",
+    "sample_0252",
+    "sample_0254",
+    "sample_0300",
+    "sample_0340",
+    "sample_0423",
+    "sample_0444",
+    "sample_0537",
+    "sample_0542",
+    "sample_0677",
+    "sample_0695",
+    "sample_0869",
+    "sample_0883",
+    "sample_0896"
+  ],
+  "selection_rule": "From unanswered records in 1emotion_recognition_base after excluding kk/jx sample_ids; one scenario_id sampled per emotion.",
+  "candidate_counts_after_exclusion": {
+    "anger": 8,
+    "disgust": 7,
+    "fear": 6,
+    "guilt": 5,
+    "joy": 3,
+    "sadness": 5,
+    "shame": 6
+  },
+  "selected_by_emotion": {
+    "anger": "sample_0316",
+    "disgust": "sample_0339",
+    "fear": "sample_0292",
+    "guilt": "sample_0810",
+    "joy": "sample_0613",
+    "sadness": "sample_0017",
+    "shame": "sample_0241"
+  },
+  "selected_ids_order": [
+    "sample_0316",
+    "sample_0339",
+    "sample_0292",
+    "sample_0810",
+    "sample_0613",
+    "sample_0017",
+    "sample_0241"
+  ]
+}

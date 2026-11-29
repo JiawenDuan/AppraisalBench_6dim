@@ -1,0 +1,3 @@
+group,correct,total,accuracy
+rule1,64,118,0.5423728813559322
+rule2,159,298,0.5335570469798657

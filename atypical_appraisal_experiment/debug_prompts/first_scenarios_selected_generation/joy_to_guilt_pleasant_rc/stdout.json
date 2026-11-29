@@ -1,0 +1,61 @@
+{
+  "id": "sample_0009__to_guilt",
+  "source_sampleid": "sample_0009",
+  "source_emotion": "joy",
+  "emotion": "guilt",
+  "seed_event": "I found some money in the street.",
+  "scenario": "The person noticed some money on the pavement while walking and, after approaching, immediately identified it as legitimate currency. They bent down, briefly paused to pick it up, and then tucked it away as they continued on their way. Their thoughts lingered momentarily on the unusual occurrence of finding the money. It appeared likely that the money had fallen from someone’s pocket, suggesting it was there due to an unintended mistake. The person made a deliberate choice to retrieve it after spotting it from a distance.",
+  "appraisals": {
+    "attention": {
+      "value": 1,
+      "scenario_expansion": "Though the person tucked the money away shortly after picking it up, their mind briefly lingered on the unusual moment of finding it on the pavement.",
+      "appraisal_expansion": "The person considered the event worth a passing thought but felt no need to dwell on it further after resuming their walk."
+    },
+    "certainty": {
+      "value": 3,
+      "scenario_expansion": "The person immediately recognized the bills as legitimate money lying on the pavement, with no ambiguity about their authenticity.",
+      "appraisal_expansion": "The person had no doubts about what they had found and understood the situation clearly without needing further clarification."
+    },
+    "effort": {
+      "value": 1,
+      "scenario_expansion": "Bending down to retrieve the money required only a slight pause and minimal physical action before the person continued on their way.",
+      "appraisal_expansion": "The person found the action straightforward, requiring little from them physically or mentally to deal with the situation."
+    },
+    "pleasantness": {
+      "value": 0,
+      "appraisal_expansion": "The person did not view finding the money as enjoyable or uplifting, but instead experienced the situation as unsettling or burdened with negative implications."
+    },
+    "responsibility_control": {
+      "value": 3,
+      "scenario_expansion": "The person recalled how they had noticed the money from a distance but chose to walk over and pick it up, making the decision feel deliberate and personal.",
+      "appraisal_expansion": "The person saw their choice to claim the money as the key turning point in the situation, closely linking their action to the ultimate outcome."
+    },
+    "circumstance": {
+      "value": 1,
+      "scenario_expansion": "The money seemed as though it had slipped from someone’s pocket, making its presence on the pavement feel tied to avoidable human error rather than an inevitable cause.",
+      "appraisal_expansion": "The person saw the money’s placement as something that could have been prevented if its original owner had been more careful."
+    }
+  },
+  "original_appraisal_values": {
+    "attention": 2,
+    "certainty": 3,
+    "effort": 0,
+    "pleasantness": 3,
+    "responsibility_control": 0,
+    "circumstance": 2
+  },
+  "converted_appraisal_values": {
+    "pleasantness": 0,
+    "responsibility_control": 3
+  },
+  "generation_appraisal_values": {
+    "attention": 1,
+    "certainty": 3,
+    "effort": 1,
+    "pleasantness": 0,
+    "responsibility_control": 3,
+    "circumstance": 1
+  },
+  "source_file": "/home/jiawen/AppraisalBench_6dim/atypical_appraisal_framing/2d/seed/joy_to_guilt_pleasant_rc.jsonl",
+  "model": "gpt-4o"
+}

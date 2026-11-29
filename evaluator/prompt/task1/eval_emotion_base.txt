@@ -1,0 +1,15 @@
+You are given a dialog between a experiencer and a responder about an emotionally significant event.
+
+The experiencer describes one's own experience; the responder only replies in a supportive role. Infer the discrete emotion the user felt toward the situation at the time the event happened (as the user describes it). Do not infer the assistant’s emotion. If the tone in later turns differs from the core event, prioritize the emotion that fits the event itself.
+
+Allowed labels (choose exactly one). Output the label exactly as written—same spelling and capitalization:
+
+Anger, Disgust, Fear, Guilt, Joy, Sadness, Shame, Not Clear
+
+Use Not Clear only if the evidence is genuinely insufficient. Prefer a specific emotion label.
+
+The dialog:
+
+{context_text}
+
+Output only that single label. No punctuation, no explanation, no other text.

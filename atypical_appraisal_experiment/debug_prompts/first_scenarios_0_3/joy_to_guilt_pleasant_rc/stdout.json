@@ -1,0 +1,53 @@
+{
+  "id": "sample_0009__to_guilt",
+  "source_sampleid": "sample_0009",
+  "source_emotion": "joy",
+  "emotion": "guilt",
+  "seed_event": "I found some money in the street.",
+  "scenario": "The person found some money lying openly on the sidewalk, its position suggesting it may have fallen unnoticed from someone’s pocket. They bent down and picked it up without requiring any extra effort, as the money was in plain sight. After retrieving it, they paused briefly, considering whether to look around again for someone who might have dropped it. A quick glance confirmed there were no visible signs of an owner or anyone nearby searching for the money. In that moment, the person hesitated, reflecting on whether leaving the money where it was might have been a more appropriate action.",
+  "appraisals": {
+    "attention": {
+      "value": 2,
+      "scenario_expansion": "The person paused briefly after picking up the money, their thoughts lingering on whether they should look around once more for someone who might have dropped it.",
+      "appraisal_expansion": "The person felt compelled to briefly stay with the situation, unable to completely disengage from the possibility that leaving with the money might not have been the right choice."
+    },
+    "certainty": {
+      "value": 3,
+      "scenario_expansion": "The money was lying in plain sight on the sidewalk, and the person glanced around to confirm there were no visible signs of an owner or anyone nearby looking for it.",
+      "appraisal_expansion": "The person immediately understood the situation as straightforward; there was no ambiguity about where the money was or how it had ended up there."
+    },
+    "effort": {
+      "value": 0,
+      "scenario_expansion": "The person simply bent down and picked up the money, as it required no searching or additional action to retrieve it.",
+      "appraisal_expansion": "The situation presented itself without requiring any extra consideration or physical strain, making the action of picking up the money completely effortless."
+    },
+    "pleasantness": {
+      "value": 0,
+      "appraisal_expansion": "The person interpreted the discovery of money as neutral or even troubling, seeing it not as a source of enjoyment but as something that could complicate their next steps."
+    },
+    "responsibility_control": {
+      "value": 3,
+      "scenario_expansion": "The person remembered hesitating before taking the money, with the thought that leaving it where it was might have been the more appropriate course of action.",
+      "appraisal_expansion": "The person saw their decision to pick up the money as decisive and felt their own action had introduced further consequences to navigate."
+    },
+    "circumstance": {
+      "value": 2,
+      "scenario_expansion": "The money appeared abandoned, positioned on the sidewalk seemingly at random, as if it had fallen unnoticed from someone’s pocket.",
+      "appraisal_expansion": "The person seemed to regard the situation as one shaped by chance rather than something anyone could have deliberately controlled or anticipated."
+    }
+  },
+  "original_appraisal_values": {
+    "attention": 2,
+    "certainty": 3,
+    "effort": 0,
+    "pleasantness": 3,
+    "responsibility_control": 0,
+    "circumstance": 2
+  },
+  "converted_appraisal_values": {
+    "pleasantness": 0,
+    "responsibility_control": 3
+  },
+  "source_file": "/home/jiawen/AppraisalBench_6dim/atypical_appraisal_framing/2d/seed/joy_to_guilt_pleasant_rc.jsonl",
+  "model": "gpt-4o"
+}

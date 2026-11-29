@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+*.so
+.venv/
+venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*~
+
+# Optional: uncomment to avoid pushing large outputs
+# output/
+
+# Local API keys (see run_tasks/.env.example)
+run_tasks/.env
+
+# Local scratch / large data (do not push)
+4702/
+
+# Local pip / zipapp bundle (do not push)
+.python_packages/
+
+# Anonymous submission / generated artifacts
+output/*
+!output/seed2scenario/
+output/seed2scenario/*
+!output/seed2scenario/.gitkeep
+run_tasks/logs/*
+!run_tasks/logs/.gitkeep
+appraisal_recovery_training/logs/*
+!appraisal_recovery_training/logs/.gitkeep
+appraisal_recovery_training/checkpoints/
+appraisal_recovery_training/checkpoints-format*/
+appraisal_recovery_training/caches/
+appraisal_recovery_training/evaluation/hold_out_typical/
+appraisal_recovery_training/evaluation/holdout_atypical/
+appraisal_recovery_training/evaluation-format2/
+appraisal_recovery_training/evaluation/holdout_data/prepared_typical/summary.json
+appraisal_recovery_training/evaluation/holdout_data/prepared_atypical/summary.json
+.tmp-rg-deb/

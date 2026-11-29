@@ -1,0 +1,107 @@
+Sentence_id	Prior_Emotion	Sentence	flagged	gpt_prediction	Attention	Certainty	Effort	Pleasant	Responsibility_Control	Circumstance
+282	Guilt	I felt ... because I could not help a friend when she was really in need of help but I had already promised to be somewhere else that week, and could not let that person down.	0	Guilt	1	3	0	0	2	1
+327	Guilt	I felt ... when my aunt died as I hadn’t seen her properly for a while. It stirred up lots of feelings of ..., especially the fact that I hadn’t had much time with my family. I felt ... that I hadn’t bothered.	0	Guilt	3	2	2	0	1	2
+298	Guilt	I felt ... because I ate a cake. I am on a diet and I should have stuck to it.	0	Guilt	0	3	1	0	3	0
+335	Guilt	I felt ... when I had an extra marital affair. When the affair was discovered, I realised how selfish I had been and the hurt that I had caused.	0	Guilt	0	1	2	0	2	0
+321	Guilt	I felt ... when I didn’t take my cat to the vets for a while and she got ill. I felt ... and thought it was my fault, even though it wasn’t. I couldn’t focus on anything because I felt so guilty.	0	Guilt	1	1	1	0	3	1
+359	Guilt	I felt ... because I drank way too much, knowing that I had things to do the next day.	0	Guilt	0	2	0	0	3	0
+299	Guilt	I felt ... when I forgot to set an alarm and was 2 hours late to go and let my mum's dog out for a walk and feed him.	0	Guilt	3	2	1	0	1	0
+358	Guilt	I felt ... because I witnessed an event of vandalism by a group of youths to a piece of lifesaving equipment today, and did not stop to try to correct the damage.	0	Guilt	1	3	0	0	2	0
+314	Guilt	I felt ... because I forgot my friend's birthday.	0	Guilt	1	2	1	0	1	0
+312	Guilt	I felt ... when I lost my sister's necklace that I had borrowed.	0	Guilt	1	2	1	0	2	1
+352	Guilt	I felt ... because I finished with a boyfriend who hadn't done anything wrong.	0	Guilt	1	3	1	0	3	0
+351	Guilt	I felt ... when I lost a necklace that a friend had lent to me. It has sentimental value to her and I felt very ... for not taking more care of it.	0	Guilt	2	2	1	0	2	2
+290	Guilt	I felt ... because I lied to my partner about having an affair.	0	Guilt	0	2	1	0	3	0
+313	Guilt	I felt ... because I had arranged to meet friends after work one evening for a catch up. I got engrossed in my work and didn't feel time slipping by. When I realised I was late, I made a rush to meet up with my friends. I was 45 mins late and felt very ... for leaving them waiting.	0	Guilt	2	2	1	0	2	0
+285	Guilt	I felt ... when I was awarded a grant and a friend, who is worse off than me, was refused.	0	Guilt	2	2	1	1	1	1
+322	Guilt	I feel ... because I didn't thank my parent enough.	0	Guilt	2	2	1	0	3	0
+345	Guilt	I felt ... when I had to leave my dog, whilst I went on holiday. I already felt ..., but when I said goodbye to her, she looked so sad which made me feel even worse. The ... continued whilst I was away when I heard she was pining for me at the door.	0	Guilt	2	2	2	0	1	1
+306	Guilt	I felt ... that I moved away to another country from my family as I met my partner. Although my children are now older and both have their own lives, I feel I should be nearer them to support them.	0	Guilt	2	2	2	0	3	0
+339	Guilt	I felt ... because I accidentally killed my pet fish by decorating his tank with untreated sand.	0	Guilt	2	2	2	0	2	0
+325	Guilt	I felt ... when I forgot a relative's birthday.	0	Guilt	3	2	0	0	2	0
+287	Guilt	I felt ... when I decided not to go to my cousins wedding because I was exhausted and couldn’t find anyone to look after my sick parent at the time. I knew she really wanted me to be there, so I felt really ... that I didn’t make it.	0	Guilt	2	2	2	0	1	2
+353	Guilt	I felt ... when I broke a glass cabinet at a party.	0	Shame	1	2	1	0	2	0
+317	Guilt	I felt ... when I told a lie to get out of an appointment, when there was not really any reason why I could not attend.	0	Guilt	0	3	0	0	3	0
+294	Guilt	I felt ... when I forgot our anniversary.	0	Guilt	3	2	0	0	2	0
+336	Guilt	I felt ... because I refused to lend money to someone, even though I could afford to do so.	0	Guilt	1	3	0	0	3	0
+292	Guilt	I felt ... because I had promised my son that I would bring him to a football game one weekend. He was looking forward to it for so long and was very excited. One day beforehand, I found out in work that I was needed to work overtime, which would mean that I would miss the match. There was nothing I could do about it, but I was feeling very ... about missing the game. When I told my son, he was so disappointed, but understood, which made my ... even worse.	0	Guilt	1	3	3	0	2	1
+320	Guilt	I felt ... because I had to make the decision to have my chocolate labrador put down, she was struggling to walk. It was a such a hard decision because I wanted to keep her with me, she was outstanding, so good and perceptive. I know she couldn't have carried on as as she was and the vet said she had lived longer than a lot of labradors, but I still felt/feel ... for having to make that decision.	0	Guilt	2	2	2	0	3	1
+295	Guilt	I feel ... because I didn't visit a friend who was unwell.	0	Guilt	2	2	1	0	3	0
+303	Guilt	I felt ... when I ate the last burrito which belonged to my sister.	0	Guilt	0	3	0	1	3	0
+283	Guilt	I felt ... because I wasn't there when my mother died.	0	Guilt	2	2	2	0	2	1
+301	Guilt	I felt ... because I encouraged a boyfriend to like me and then later split up with him. It was wrong of me to be as encouraging I was with the reservations I had.	0	Guilt	1	3	1	0	3	0
+340	Guilt	I felt ... when I smacked my dog after he weed in the house.	0	Guilt	1	3	1	0	3	0
+337	Guilt	I felt ... when I laughed at a milkman falling over.	0	Guilt	1	3	0	0	2	0
+291	Guilt	I felt ... that I moan about a life that is essentially privileged and comfortable, when there is real poverty in the world, even on the streets of my city.	0	Guilt	0	3	0	0	2	0
+293	Guilt	I felt ... at my last birthday, I got a present from my partner I didn't really want, it was expensive and I knew that we couldn't really afford it. I told him to take it back and he was very upset by it. I felt pangs of ... afterwards and knew I had dealt with it all wrong as the gift was given out of love and I responded with what appeared to be spite.	0	Guilt	2	2	2	0	2	0
+319	Guilt	I felt ... when I did not get round to doing the minutes of a meeting for almost three weeks.	0	Guilt	1	3	0	0	2	1
+330	Guilt	I felt ... because I forgot a friend's birthday.	0	Guilt	3	2	0	0	1	1
+297	Guilt	I felt ... because I failed to save the life of a mouse. My cat had brought a mouse into the house and it escaped her clutches and dashed into a waste paper bin. Instead of doing something constructive such as covering the bin or picking it up off the floor, I just screamed and jumped on the furniture. This allowed my cat to recapture the mouse and I have felt ... for not saving that mouse from that day.	0	Guilt	1	2	2	0	2	0
+309	Guilt	I felt ... when my mate died and I wasn't there to help him.	0	Guilt	1	2	3	0	2	3
+323	Guilt	I feel ... that I am sitting at home eating too much when there are people starving in the world, and regular adverts on certain cable tv channels reminds me of this.	0	Guilt	2	3	1	0	3	0
+346	Guilt	I felt ... when I forgot to pick someone up for a lift.	0	Guilt	2	2	0	0	2	0
+326	Guilt	I felt ... when I ran over a bird on the road.	0	Guilt	1	3	1	0	2	1
+944	Guilt	I felt ... because I forgot to do something that I promised I would do for someone.	0	Guilt	3	1	1	0	2	0
+972	Guilt	I felt ... when I stole a pencil from a shop by mistake, but went too far away to return it.	0	Guilt	1	3	1	0	2	0
+960	Guilt	I felt ... when I left the house and forgot to lock up, not realising my mistake for several hours.	0	Guilt	2	1	1	0	1	0
+920	Guilt	I felt ... when I told my boyfriend his favourite programme wasn’t on the telly because he watches it all the time and I wanted to watch something else.	0	Guilt	1	1	1	0	3	0
+897	Guilt	I feel … because we are staying home on New Year's Eve and I should perhaps have organised something for the kids.	0	Guilt	2	2	0	0	3	0
+949	Guilt	I felt ... when I encouraged my mother to report a dangerous driver, then she got attacked and nearly died by the driver when the police told the person she reported that it was her that did it. I felt ... because it was my fault she even went to the police about it in the first place and I nearly caused her to die.	0	Guilt	2	1	1	0	1	0
+936	Guilt	I felt ... by not letting my sister help me sort out my bedroom, after she offered.	0	Guilt	1	2	0	0	3	0
+909	Guilt	I felt … when I had not done a job for a friend that I had promised to do.	0	Guilt	1	3	1	0	3	0
+937	Guilt	I felt ... when competing in a competition and I took the winning spot just seconds before the contest was over. The person that was bumped down to second was a child and they were very upset at losing. I hadn’t intentionally overtaken them and felt really ... about making them sad.	0	Guilt	1	3	0	1	2	0
+911	Guilt	I felt … when I crashed my grandfather's car.	0	Guilt	2	2	2	0	2	1
+963	Guilt	I felt ... when I ate a large amount of cake.	0	Guilt	0	3	0	1	3	0
+906	Guilt	I feel … because I have forgotten to renew my library books and those of my elderly neighbour and was worried that she would get a fine.	0	Guilt	3	1	1	0	1	0
+923	Guilt	I feel ... because I look back on my younger school days and I wasn't very nice to some people.  Even now it still bothers me that I could have been like that when I wouldn't dream of being horrible to someone as an adult.	0	Guilt	1	2	2	0	2	0
+907	Guilt	I felt … because I didn't really want my eldest son to come over for Christmas when I should have left old feelings aside.	0	Guilt	0	2	3	0	2	0
+924	Guilt	I feel ... because I didn't spend as much time as I should with my ill brother before he died.	0	Guilt	2	2	3	0	2	1
+893	Guilt	I felt … when I let my dog out in the garden one and then forgot and went to bed in the morning the poor thing was crying outside the door.	0	Guilt	3	3	0	0	2	0
+953	Guilt	I felt ... when I overindulged.	0	Guilt	0	3	0	0	3	0
+948	Guilt	I felt ... when I lied to my friend and said I was going out but I wasn’t.	0	Guilt	0	3	0	0	3	0
+894	Guilt	I feel … because I didn't help my son as much as I could have.	0	Guilt	1	2	1	0	3	0
+939	Guilt	I felt ... when our cats was mauled because the night before we found her I had passed her in the garden she lay in and the ... of that still bothers me, was she alive? Even the fact she was out in the cold all night.	0	Guilt	3	2	2	0	1	2
+931	Guilt	I felt ... when I participated in gossip at work.	0	Guilt	1	3	0	0	3	0
+927	Guilt	I felt ... because I ate the last bit of trifle and denied it when someone didn't have any.	0	Guilt	0	3	0	0	3	0
+928	Guilt	I felt ... when I took some cute little miniature tiles from a display in a shop.	0	Guilt	0	3	0	0	3	0
+946	Guilt	I felt ... when I watched a documentary that showed footage of farms of pigs and chickens and as a meat eater I felt awful guilt at how they are treated.	0	Guilt	1	3	0	0	0	0
+962	Guilt	I felt ... because I make my parents’ problems worse because my income is minimal and not really enough to support all of us, but neither of them can work. I feel ... because I don’t have enough to get what they need and they get angry about it.	0	Guilt	2	2	2	0	2	0
+932	Guilt	I felt ... when, as a University student, I went nightclubbing and, having got home, needed cigarettes and decided to drive to the shop at 3am. I shouldn't have done it as I had too much to drink and I felt very guilty about it the next day. Luckily, it hadn't resulted in anything untoward but it was the only time it ever happened.	0	Guilt	1	3	0	0	2	0
+956	Guilt	I felt ... because I was unable to attend my son’t concert, because of work commitments.	0	Guilt	2	2	2	0	1	2
+935	Guilt	I felt ... when I spoiled a surprise party that was planned for someone that we knew at the time.  I had done this without thinking and the people planing the party showed their displeasure with me.	0	Guilt	1	3	0	0	2	0
+895	Guilt	I felt … when I did not stay to do New Year with my parents.	0	Guilt	2	2	1	0	3	0
+900	Guilt	I felt … when me and my partner have caught a cold and our friend was expecting us to go to theirs for New Year's Eve and we bailed to stay at home feeling sorry for ourselves! I felt … to let our friends down.	0	Guilt	1	2	0	0	1	1
+926	Guilt	I feel ... when I walk by homeless people on the street.	0	Guilt	0	3	1	0	1	1
+952	Guilt	I felt ... because my Grandmother, 8 years ago, was in a nursing home and was only given a short time to live as she was very ill. On the day she died, my Mum phoned me to tell me she had gotten worse and to come see her but, I took my time thinking a few hours wouldn't make a difference but, it did and I arrived less than 20 minutes after she passed away. I have felt ... about that ever since as I should have been there, not only to say goodbye but also for my Mum to support her.	0	Guilt	2	2	2	0	2	1
+934	Guilt	I felt ... when I went on holiday and left our cat behind.	0	Guilt	2	1	1	0	3	0
+965	Guilt	I felt ... because I was a bit late to lead a children's group and it meant someone else was worried.	0	Guilt	2	2	1	0	2	0
+913	Guilt	I felt … because some friends were having a get together but didn't want a certain person invited so I had to lie to them where I was going.	0	Guilt	0	3	0	0	2	0
+968	Guilt	I felt ... when I walked past some rubbish on a street and should have picked it up and disposed of it - but didn't.	0	Guilt	1	3	0	0	2	0
+914	Guilt	I felt … because I bought two cakes one for me and one for my partner but I ate them both before he got home and didn't tell him I'd bought them.	0	Guilt	0	3	0	0	3	0
+918	Guilt	I felt … when I told friends I was not well to avoid meeting them.	0	Guilt	0	3	0	0	3	0
+973	Guilt	I felt ... because I was supposed to buy an urgent item for my partner but I forgot and the shops were closed by the time I remembered.	0	Guilt	3	2	1	0	2	0
+903	Guilt	I felt … because I did not spend so much in Christmas gifts on my mum's cousin as she spent on me.	0	Guilt	0	3	0	0	2	0
+941	Guilt	I felt ... when I bumped into a neighbour in the supermarket who I usually ignore because she lets her kids run riot but then I felt ... that maybe I was being unnecessarily harsh.	0	Guilt	2	2	0	0	2	0
+929	Guilt	I felt ... when I couldn’t visit my mum every day, whilst she was in hospital.	0	Guilt	3	2	2	0	1	1
+916	Guilt	I felt … when I couldn’t help at my children’s school fair, because I had to work.	0	Guilt	2	3	1	0	1	1
+959	Guilt	I felt ... at work by not going upstairs to see if there was washing up that needed doing before I left work.	0	Guilt	1	2	0	0	3	0
+919	Guilt	I felt … because I forgot to buy Christmas presents for a friend.	0	Guilt	2	2	0	0	1	0
+938	Guilt	I felt ... for denying to offer my kids what they demanded of me.	0	Guilt	3	2	2	0	3	0
+908	Guilt	I felt … because my husband had spent a lot of money on buying me a new mobile phone that I had wanted for a long period of time. He had brought it to me for Christmas but I felt … that he had spent so much money on something that I just wanted rather than needing.	0	Guilt	2	3	0	1	0	0
+967	Guilt	I felt ... when I told a friend I was ill when I was supposed to be meeting them when I really just wanted a night in front of the tv.	0	Guilt	0	3	0	0	3	0
+950	Guilt	I felt ... after I ate a whole box of chocolates in secret over Christmas when I was supposed to be sharing them, just because I was greedy.	0	Guilt	0	3	0	0	3	0
+947	Guilt	I felt ... as I forgot my dad’s birthday once when I was younger.	0	Guilt	1	2	0	0	2	0
+954	Guilt	I felt ... when I took my Dad's scissors from his drawer when I was not supposed to.	0	Guilt	0	3	0	0	3	0
+915	Guilt	I felt … because I broke the rules.	0	Guilt	1	3	0	1	3	0
+955	Guilt	I felt ... because I looked around my neighbours ornaments and photo frames when they asked me to get a key for them to give to the porter.	0	Guilt	1	3	0	1	2	0
+961	Guilt	I feel ... when I don’t take my dog for a walk because its hammering down with rain.	0	Guilt	1	3	0	0	2	1
+922	Guilt	I felt very ... when I lied to my mother.	0	Guilt	0	3	0	0	3	0
+969	Guilt	I felt ... because I had been quite harsh to my partner because he had really annoyed me and I should have just taken a minute to calm down rather than saying something rude.	0	Guilt	1	2	1	0	2	0
+940	Guilt	I feel ... for eating chocolate when I know I should choose healthy things.	0	Guilt	0	3	0	0	3	0
+957	Guilt	I felt ... when I lied to my wife.	0	Guilt	0	3	0	0	3	0
+925	Guilt	I felt ... when I forgot our wedding anniversary.	0	Guilt	2	2	0	0	1	0
+958	Guilt	I felt ... when I lied to my partner.	0	Guilt	0	3	1	0	3	0
+945	Guilt	I felt ... when I told a friend I was not well to avoid meeting them.	0	Guilt	0	3	1	0	3	0
+917	Guilt	I felt … when the cost of a reunion meal with an old friend was spilt fifty-fifty, even though I'm sure I earn substantially more than him these days.	0	Guilt	0	3	0	0	1	0
+311	Guilt	I felt ... when I had a car accident and put two teenagers boys in hospital.	0	Guilt	3	1	2	0	2	0
+356	Guilt	I felt ... because I hoard things rather than be parted with them. I'm sure they'd be better use with someone else, but I keep in case things would 'come in'.	0	Guilt	1	3	1	0	3	0

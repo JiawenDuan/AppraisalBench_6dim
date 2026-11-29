@@ -1,0 +1,16 @@
+{
+  "name": "typical",
+  "source_split": "appraisal_recovery_training/data/appraisal_recovery_typical_task2_splits/test_unfiltered.jsonl",
+  "source_scenarios": "output/seed2scenario/scenarios.jsonl",
+  "source_dialogs": "output/dialog/gpt4o/dialog.jsonl",
+  "num_split_rows": 929,
+  "num_unique_scenarios": 572,
+  "num_scenarios_written": 572,
+  "num_dialogs_written": 572,
+  "missing_scenarios": 0,
+  "missing_dialogs": 0,
+  "outputs": {
+    "scenarios": "appraisal_recovery_training/data/appraisal_recovery_typical_task2_splits/test_emotion_scenarios.jsonl",
+    "dialogs": "appraisal_recovery_training/data/appraisal_recovery_typical_task2_splits/test_emotion_dialogs.jsonl"
+  }
+}

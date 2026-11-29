@@ -1,0 +1,61 @@
+{
+  "id": "sample_0009__to_disgust",
+  "source_sampleid": "sample_0009",
+  "source_emotion": "joy",
+  "emotion": "disgust",
+  "seed_event": "I found some money in the street.",
+  "scenario": "The person noticed some crumpled money partially stuck under damp leaves on the street. The bills were clearly recognizable as legitimate currency, with distinct markings and texture confirming their authenticity. The money appeared abandoned or accidentally dropped, with no visible indication of who might have left it. Nearby, the area showed signs of recent foot traffic, such as broken twigs and scattered items, suggesting it may have been dropped by a passerby. The person hesitated briefly before using a stick to nudge the wet leaves aside, uncovering the bills without directly touching them.",
+  "appraisals": {
+    "attention": {
+      "value": 0,
+      "scenario_expansion": "The money was crumpled and partially stuck under some wet leaves, making it easy to overlook but not something the person felt compelled to examine further.",
+      "appraisal_expansion": "The person glanced at the scene briefly and chose to move past it without lingering or engaging any more than necessary."
+    },
+    "certainty": {
+      "value": 3,
+      "scenario_expansion": "The bills were clearly visible as legitimate currency, marked and textured in a way that left no ambiguity about their authenticity.",
+      "appraisal_expansion": "The person was entirely confident that it was, without a doubt, real money lying in the street and required no further inspection to confirm its status."
+    },
+    "effort": {
+      "value": 1,
+      "scenario_expansion": "The person hesitated and had to nudge damp leaves aside with a stick, attempting to uncover the bills fully without getting their hands dirty.",
+      "appraisal_expansion": "The person experienced the action as requiring minor physical effort, enough to engage briefly but not something that took significant time or energy."
+    },
+    "pleasantness": {
+      "value": 0,
+      "appraisal_expansion": "The person saw the discovery as distasteful, feeling no enjoyment from encountering something dirty and neglected in such a setting."
+    },
+    "responsibility_control": {
+      "value": 0,
+      "scenario_expansion": "The money appeared abandoned or dropped accidentally by an unknown passerby, with no indication or feasible way to trace how it came to be there.",
+      "appraisal_expansion": "The person felt no connection to how the money ended up on the street and saw its presence as unrelated to anything they did or could have influenced."
+    },
+    "circumstance": {
+      "value": 1,
+      "scenario_expansion": "The surrounding area showed signs of recent foot traffic, like broken twigs and scattered items, hinting that someone careless could have dropped the money.",
+      "appraisal_expansion": "The person considered the situation as potentially avoidable through someone else’s decisions, imagining that a little more attention could have prevented it."
+    }
+  },
+  "original_appraisal_values": {
+    "attention": 2,
+    "certainty": 3,
+    "effort": 0,
+    "pleasantness": 3,
+    "responsibility_control": 0,
+    "circumstance": 2
+  },
+  "converted_appraisal_values": {
+    "pleasantness": 0,
+    "attention": 0
+  },
+  "generation_appraisal_values": {
+    "attention": 0,
+    "certainty": 3,
+    "effort": 1,
+    "pleasantness": 0,
+    "responsibility_control": 0,
+    "circumstance": 1
+  },
+  "source_file": "/home/jiawen/AppraisalBench_6dim/atypical_appraisal_framing/2d/seed/joy_to_disgust_pleasant_attention.jsonl",
+  "model": "gpt-4o"
+}

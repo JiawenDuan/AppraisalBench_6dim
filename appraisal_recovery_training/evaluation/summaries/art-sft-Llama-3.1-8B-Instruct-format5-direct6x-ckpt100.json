@@ -1,0 +1,18 @@
+{
+  "metric": "micro accuracy",
+  "delta": "CoT SFT minus Direct SFT",
+  "models": {
+    "direct_sft": "art-sft-Llama-3.1-8B-Instruct-format5-direct6x-ckpt100",
+    "cot_sft": "llama3.1-8b-instruct-trainonly-normal2x-cot4x-epoch6-ckpt200"
+  },
+  "overview": {
+    "congruent": {
+      "emotion_recognition": {"direct_sft": 70.1, "cot_sft": 68.36, "delta_pp": -1.74},
+      "appraisal_recovery": {"direct_sft": 43.49, "cot_sft": 43.49, "delta_pp": 0.0}
+    },
+    "incongruent": {
+      "emotion_recognition": {"direct_sft": 51.37, "cot_sft": 54.1, "delta_pp": 2.73},
+      "appraisal_recovery": {"direct_sft": 39.93, "cot_sft": 44.69, "delta_pp": 4.76}
+    }
+  }
+}

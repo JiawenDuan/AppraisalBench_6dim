@@ -1,0 +1,17 @@
+In cognitive appraisal theory, appraisals are how the person evaluates what the event means for them.
+
+Seed event (what happened):
+
+My 2 year old broke her leg, and we felt helpless to assist her.
+
+Below are seven lines (A–G). Each is a candidate appraisal of that event from an angle common in cognitive appraisal work. Using appraisal theory, pick the line that best captures the Experiencer's appraisal along Attention.
+
+A. No amount of information or action seemed to alleviate the person's sense of endless effort, as they cycled through worry and strategies without a clear endpoint.
+B. The person saw the sequence of events as beyond their control, feeling that the accident stemmed from the unpredictable environment rather than any direct action they took.
+C. The person viewed the accident as something that might have been mitigated with swift and effective intervention, as opposed to being entirely inevitable.
+D. The person felt magnetically drawn to the unfolding situation, unable to detach until they fully understood every aspect of their child's condition and care.
+E. The person felt that they could grasp only a few aspects of the situation clearly, leaving many parts still unclear and open to interpretation.
+F. The person recognized that their ability to steer the conversation or make confident decisions in the situation was minimal.
+G. The person experienced the situation as deeply distressing, with no part of it offering any comfort or relief.
+
+Answer with only A or B or C or D or E or F or G.

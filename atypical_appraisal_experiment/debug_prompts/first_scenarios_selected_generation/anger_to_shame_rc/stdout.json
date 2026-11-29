@@ -1,0 +1,60 @@
+{
+  "id": "sample_0010__to_shame",
+  "source_sampleid": "sample_0010",
+  "source_emotion": "anger",
+  "emotion": "shame",
+  "seed_event": "I was driving earlier and cyclists cut in front of me when it was my right of way.",
+  "scenario": "While driving earlier in heavy afternoon traffic, the person encountered a group of cyclists who unexpectedly cut in front of their vehicle from a side street. The cyclists merged into the lane without signaling or checking for approaching cars. The person quickly slammed the brakes and swerved slightly to avoid a collision, gripping the steering wheel tightly to track the cyclists’ movements. Briefly glancing in the rearview mirror afterward, they shifted their focus back to navigating the busy roadway. The person realized they might have been driving slightly faster than usual as they approached the intersection, which could have affected their reaction timing. The congested traffic patterns created unpredictable gaps in the flow, encouraging the cyclists to take bold and risky actions to cross.",
+  "appraisals": {
+    "attention": {
+      "value": 1,
+      "scenario_expansion": "The person glanced briefly in the rearview mirror after the near miss, but their attention quickly returned to navigating the heavy traffic ahead.",
+      "appraisal_expansion": "The person felt it was sufficient to acknowledge what had happened before redirecting their focus back to the road."
+    },
+    "certainty": {
+      "value": 0,
+      "scenario_expansion": "The cyclists appeared suddenly from a side street, merging unpredictably into the lane ahead without signaling or checking for cars.",
+      "appraisal_expansion": "The person could not fully understand the cyclists' actions in the moment, as their sudden movement felt erratic and left little time to process how or why they had chosen to cross."
+    },
+    "effort": {
+      "value": 3,
+      "scenario_expansion": "The person slammed the brakes and swerved slightly to avoid a collision, their hands gripping the wheel tightly as they tried to track the cyclists' movements.",
+      "appraisal_expansion": "The person had to react sharply and quickly to avoid hitting the cyclists, which required full attention and a rush of physical action in a tense, high-stakes situation."
+    },
+    "pleasantness": {
+      "value": 0,
+      "appraisal_expansion": "The person experienced the situation as disruptive and frustrating, with no redeeming qualities or positive feelings."
+    },
+    "responsibility_control": {
+      "value": 3,
+      "scenario_expansion": "The person realized they might have been driving slightly faster than usual as they approached the intersection, which could have made their reaction time tighter when the cyclists cut in.",
+      "appraisal_expansion": "The person viewed their own driving choices—especially their speed and attentiveness—as a significant factor in how dangerously close the situation became."
+    },
+    "circumstance": {
+      "value": 0,
+      "scenario_expansion": "The heavy afternoon traffic created unpredictable gaps in the flow, which seemed to encourage the cyclists to take bold and risky chances to cross.",
+      "appraisal_expansion": "The person felt that the hectic traffic conditions had set the stage and pressured the cyclists to act rashly, making it a situation shaped by external factors."
+    }
+  },
+  "original_appraisal_values": {
+    "attention": 2,
+    "certainty": 1,
+    "effort": 3,
+    "pleasantness": 0,
+    "responsibility_control": 0,
+    "circumstance": 0
+  },
+  "converted_appraisal_values": {
+    "responsibility_control": 3
+  },
+  "generation_appraisal_values": {
+    "attention": 1,
+    "certainty": 0,
+    "effort": 3,
+    "pleasantness": 0,
+    "responsibility_control": 3,
+    "circumstance": 0
+  },
+  "source_file": "/home/jiawen/AppraisalBench_6dim/atypical_appraisal_framing/1d/seeds/anger_to_shame_rc.jsonl",
+  "model": "gpt-4o"
+}

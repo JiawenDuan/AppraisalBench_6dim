@@ -1,0 +1,47 @@
+Sentence_id	Prior_Emotion	Sentence	flagged	gpt_prediction	Attention	Certainty	Effort	Pleasant	Responsibility_Control	Circumstance
+171	Disgust	I felt ... when I read that hunters had killed one of the world famous lions.	1	Sadness	2	3	0	0	0	0
+102	Disgust	I felt ... with myself for gambling more money than I could not afford.	1	Shame	0	2	2	0	3	0
+105	Disgust	I felt ... when my mom offered me curry.	1	Disgust	3	3	0	3	0	0
+160	Disgust	I feel ... when I read some of the racist posts that are allowed to pass on MSN Facebook page.	1	Anger	2	3	0	0	0	0
+89	Disgust	I felt ... because I bought a bacon sandwich from the deli and the bacon had been cremated.	1	Disgust	0	1	1	0	1	1
+161	Disgust	I felt ... because the neighbour had hidden his plans for a development from us, without feeling any remorse.	1	Anger	1	2	2	0	0	0
+92	Disgust	I felt ... when I saw a security man handling a homeless guy outside a shop, my ... was due to the fact they were not treating him like a human.	1	Anger	2	2	1	0	0	0
+118	Disgust	I felt ... when my son was slapped by a teaching assistant at school and said teaching assistant didn't tell me about it.	1	Anger	3	2	2	0	0	0
+168	Disgust	I felt ... when my mother forgot my daughter's birthday.	1	Sadness	2	1	0	0	1	0
+138	Disgust	I felt ... when I had bean soup.	1	Disgust	2	3	0	2	2	0
+157	Disgust	I felt ... when I saw an old man being attacked at a football match.	1	Fear	2	2	0	0	0	0
+137	Disgust	I felt ... when my ex-partner cheated on me numerous times. He did not even try to hide it, and when I look back on the situation I feel ...	1	Anger	2	3	2	0	0	0
+156	Disgust	I felt ... when I heard a man shouting at his girlfriend in a rather abusive manner.	1	Disgust	2	2	0	0	0	0
+140	Disgust	I felt ... when someone I knew faked having cancer to win sympathy and approval. It all came out afterwards, and people had given money, time and energy into him.	1	Disgust	2	3	0	0	0	0
+97	Disgust	I felt ... when I was at a football game watching my favourite team, who were playing at home against their biggest local rivals. This was an important game in the season and involved silverware. My team was not really playing well and it showed at half time, as my team was losing. Hoping that things would turn around, I remember thinking that my team could still win this but this was not the way it worked out. My team was well beaten, the rival fans were jeering and I was absolutely ...	1	Sadness	2	2	0	1	0	1
+167	Disgust	I feel ... when I read about a recent case of animal cruelty in the newspaper.	1	Disgust	1	3	0	0	0	0
+179	Disgust	I felt ... reading about the life of the Kardashians.	1	Disgust	1	3	0	0	1	0
+130	Disgust	I feel ... when I see news headlines on television of how people have not cared for their children or have abused them.	1	Disgust	2	2	1	0	1	0
+131	Disgust	I feel ... when I see how some people live on television.	1	Disgust	1	3	0	0	0	0
+146	Disgust	I felt ... when I saw somebody kicking their dog.	1	Anger	2	3	0	0	0	0
+163	Disgust	I felt ... when my ex husband threatened me and put me down in front of my children.	1	Fear	2	1	3	0	0	0
+134	Disgust	I felt ... with my family that they voted for BREXIT and so ultimately to deport their Scottish born family member when this destroys the UK.	1	Anger	2	3	2	0	0	0
+806	Disgust	I felt … when my kitten was sick and I had to clean it up.	1	Sadness	1	3	2	0	0	2
+791	Disgust	I felt … when my children made an inappropriate noise in public.	1	Shame	1	2	1	0	1	0
+729	Disgust	I felt a lot of … towards my friend because he stole my wallet.	1	Anger	3	3	2	0	0	0
+773	Disgust	I felt … because I felt that I was not given enough credit for the quality of the work that I had done because the managers were only interested in the quantity of the work submitted and did not take into account the difficulty or the depth that was required to complete what I had done.	1	Anger	2	2	2	0	0	0
+731	Disgust	I feel … when I have been let down by people that I thought were friends.	1	Sadness	2	3	1	0	0	0
+780	Disgust	I felt … when I found a child pooping in my garden - which isn’t accessible to the public. His mother didn’t seem to think he’d done anything wrong and even said I shouldn’t have been watching. It wasn’t even cleaned up. I was left with poop in the middle of my yard by a child, which I had to clean up.	1	Anger	3	3	1	0	0	0
+769	Disgust	I felt … when I found out that my ex had been cheating on me and hadn’t had any STI checks or anything. I felt … at the idea that he had cheated on me and that he could’ve passed diseases on to me and didn’t even care.	1	Anger	3	2	2	0	0	0
+748	Disgust	I felt … someone stabbed a man on a train.	1	Fear	2	1	2	0	0	1
+727	Disgust	I felt … to read that a  97 year old man had been beaten up and robbed.	1	Disgust	2	3	0	0	0	0
+786	Disgust	I feel … because the government fails to listen to the people but steams on with its own ideas and plans anyway.	1	Anger	2	2	0	0	0	0
+809	Disgust	I felt … when I blamed me for doing nothing.	1	Guilt	1	2	2	0	2	0
+785	Disgust	I felt … when I saw the profits that were announced by British Gas when there is so much fuel poverty.	1	Anger	2	3	0	0	0	1
+741	Disgust	The last time I felt true … was the last time there was an American school shooting several months ago, mainly because it gets zero traction in terms of restricting gun sales in the States, that the deaths of numerous children is seen as nothing more than a minor side effect of gun ownership.	1	Sadness	2	1	1	0	0	1
+728	Disgust	I felt … when I think what the Tories are doing to this country over BREXIT.	1	Anger	2	3	0	0	0	0
+798	Disgust	I felt … at my boyfriend because he was kicking a cat.	1	Anger	3	3	1	0	0	0
+751	Disgust	I felt … when I was taking my children for a walk and a big fat, man started being abusive towards us.	1	Anger	2	1	3	0	0	0
+796	Disgust	I felt … when I saw a bird being mistreated when on holiday.	1	Anger	2	3	0	0	0	0
+755	Disgust	I felt … towards my friend because he stole my book.	1	Anger	3	3	2	0	0	0
+753	Disgust	I felt … when I watched Making of a Murderer and saw how a 16 year old with learning difficulties was awfully manipulated by self-serving police officers that are supposed to serve the community.	1	Anger	2	3	0	0	0	0
+804	Disgust	I felt … when I let go of myself last year. I wasn't in a good place, but eventually I didn't recognise myself (physically or how I was acting) and I felt … at myself for not trying to be the best person I could and wasting so much time.	1	Shame	2	2	3	0	3	0
+775	Disgust	I felt … when a stranger threatened my children.	1	Fear	2	2	2	0	0	0
+794	Disgust	I feel … when I see adverts on the telly showing animals that have been mistreated by owners that dont look after them.	1	Sadness	2	3	0	0	0	0
+793	Disgust	I felt … when I heard that two of my daughter's friends had been fighting at school.	1	Sadness	1	1	0	0	0	0
+764	Disgust	I feel … because my country’s elected representatives are making us a laughing stock.	1	Anger	1	3	0	0	0	0

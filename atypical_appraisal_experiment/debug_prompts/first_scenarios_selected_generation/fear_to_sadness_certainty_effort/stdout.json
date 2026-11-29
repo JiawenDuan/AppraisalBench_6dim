@@ -1,0 +1,61 @@
+{
+  "id": "sample_0005__to_sadness",
+  "source_sampleid": "sample_0005",
+  "source_emotion": "fear",
+  "emotion": "sadness",
+  "seed_event": "An aeroplane I was on hit heavy turbulence and dropped a long way down suddenly.",
+  "scenario": "An aeroplane carrying the person encountered heavy turbulence, causing it to drop suddenly over a long distance. Before this happened, the person briefly looked out the window, noticing the cloudy skies and the airplane's wings shaking from the turbulence, before turning their attention back to their immediate surroundings. The pilot made a calm and prompt announcement, explaining that the drop was caused by severe turbulence resulting from unstable weather conditions. The person instinctively gripped the armrests but remained seated as there was nothing they needed to do. The sudden descent was triggered automatically by the turbulence and was beyond the control of anyone on board. The situation occurred due to uncontrollable atmospheric pressure changes, with the airplane’s autopilot responding as programmed to maintain safety.",
+  "appraisals": {
+    "attention": {
+      "value": 1,
+      "scenario_expansion": "The person momentarily glanced at the window, observing the cloudy skies and the turbulence rattling the wings before shifting their focus back to their immediate surroundings.",
+      "appraisal_expansion": "The person felt mildly drawn to the situation, enough to notice its details but not compelled to linger on them for long."
+    },
+    "certainty": {
+      "value": 3,
+      "scenario_expansion": "The pilot’s calm and immediate announcement explained that the sudden drop was due to severe turbulence caused by unstable weather patterns.",
+      "appraisal_expansion": "The person understood clearly that the situation was a controlled response to challenging weather conditions and that aviation protocols were being followed."
+    },
+    "effort": {
+      "value": 0,
+      "scenario_expansion": "The person instinctively gripped the armrests but otherwise stayed seated, as there was nothing they needed to do in response.",
+      "appraisal_expansion": "The person quickly realized that no action or extra effort on their part was required to manage the situation."
+    },
+    "pleasantness": {
+      "value": 0,
+      "appraisal_expansion": "The person perceived the event as distressing and unsettling, offering no sense of comfort or enjoyment."
+    },
+    "responsibility_control": {
+      "value": 0,
+      "scenario_expansion": "The plane’s sudden descent occurred without warning, initiated automatically by turbulence and beyond the control of any passenger on board.",
+      "appraisal_expansion": "The person saw themselves as powerless in the situation, with no way to alter or affect what had already happened."
+    },
+    "circumstance": {
+      "value": 3,
+      "scenario_expansion": "The turbulence was caused by uncontrollable changes in atmospheric pressure, and the plane’s autopilot responded according to preprogrammed safety protocols.",
+      "appraisal_expansion": "The person understood that external, uncontrollable factors entirely dictated what had occurred, and nobody on board could have prevented it."
+    }
+  },
+  "original_appraisal_values": {
+    "attention": 1,
+    "certainty": 0,
+    "effort": 3,
+    "pleasantness": 0,
+    "responsibility_control": 0,
+    "circumstance": 3
+  },
+  "converted_appraisal_values": {
+    "certainty": 3,
+    "effort": 0
+  },
+  "generation_appraisal_values": {
+    "attention": 1,
+    "certainty": 3,
+    "effort": 0,
+    "pleasantness": 0,
+    "responsibility_control": 0,
+    "circumstance": 3
+  },
+  "source_file": "/home/jiawen/AppraisalBench_6dim/atypical_appraisal_framing/2d/seed/fear_to_sadness_certainty_effort.jsonl",
+  "model": "gpt-4o"
+}

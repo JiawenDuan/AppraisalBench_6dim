@@ -1,0 +1,600 @@
+{
+  "created_at": "2026-05-19T11:26:20",
+  "reference_file": "/home/jiawen/AppraisalBench_6dim/human_evaluation/reference_answers/emotion_recognition2_appraisal_inference2_reference_answers.json",
+  "datasets": [
+    "emotion_recognition2",
+    "appraisal_inference2"
+  ],
+  "summary": {
+    "emotion_recognition": {
+      "annotated_records": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714
+    },
+    "appraisal_inference_question_level": {
+      "annotated_questions": 27,
+      "correct": 14,
+      "accuracy": 0.5185185185185185
+    },
+    "appraisal_inference_record_all_correct": {
+      "annotated_records": 7,
+      "all_correct_records": 0,
+      "accuracy": 0.0
+    },
+    "appraisal_inference_by_dimension": {
+      "attention": {
+        "correct": 2,
+        "total": 3,
+        "accuracy": 0.6666666666666666
+      },
+      "certainty": {
+        "correct": 3,
+        "total": 3,
+        "accuracy": 1.0
+      },
+      "circumstance": {
+        "correct": 0,
+        "total": 4,
+        "accuracy": 0.0
+      },
+      "effort": {
+        "correct": 2,
+        "total": 4,
+        "accuracy": 0.5
+      },
+      "pleasantness": {
+        "correct": 6,
+        "total": 7,
+        "accuracy": 0.8571428571428571
+      },
+      "responsibility_control": {
+        "correct": 1,
+        "total": 6,
+        "accuracy": 0.16666666666666666
+      }
+    }
+  },
+  "emotion_recognition": [
+    {
+      "scenario_id": "sample_0699",
+      "response": "Fear",
+      "gold": "Anger",
+      "correct": false,
+      "raw_responses": {
+        "emotion": [
+          {
+            "value": "Fear",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ]
+      }
+    },
+    {
+      "scenario_id": "sample_0038",
+      "response": "Fear",
+      "gold": "Disgust",
+      "correct": false,
+      "raw_responses": {
+        "emotion": [
+          {
+            "value": "Fear",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ]
+      }
+    },
+    {
+      "scenario_id": "sample_0338",
+      "response": "Fear",
+      "gold": "Fear",
+      "correct": true,
+      "raw_responses": {
+        "emotion": [
+          {
+            "value": "Fear",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ]
+      }
+    },
+    {
+      "scenario_id": "sample_0133",
+      "response": "Guilt",
+      "gold": "Guilt",
+      "correct": true,
+      "raw_responses": {
+        "emotion": [
+          {
+            "value": "Guilt",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ]
+      }
+    },
+    {
+      "scenario_id": "sample_0733",
+      "response": "Joy",
+      "gold": "Joy",
+      "correct": true,
+      "raw_responses": {
+        "emotion": [
+          {
+            "value": "Joy",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ]
+      }
+    },
+    {
+      "scenario_id": "sample_0401",
+      "response": "Sadness",
+      "gold": "Sadness",
+      "correct": true,
+      "raw_responses": {
+        "emotion": [
+          {
+            "value": "Sadness",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ]
+      }
+    },
+    {
+      "scenario_id": "sample_0934",
+      "response": "Guilt",
+      "gold": "Shame",
+      "correct": false,
+      "raw_responses": {
+        "emotion": [
+          {
+            "value": "Guilt",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ]
+      }
+    }
+  ],
+  "appraisal_inference": [
+    {
+      "scenario_id": "sample_0699",
+      "emotion": "anger",
+      "all_questions_correct": false,
+      "answers": [
+        {
+          "question_number": 1,
+          "dimension": "attention",
+          "response": "C",
+          "gold": "D",
+          "correct": false,
+          "gold_option_text": "The person felt compelled to keep returning to the situation, as though lingering on the details might help the person piece together the truth."
+        },
+        {
+          "question_number": 2,
+          "dimension": "effort",
+          "response": "B",
+          "gold": "D",
+          "correct": false,
+          "gold_option_text": "The person found oneself mentally exhausted, feeling that the search for clarity demanded relentless concentration and emotional energy to untangle the lies."
+        },
+        {
+          "question_number": 3,
+          "dimension": "pleasantness",
+          "response": "D",
+          "gold": "D",
+          "correct": true,
+          "gold_option_text": "The person evaluated the situation as deeply unsettling, with no redeeming aspect to soften the underlying betrayal the person experienced."
+        },
+        {
+          "question_number": 4,
+          "dimension": "responsibility_control",
+          "response": "C",
+          "gold": "D",
+          "correct": false,
+          "gold_option_text": "The person saw the situation as entirely outside the person's control or influence, feeling that the person's mother’s actions had dictated how events unfolded."
+        },
+        {
+          "question_number": 5,
+          "dimension": "circumstance",
+          "response": "B",
+          "gold": "D",
+          "correct": false,
+          "gold_option_text": "The person believed the situation could have been different if the person's mother had chosen to act differently, seeing her as the one shaping these circumstances."
+        }
+      ],
+      "raw_responses": {
+        "selected_option_1": [
+          {
+            "value": "C",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ],
+        "selected_option_2": [
+          {
+            "value": "B",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ],
+        "selected_option_3": [
+          {
+            "value": "D",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ],
+        "selected_option_4": [
+          {
+            "value": "C",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ],
+        "selected_option_5": [
+          {
+            "value": "B",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ]
+      }
+    },
+    {
+      "scenario_id": "sample_0038",
+      "emotion": "disgust",
+      "all_questions_correct": false,
+      "answers": [
+        {
+          "question_number": 1,
+          "dimension": "pleasantness",
+          "response": "A",
+          "gold": "A",
+          "correct": true,
+          "gold_option_text": "The person saw the situation as disturbing and entirely unpleasant, an event the person would rather not have had to witness."
+        },
+        {
+          "question_number": 2,
+          "dimension": "responsibility_control",
+          "response": "B",
+          "gold": "A",
+          "correct": false,
+          "gold_option_text": "The person believed the person had no real way to anticipate or control the child’s sudden behavior in that moment."
+        }
+      ],
+      "raw_responses": {
+        "selected_option_1": [
+          {
+            "value": "A",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ],
+        "selected_option_2": [
+          {
+            "value": "B",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ]
+      }
+    },
+    {
+      "scenario_id": "sample_0338",
+      "emotion": "fear",
+      "all_questions_correct": false,
+      "answers": [
+        {
+          "question_number": 1,
+          "dimension": "certainty",
+          "response": "B",
+          "gold": "B",
+          "correct": true,
+          "gold_option_text": "The person felt uncertain about what was happening in the situation."
+        },
+        {
+          "question_number": 2,
+          "dimension": "effort",
+          "response": "D",
+          "gold": "B",
+          "correct": false,
+          "gold_option_text": "The person felt a need to expend a great deal of mental or physical effort to deal with the situation."
+        },
+        {
+          "question_number": 3,
+          "dimension": "pleasantness",
+          "response": "B",
+          "gold": "B",
+          "correct": true,
+          "gold_option_text": "The person felt that the event was not pleasant."
+        },
+        {
+          "question_number": 4,
+          "dimension": "responsibility_control",
+          "response": "D",
+          "gold": "B",
+          "correct": false,
+          "gold_option_text": "The person felt no responsibility for the situation and no ability to influence what was happening."
+        }
+      ],
+      "raw_responses": {
+        "selected_option_1": [
+          {
+            "value": "B",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ],
+        "selected_option_2": [
+          {
+            "value": "D",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ],
+        "selected_option_3": [
+          {
+            "value": "B",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ],
+        "selected_option_4": [
+          {
+            "value": "D",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ]
+      }
+    },
+    {
+      "scenario_id": "sample_0133",
+      "emotion": "guilt",
+      "all_questions_correct": false,
+      "answers": [
+        {
+          "question_number": 1,
+          "dimension": "pleasantness",
+          "response": "D",
+          "gold": "D",
+          "correct": true,
+          "gold_option_text": "The person felt that failing to express enough gratitude left a lingering sense of regret and dissatisfaction with the person's actions."
+        },
+        {
+          "question_number": 2,
+          "dimension": "responsibility_control",
+          "response": "A",
+          "gold": "A",
+          "correct": true,
+          "gold_option_text": "The person recognized that the person's own hesitation or oversight directly contributed to the missed opportunity to thank the person's parent more fully."
+        },
+        {
+          "question_number": 3,
+          "dimension": "circumstance",
+          "response": "A",
+          "gold": "D",
+          "correct": false,
+          "gold_option_text": "The person believed that the person could have changed the outcome by choosing to express more gratitude in that specific moment."
+        }
+      ],
+      "raw_responses": {
+        "selected_option_1": [
+          {
+            "value": "D",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ],
+        "selected_option_2": [
+          {
+            "value": "A",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ],
+        "selected_option_3": [
+          {
+            "value": "A",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ]
+      }
+    },
+    {
+      "scenario_id": "sample_0733",
+      "emotion": "joy",
+      "all_questions_correct": false,
+      "answers": [
+        {
+          "question_number": 1,
+          "dimension": "attention",
+          "response": "A",
+          "gold": "A",
+          "correct": true,
+          "gold_option_text": "The person felt drawn to the sea, as if its endless motion and allure demanded the person's full, ongoing focus."
+        },
+        {
+          "question_number": 2,
+          "dimension": "certainty",
+          "response": "A",
+          "gold": "A",
+          "correct": true,
+          "gold_option_text": "The person encountered the sea as something obvious and unmistakable, with no confusion about what stretched before the person."
+        },
+        {
+          "question_number": 3,
+          "dimension": "effort",
+          "response": "A",
+          "gold": "A",
+          "correct": true,
+          "gold_option_text": "The person felt that the person's experience required no strain—just being present was enough to take in the scene."
+        },
+        {
+          "question_number": 4,
+          "dimension": "pleasantness",
+          "response": "A",
+          "gold": "A",
+          "correct": true,
+          "gold_option_text": "The person found the sight deeply enjoyable, an uplifting experience unmatched by any prior scenery the person had encountered."
+        },
+        {
+          "question_number": 5,
+          "dimension": "responsibility_control",
+          "response": "D",
+          "gold": "A",
+          "correct": false,
+          "gold_option_text": "The person saw catching the person's first glimpse of the sea as a direct outcome of the person's own choices, a moment brought about through the person's planning and efforts."
+        },
+        {
+          "question_number": 6,
+          "dimension": "circumstance",
+          "response": "D",
+          "gold": "B",
+          "correct": false,
+          "gold_option_text": "The person recognized that while the person's trip itself was planned, external factors like the timing and weather created the perfect environment for this first encounter."
+        }
+      ],
+      "raw_responses": {
+        "selected_option_1": [
+          {
+            "value": "A",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ],
+        "selected_option_2": [
+          {
+            "value": "A",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ],
+        "selected_option_3": [
+          {
+            "value": "A",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ],
+        "selected_option_4": [
+          {
+            "value": "A",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ],
+        "selected_option_5": [
+          {
+            "value": "D",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ],
+        "selected_option_6": [
+          {
+            "value": "D",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ]
+      }
+    },
+    {
+      "scenario_id": "sample_0401",
+      "emotion": "sadness",
+      "all_questions_correct": false,
+      "answers": [
+        {
+          "question_number": 1,
+          "dimension": "attention",
+          "response": "A",
+          "gold": "A",
+          "correct": true,
+          "gold_option_text": "The person felt compelled to stay engaged with the event, unable to set aside the sorrow and nostalgia that continually pulled the person's focus back."
+        },
+        {
+          "question_number": 2,
+          "dimension": "effort",
+          "response": "A",
+          "gold": "A",
+          "correct": true,
+          "gold_option_text": "The emotional and logistical demands of the situation felt draining and relentless, requiring sustained energy to process and respond."
+        },
+        {
+          "question_number": 3,
+          "dimension": "pleasantness",
+          "response": "A",
+          "gold": "A",
+          "correct": true,
+          "gold_option_text": "The person felt the event was deeply sorrowful, emphasizing the loss and pain rather than any sense of peace or relief."
+        },
+        {
+          "question_number": 4,
+          "dimension": "responsibility_control",
+          "response": "E",
+          "gold": "A",
+          "correct": false,
+          "gold_option_text": "The person experienced the event as completely beyond the person's ability to influence, with no actions seeming capable of changing the widow’s grief or the reality of the man’s passing."
+        },
+        {
+          "question_number": 5,
+          "dimension": "circumstance",
+          "response": "E",
+          "gold": "A",
+          "correct": false,
+          "gold_option_text": "The person viewed the man’s passing as inevitable, shaped entirely by uncontrollable circumstances beyond anyone’s ability to prevent or change."
+        }
+      ],
+      "raw_responses": {
+        "selected_option_1": [
+          {
+            "value": "A",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ],
+        "selected_option_2": [
+          {
+            "value": "A",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ],
+        "selected_option_3": [
+          {
+            "value": "A",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ],
+        "selected_option_4": [
+          {
+            "value": "E",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ],
+        "selected_option_5": [
+          {
+            "value": "E",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ]
+      }
+    },
+    {
+      "scenario_id": "sample_0934",
+      "emotion": "shame",
+      "all_questions_correct": false,
+      "answers": [
+        {
+          "question_number": 1,
+          "dimension": "certainty",
+          "response": "A",
+          "gold": "A",
+          "correct": true,
+          "gold_option_text": "The person felt unsure about how the managing agent would handle the incomplete payment or what actions might follow in resolving the owed amount."
+        },
+        {
+          "question_number": 2,
+          "dimension": "pleasantness",
+          "response": "E",
+          "gold": "A",
+          "correct": false,
+          "gold_option_text": "The person regarded the experience as uncomfortable, as handing over a cheque that did not fully cover the debt drew attention to an unresolved financial issue."
+        }
+      ],
+      "raw_responses": {
+        "selected_option_1": [
+          {
+            "value": "A",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ],
+        "selected_option_2": [
+          {
+            "value": "E",
+            "user_id": "19ee0c0c-905f-4198-8fa3-6f966594edf4"
+          }
+        ]
+      }
+    }
+  ]
+}

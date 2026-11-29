@@ -1,0 +1,53 @@
+{
+  "id": "sample_0012__to_anger",
+  "source_sampleid": "sample_0012",
+  "source_emotion": "disgust",
+  "emotion": "anger",
+  "seed_event": "I watch someone eat insects on television.",
+  "scenario": "The person watched as someone on television ate insects, leaning closer to the screen while the camera zoomed in to show the plate in vivid detail, capturing the crunch and texture of the food. The television host described the types of insects being consumed, their preparation process, and the expected taste and texture. The person clenched their fists tightly and shifted uncomfortably in their seat as they observed the scene. They noticed that the program was pre-recorded and understood they had no input on the participants’ decisions. The host emphasized that eating insects was a deliberate choice, connected to either cultural practices or an experimental context.",
+  "appraisals": {
+    "attention": {
+      "value": 3,
+      "scenario_expansion": "The person leaned closer to the screen as the camera zoomed in on the plate of insects, showing every crunch and texture in vivid detail.",
+      "appraisal_expansion": "The person felt unable to look away, fixated on every moment as if the situation demanded their full focus."
+    },
+    "certainty": {
+      "value": 3,
+      "scenario_expansion": "The television host explained clearly what type of insects were being eaten, their preparation, and what to expect from their taste and texture.",
+      "appraisal_expansion": "The person fully understood what was happening and found no ambiguity in the context or actions being shown."
+    },
+    "effort": {
+      "value": 3,
+      "scenario_expansion": "The person clenched their fists tightly and shifted uncomfortably in their seat, trying to manage the uneasy sensations triggered by watching the scene unfold.",
+      "appraisal_expansion": "The person experienced the situation as mentally taxing, requiring active effort to keep their reactions in check."
+    },
+    "pleasantness": {
+      "value": 0,
+      "appraisal_expansion": "The person judged the situation as deeply unpleasant, feeling repelled rather than entertained."
+    },
+    "responsibility_control": {
+      "value": 0,
+      "scenario_expansion": "The person saw the pre-recorded nature of the program and recognized that they had no say in the choices made by the participants on screen.",
+      "appraisal_expansion": "The person felt no sense of control or personal involvement in what was taking place, as if it were entirely outside their power to influence."
+    },
+    "circumstance": {
+      "value": 0,
+      "scenario_expansion": "The person noticed the host pointing out that eating insects was a deliberate choice to align with a cultural or experimental context.",
+      "appraisal_expansion": "The person believed that someone, either the participants or producers, intentionally shaped and directed this event, making it avoidable."
+    }
+  },
+  "original_appraisal_values": {
+    "attention": 1,
+    "certainty": 3,
+    "effort": 0,
+    "pleasantness": 0,
+    "responsibility_control": 0,
+    "circumstance": 0
+  },
+  "converted_appraisal_values": {
+    "attention": 3,
+    "effort": 3
+  },
+  "source_file": "/home/jiawen/AppraisalBench_6dim/atypical_appraisal_framing/2d/seed/disgust_to_anger_attention_effort.jsonl",
+  "model": "gpt-4o"
+}

@@ -1,0 +1,411 @@
+[
+  {
+    "rank": 1,
+    "sample_id": "sample_0742__to_guilt",
+    "source_emotion": "anger",
+    "target_emotion": "guilt",
+    "converted_appraisal_values": {
+      "responsibility_control": 3
+    },
+    "task1_base": {
+      "gold_emotion": "guilt",
+      "deepseek_predicted": "guilt",
+      "gpt4o_predicted": "guilt",
+      "both_correct": true
+    },
+    "dialog_text": "Responder: I heard politicians have been telling you what you should vote for.\nExperiencer: Yeah, and I can’t help but think if I’d put more effort in earlier, I wouldn’t feel so stuck just going along with what they’re saying now.\nResponder: You're feeling like things might've been different if you'd gotten involved earlier.\nExperiencer: Exactly—like I had chances to dig into this stuff before, but I didn’t, and now it’s too late to really know if I’m making the right call.\nResponder: It sounds like you're feeling unsure because you didn't get into it sooner.\nExperiencer: Yeah, and every time I look at their materials, I just end up skimming instead of actually trying to figure things out—it’s hard not to feel like I’ve let myself down a bit.",
+    "dialog": {
+      "scenario_id": "sample_0742__to_guilt",
+      "emotion": "guilt",
+      "conversation": [
+        {
+          "Responder": "I heard politicians have been telling you what you should vote for."
+        },
+        {
+          "Experiencer": "Yeah, and I can’t help but think if I’d put more effort in earlier, I wouldn’t feel so stuck just going along with what they’re saying now."
+        },
+        {
+          "Responder": "You're feeling like things might've been different if you'd gotten involved earlier."
+        },
+        {
+          "Experiencer": "Exactly—like I had chances to dig into this stuff before, but I didn’t, and now it’s too late to really know if I’m making the right call."
+        },
+        {
+          "Responder": "It sounds like you're feeling unsure because you didn't get into it sooner."
+        },
+        {
+          "Experiencer": "Yeah, and every time I look at their materials, I just end up skimming instead of actually trying to figure things out—it’s hard not to feel like I’ve let myself down a bit."
+        }
+      ]
+    }
+  },
+  {
+    "rank": 2,
+    "sample_id": "sample_0092__to_sadness",
+    "source_emotion": "shame",
+    "target_emotion": "sadness",
+    "converted_appraisal_values": {
+      "responsibility_control": 0,
+      "circumstance": 3
+    },
+    "task1_base": {
+      "gold_emotion": "sadness",
+      "deepseek_predicted": "sadness",
+      "gpt4o_predicted": "sadness",
+      "both_correct": true
+    },
+    "dialog_text": "Responder: I heard you weren’t able to pay the full service charge bill because you didn’t have the money for it.\nExperiencer: Yeah, it’s just been sitting there—I’ve gone over the numbers so many times, but there’s nothing left to shuffle around.\nResponder: So you’ve already checked everything, and it just doesn’t add up to cover it.\nExperiencer: Exactly, I’ve looked at it every way I can think of, but the bills just keep stacking faster than I can catch up.\nResponder: The bills keep piling up, and it feels like there’s no way to get ahead of them.\nExperiencer: Yeah, it’s like no matter how hard I try, I can’t stop them from coming—there’s always another one just around the corner.",
+    "dialog": {
+      "scenario_id": "sample_0092__to_sadness",
+      "emotion": "sadness",
+      "conversation": [
+        {
+          "Responder": "I heard you weren’t able to pay the full service charge bill because you didn’t have the money for it."
+        },
+        {
+          "Experiencer": "Yeah, it’s just been sitting there—I’ve gone over the numbers so many times, but there’s nothing left to shuffle around."
+        },
+        {
+          "Responder": "So you’ve already checked everything, and it just doesn’t add up to cover it."
+        },
+        {
+          "Experiencer": "Exactly, I’ve looked at it every way I can think of, but the bills just keep stacking faster than I can catch up."
+        },
+        {
+          "Responder": "The bills keep piling up, and it feels like there’s no way to get ahead of them."
+        },
+        {
+          "Experiencer": "Yeah, it’s like no matter how hard I try, I can’t stop them from coming—there’s always another one just around the corner."
+        }
+      ]
+    }
+  },
+  {
+    "rank": 3,
+    "sample_id": "sample_0010__to_fear",
+    "source_emotion": "anger",
+    "target_emotion": "fear",
+    "converted_appraisal_values": {
+      "certainty": 0,
+      "circumstance": 3
+    },
+    "task1_base": {
+      "gold_emotion": "fear",
+      "deepseek_predicted": "fear",
+      "gpt4o_predicted": "fear",
+      "both_correct": true
+    },
+    "dialog_text": "Responder: I heard some cyclists cut in front of you earlier when it was your right of way.\nExperiencer: Yeah, they just seemed to come out of nowhere—I barely had time to hit the brakes.\nResponder: Sounds like it happened really quickly—you had to react fast.\nExperiencer: Exactly, and I couldn’t even tell where they came from until it was already too late.\nResponder: So it all happened before you could even figure out where they were coming from.\nExperiencer: Yeah, and I kept checking my mirrors afterward, trying to make sense of how they got there so suddenly.",
+    "dialog": {
+      "scenario_id": "sample_0010__to_fear",
+      "emotion": "fear",
+      "conversation": [
+        {
+          "Responder": "I heard some cyclists cut in front of you earlier when it was your right of way."
+        },
+        {
+          "Experiencer": "Yeah, they just seemed to come out of nowhere—I barely had time to hit the brakes."
+        },
+        {
+          "Responder": "Sounds like it happened really quickly—you had to react fast."
+        },
+        {
+          "Experiencer": "Exactly, and I couldn’t even tell where they came from until it was already too late."
+        },
+        {
+          "Responder": "So it all happened before you could even figure out where they were coming from."
+        },
+        {
+          "Experiencer": "Yeah, and I kept checking my mirrors afterward, trying to make sense of how they got there so suddenly."
+        }
+      ]
+    }
+  },
+  {
+    "rank": 4,
+    "sample_id": "sample_0860__to_anger",
+    "source_emotion": "fear",
+    "target_emotion": "anger",
+    "converted_appraisal_values": {
+      "certainty": 3,
+      "circumstance": 0
+    },
+    "task1_base": {
+      "gold_emotion": "anger",
+      "deepseek_predicted": "anger",
+      "gpt4o_predicted": "anger",
+      "both_correct": true
+    },
+    "dialog_text": "Responder: I heard you walked home from the bar before your partner and couldn’t find your key when you got to the door—it was cold and dark.\nExperiencer: I did, and I kept thinking, if they’d just thought to bring their key, I wouldn’t have been stuck there freezing.\nResponder: So their key would’ve made all the difference in that moment.\nExperiencer: Exactly—it’s such a simple thing to remember, and it would’ve saved me from standing there, digging through my stuff over and over.\nResponder: You kept checking your things, hoping to find it while you were stuck out there.\nExperiencer: Yeah, and every time I didn’t find it, I just kept thinking how I wouldn’t even be out there if they’d brought theirs.",
+    "dialog": {
+      "scenario_id": "sample_0860__to_anger",
+      "emotion": "anger",
+      "conversation": [
+        {
+          "Responder": "I heard you walked home from the bar before your partner and couldn’t find your key when you got to the door—it was cold and dark."
+        },
+        {
+          "Experiencer": "I did, and I kept thinking, if they’d just thought to bring their key, I wouldn’t have been stuck there freezing."
+        },
+        {
+          "Responder": "So their key would’ve made all the difference in that moment."
+        },
+        {
+          "Experiencer": "Exactly—it’s such a simple thing to remember, and it would’ve saved me from standing there, digging through my stuff over and over."
+        },
+        {
+          "Responder": "You kept checking your things, hoping to find it while you were stuck out there."
+        },
+        {
+          "Experiencer": "Yeah, and every time I didn’t find it, I just kept thinking how I wouldn’t even be out there if they’d brought theirs."
+        }
+      ]
+    }
+  },
+  {
+    "rank": 5,
+    "sample_id": "sample_0288__to_sadness",
+    "source_emotion": "anger",
+    "target_emotion": "sadness",
+    "converted_appraisal_values": {
+      "effort": 0,
+      "circumstance": 3
+    },
+    "task1_base": {
+      "gold_emotion": "sadness",
+      "deepseek_predicted": "sadness",
+      "gpt4o_predicted": "sadness",
+      "both_correct": true
+    },
+    "dialog_text": "Responder: I heard your ex-husband lies to your kids and always puts himself first.\nExperiencer: I noticed my child repeating things in his tone, like they’ve started to carry pieces of him with them, and I just sat there, unsure how to even begin untangling it.\nResponder: They're picking up his way of speaking—you noticed it in their tone.\nExperiencer: Yeah, it’s little things, like how they pause or stretch the truth to make something sound bigger—I catch it, but I don’t know what to say without making it worse.\nResponder: You’ve noticed them exaggerating, like he does, but you’re stuck on how to address it.\nExperiencer: It feels like if I say something, I risk making them feel caught in the middle, so I just sit with it instead.",
+    "dialog": {
+      "scenario_id": "sample_0288__to_sadness",
+      "emotion": "sadness",
+      "conversation": [
+        {
+          "Responder": "I heard your ex-husband lies to your kids and always puts himself first."
+        },
+        {
+          "Experiencer": "I noticed my child repeating things in his tone, like they’ve started to carry pieces of him with them, and I just sat there, unsure how to even begin untangling it."
+        },
+        {
+          "Responder": "They're picking up his way of speaking—you noticed it in their tone."
+        },
+        {
+          "Experiencer": "Yeah, it’s little things, like how they pause or stretch the truth to make something sound bigger—I catch it, but I don’t know what to say without making it worse."
+        },
+        {
+          "Responder": "You’ve noticed them exaggerating, like he does, but you’re stuck on how to address it."
+        },
+        {
+          "Experiencer": "It feels like if I say something, I risk making them feel caught in the middle, so I just sit with it instead."
+        }
+      ]
+    }
+  },
+  {
+    "rank": 6,
+    "sample_id": "sample_0279__to_sadness",
+    "source_emotion": "anger",
+    "target_emotion": "sadness",
+    "converted_appraisal_values": {
+      "effort": 0,
+      "circumstance": 3
+    },
+    "task1_base": {
+      "gold_emotion": "sadness",
+      "deepseek_predicted": "sadness",
+      "gpt4o_predicted": "sadness",
+      "both_correct": true
+    },
+    "dialog_text": "Responder: I heard someone called your dog vicious when he’s not.\nExperiencer: I just kept glancing over at them, wondering if they’d say anything that made it clearer why they thought that.\nResponder: You were trying to figure out what made them think that about your dog.\nExperiencer: Yeah, but nothing they said gave me any clue, so it just kind of stuck there in my head.\nResponder: So you never got any explanation—it just stayed unclear.\nExperiencer: Exactly, and now I keep thinking about it, even though there’s nothing I can really do with it.",
+    "dialog": {
+      "scenario_id": "sample_0279__to_sadness",
+      "emotion": "sadness",
+      "conversation": [
+        {
+          "Responder": "I heard someone called your dog vicious when he’s not."
+        },
+        {
+          "Experiencer": "I just kept glancing over at them, wondering if they’d say anything that made it clearer why they thought that."
+        },
+        {
+          "Responder": "You were trying to figure out what made them think that about your dog."
+        },
+        {
+          "Experiencer": "Yeah, but nothing they said gave me any clue, so it just kind of stuck there in my head."
+        },
+        {
+          "Responder": "So you never got any explanation—it just stayed unclear."
+        },
+        {
+          "Experiencer": "Exactly, and now I keep thinking about it, even though there’s nothing I can really do with it."
+        }
+      ]
+    }
+  },
+  {
+    "rank": 7,
+    "sample_id": "sample_0269__to_fear",
+    "source_emotion": "anger",
+    "target_emotion": "fear",
+    "converted_appraisal_values": {
+      "certainty": 0,
+      "circumstance": 3
+    },
+    "task1_base": {
+      "gold_emotion": "fear",
+      "deepseek_predicted": "fear",
+      "gpt4o_predicted": "fear",
+      "both_correct": true
+    },
+    "dialog_text": "Responder: I heard someone made a racist comment to your friend while you were at the supermarket.\nExperiencer: Yeah… it was so quick, but I keep replaying the way they said it, like there was something more I should’ve caught.\nResponder: The way they said it is sticking with you, like there might've been more to it.\nExperiencer: Yeah, and I keep glancing around, half-expecting someone else to say or do something next.\nResponder: It’s like you’re on edge, watching for what might happen next.\nExperiencer: Exactly, it’s like I can’t shake the feeling that the whole aisle just feels heavier now, like everyone’s watching but pretending not to.",
+    "dialog": {
+      "scenario_id": "sample_0269__to_fear",
+      "emotion": "fear",
+      "conversation": [
+        {
+          "Responder": "I heard someone made a racist comment to your friend while you were at the supermarket."
+        },
+        {
+          "Experiencer": "Yeah… it was so quick, but I keep replaying the way they said it, like there was something more I should’ve caught."
+        },
+        {
+          "Responder": "The way they said it is sticking with you, like there might've been more to it."
+        },
+        {
+          "Experiencer": "Yeah, and I keep glancing around, half-expecting someone else to say or do something next."
+        },
+        {
+          "Responder": "It’s like you’re on edge, watching for what might happen next."
+        },
+        {
+          "Experiencer": "Exactly, it’s like I can’t shake the feeling that the whole aisle just feels heavier now, like everyone’s watching but pretending not to."
+        }
+      ]
+    }
+  },
+  {
+    "rank": 8,
+    "sample_id": "sample_0106__to_fear",
+    "source_emotion": "anger",
+    "target_emotion": "fear",
+    "converted_appraisal_values": {
+      "certainty": 0,
+      "circumstance": 3
+    },
+    "task1_base": {
+      "gold_emotion": "fear",
+      "deepseek_predicted": "fear",
+      "gpt4o_predicted": "fear",
+      "both_correct": true
+    },
+    "dialog_text": "Responder: I heard the doctors gave you the wrong medication last week.\nExperiencer: Yeah, and I still don’t even know how it happened—every time I think about it, there’s just no clear answer.\nResponder: So you’ve been trying to figure out how the mix-up even happened, but nothing’s adding up.\nExperiencer: Exactly. I keep going back to the labels and reminders I gave them before—it feels like no matter what I do, I can't stop this sort of thing from happening.\nResponder: You double-checked everything beforehand, but it still ended up wrong.\nExperiencer: Yeah, and it’s not like this is the first time—it’s hard not to wonder if it’s just going to keep happening no matter what I try.",
+    "dialog": {
+      "scenario_id": "sample_0106__to_fear",
+      "emotion": "fear",
+      "conversation": [
+        {
+          "Responder": "I heard the doctors gave you the wrong medication last week."
+        },
+        {
+          "Experiencer": "Yeah, and I still don’t even know how it happened—every time I think about it, there’s just no clear answer."
+        },
+        {
+          "Responder": "So you’ve been trying to figure out how the mix-up even happened, but nothing’s adding up."
+        },
+        {
+          "Experiencer": "Exactly. I keep going back to the labels and reminders I gave them before—it feels like no matter what I do, I can't stop this sort of thing from happening."
+        },
+        {
+          "Responder": "You double-checked everything beforehand, but it still ended up wrong."
+        },
+        {
+          "Experiencer": "Yeah, and it’s not like this is the first time—it’s hard not to wonder if it’s just going to keep happening no matter what I try."
+        }
+      ]
+    }
+  },
+  {
+    "rank": 9,
+    "sample_id": "sample_0089__to_anger",
+    "source_emotion": "sadness",
+    "target_emotion": "anger",
+    "converted_appraisal_values": {
+      "effort": 3,
+      "circumstance": 0
+    },
+    "task1_base": {
+      "gold_emotion": "anger",
+      "deepseek_predicted": "anger",
+      "gpt4o_predicted": "anger",
+      "both_correct": true
+    },
+    "dialog_text": "Responder: I heard your house got flooded a few years back when some pipes burst.\nExperiencer: Yeah, the pipes had been installed wrong ages ago—if the original contractors had done their job properly, none of it would’ve happened.\nResponder: So it was an issue from way before you even moved in.\nExperiencer: Exactly. We had no way of knowing until everything went wrong, and then we were stuck fixing someone else's mess for months.\nResponder: That must’ve been so frustrating, having to deal with all of that when it wasn’t even your mistake.\nExperiencer: It was—especially sorting through insurance claims and replacing stuff that shouldn’t have been ruined in the first place. Every step felt like cleaning up after someone else’s laziness.",
+    "dialog": {
+      "scenario_id": "sample_0089__to_anger",
+      "emotion": "anger",
+      "conversation": [
+        {
+          "Responder": "I heard your house got flooded a few years back when some pipes burst."
+        },
+        {
+          "Experiencer": "Yeah, the pipes had been installed wrong ages ago—if the original contractors had done their job properly, none of it would’ve happened."
+        },
+        {
+          "Responder": "So it was an issue from way before you even moved in."
+        },
+        {
+          "Experiencer": "Exactly. We had no way of knowing until everything went wrong, and then we were stuck fixing someone else's mess for months."
+        },
+        {
+          "Responder": "That must’ve been so frustrating, having to deal with all of that when it wasn’t even your mistake."
+        },
+        {
+          "Experiencer": "It was—especially sorting through insurance claims and replacing stuff that shouldn’t have been ruined in the first place. Every step felt like cleaning up after someone else’s laziness."
+        }
+      ]
+    }
+  },
+  {
+    "rank": 10,
+    "sample_id": "sample_0767__to_anger",
+    "source_emotion": "fear",
+    "target_emotion": "anger",
+    "converted_appraisal_values": {
+      "certainty": 3,
+      "circumstance": 0
+    },
+    "task1_base": {
+      "gold_emotion": "anger",
+      "deepseek_predicted": "anger",
+      "gpt4o_predicted": "anger",
+      "both_correct": true
+    },
+    "dialog_text": "Responder: I heard you had to give a presentation at work.\nExperiencer: It was dumped on me last minute, even though they had the whole thing planned well in advance—someone else could’ve easily handled it.\nResponder: So they had it all planned out but still handed it off to you right at the end?\nExperiencer: Exactly, like they knew it was coming but decided I’d be the one scrambling to pull it together on short notice.\nResponder: So you were left to rush through it while they could have planned it better.\nExperiencer: Yeah, and I still had to make sure every single detail was perfect, because if anything went wrong, it would’ve been on me, not the poor planning.",
+    "dialog": {
+      "scenario_id": "sample_0767__to_anger",
+      "emotion": "anger",
+      "conversation": [
+        {
+          "Responder": "I heard you had to give a presentation at work."
+        },
+        {
+          "Experiencer": "It was dumped on me last minute, even though they had the whole thing planned well in advance—someone else could’ve easily handled it."
+        },
+        {
+          "Responder": "So they had it all planned out but still handed it off to you right at the end?"
+        },
+        {
+          "Experiencer": "Exactly, like they knew it was coming but decided I’d be the one scrambling to pull it together on short notice."
+        },
+        {
+          "Responder": "So you were left to rush through it while they could have planned it better."
+        },
+        {
+          "Experiencer": "Yeah, and I still had to make sure every single detail was perfect, because if anything went wrong, it would’ve been on me, not the poor planning."
+        }
+      ]
+    }
+  }
+]

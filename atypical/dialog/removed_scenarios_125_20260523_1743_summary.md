@@ -1,0 +1,144 @@
+# Removed Scenarios Summary
+
+- random seed: 20260523
+- backup: `/home/jiawen/AppraisalBench_6dim/atypical/dialog/combined_scenarios.before_remove_125_20260523_1743.jsonl`
+- original rows: 400
+- removed rows: 125
+- remaining rows: 275
+- weak_partial_overlap_both_models: 25
+- weak_partial_exclusive_random60: 60
+- both_models_correct_random40: 40
+
+## weak_partial_overlap_both_models
+
+- `sample_0096__to_disgust`: joy -> disgust, converted={'pleasantness': 0, 'attention': 0}
+- `sample_0109__to_disgust`: joy -> disgust, converted={'pleasantness': 0, 'attention': 0}
+- `sample_0205__to_anger`: sadness -> anger, converted={'effort': 3, 'circumstance': 0}
+- `sample_0208__to_sadness`: shame -> sadness, converted={'responsibility_control': 0, 'circumstance': 3}
+- `sample_0209__to_sadness`: shame -> sadness, converted={'responsibility_control': 0, 'circumstance': 3}
+- `sample_0223__to_sadness`: guilt -> sadness, converted={'responsibility_control': 0, 'circumstance': 3}
+- `sample_0224__to_disgust`: joy -> disgust, converted={'pleasantness': 0, 'attention': 0}
+- `sample_0241__to_sadness`: shame -> sadness, converted={'responsibility_control': 0, 'circumstance': 3}
+- `sample_0269__to_sadness`: anger -> sadness, converted={'effort': 0, 'circumstance': 3}
+- `sample_0285__to_sadness`: anger -> sadness, converted={'effort': 0, 'circumstance': 3}
+- `sample_0291__to_fear`: anger -> fear, converted={'certainty': 0, 'circumstance': 3}
+- `sample_0406__to_sadness`: shame -> sadness, converted={'responsibility_control': 0, 'circumstance': 3}
+- `sample_0424__to_disgust`: joy -> disgust, converted={'pleasantness': 0, 'attention': 0}
+- `sample_0427__to_disgust`: joy -> disgust, converted={'pleasantness': 0, 'attention': 0}
+- `sample_0473__to_sadness`: anger -> sadness, converted={'effort': 0, 'circumstance': 3}
+- `sample_0527__to_anger`: sadness -> anger, converted={'effort': 3, 'circumstance': 0}
+- `sample_0539__to_sadness`: anger -> sadness, converted={'effort': 0, 'circumstance': 3}
+- `sample_0585__to_sadness`: guilt -> sadness, converted={'responsibility_control': 0, 'circumstance': 3}
+- `sample_0609__to_anger`: fear -> anger, converted={'certainty': 3, 'circumstance': 0}
+- `sample_0614__to_fear`: anger -> fear, converted={'certainty': 0, 'circumstance': 3}
+- `sample_0634__to_sadness`: guilt -> sadness, converted={'responsibility_control': 0, 'circumstance': 3}
+- `sample_0675__to_fear`: anger -> fear, converted={'certainty': 0, 'circumstance': 3}
+- `sample_0678__to_sadness`: anger -> sadness, converted={'effort': 0, 'circumstance': 3}
+- `sample_0781__to_disgust`: joy -> disgust, converted={'pleasantness': 0, 'attention': 0}
+- `sample_0806__to_fear`: anger -> fear, converted={'certainty': 0, 'circumstance': 3}
+
+## weak_partial_exclusive_random60
+
+- `sample_0016__to_sadness`: shame -> sadness, converted={'responsibility_control': 0, 'circumstance': 3}
+- `sample_0065__to_sadness`: anger -> sadness, converted={'effort': 0, 'circumstance': 3}
+- `sample_0069__to_fear`: anger -> fear, converted={'certainty': 0, 'circumstance': 3}
+- `sample_0069__to_sadness`: anger -> sadness, converted={'effort': 0, 'circumstance': 3}
+- `sample_0070__to_sadness`: shame -> sadness, converted={'responsibility_control': 0, 'circumstance': 3}
+- `sample_0072__to_anger`: sadness -> anger, converted={'effort': 3, 'circumstance': 0}
+- `sample_0110__to_sadness`: guilt -> sadness, converted={'responsibility_control': 0, 'circumstance': 3}
+- `sample_0113__to_sadness`: shame -> sadness, converted={'responsibility_control': 0, 'circumstance': 3}
+- `sample_0151__to_disgust`: joy -> disgust, converted={'pleasantness': 0, 'attention': 0}
+- `sample_0165__to_disgust`: joy -> disgust, converted={'pleasantness': 0, 'attention': 0}
+- `sample_0183__to_disgust`: joy -> disgust, converted={'pleasantness': 0, 'attention': 0}
+- `sample_0195__to_sadness`: guilt -> sadness, converted={'responsibility_control': 0, 'circumstance': 3}
+- `sample_0273__to_sadness`: anger -> sadness, converted={'effort': 0, 'circumstance': 3}
+- `sample_0319__to_anger`: fear -> anger, converted={'certainty': 3, 'circumstance': 0}
+- `sample_0352__to_sadness`: anger -> sadness, converted={'effort': 0, 'circumstance': 3}
+- `sample_0354__to_fear`: anger -> fear, converted={'certainty': 0, 'circumstance': 3}
+- `sample_0367__to_fear`: anger -> fear, converted={'certainty': 0, 'circumstance': 3}
+- `sample_0370__to_anger`: fear -> anger, converted={'certainty': 3, 'circumstance': 0}
+- `sample_0384__to_sadness`: anger -> sadness, converted={'effort': 0, 'circumstance': 3}
+- `sample_0403__to_fear`: anger -> fear, converted={'certainty': 0, 'circumstance': 3}
+- `sample_0410__to_anger`: fear -> anger, converted={'certainty': 3, 'circumstance': 0}
+- `sample_0420__to_disgust`: joy -> disgust, converted={'pleasantness': 0, 'attention': 0}
+- `sample_0423__to_sadness`: shame -> sadness, converted={'responsibility_control': 0, 'circumstance': 3}
+- `sample_0463__to_shame`: sadness -> shame, converted={'responsibility_control': 3, 'circumstance': 0}
+- `sample_0465__to_fear`: anger -> fear, converted={'certainty': 0, 'circumstance': 3}
+- `sample_0473__to_fear`: anger -> fear, converted={'certainty': 0, 'circumstance': 3}
+- `sample_0498__to_sadness`: shame -> sadness, converted={'responsibility_control': 0, 'circumstance': 3}
+- `sample_0505__to_sadness`: anger -> sadness, converted={'effort': 0, 'circumstance': 3}
+- `sample_0508__to_disgust`: joy -> disgust, converted={'pleasantness': 0, 'attention': 0}
+- `sample_0509__to_anger`: sadness -> anger, converted={'effort': 3, 'circumstance': 0}
+- `sample_0555__to_disgust`: joy -> disgust, converted={'pleasantness': 0, 'attention': 0}
+- `sample_0588__to_disgust`: joy -> disgust, converted={'pleasantness': 0, 'attention': 0}
+- `sample_0597__to_sadness`: guilt -> sadness, converted={'responsibility_control': 0, 'circumstance': 3}
+- `sample_0614__to_sadness`: anger -> sadness, converted={'effort': 0, 'circumstance': 3}
+- `sample_0636__to_sadness`: anger -> sadness, converted={'effort': 0, 'circumstance': 3}
+- `sample_0651__to_fear`: anger -> fear, converted={'certainty': 0, 'circumstance': 3}
+- `sample_0682__to_sadness`: guilt -> sadness, converted={'responsibility_control': 0, 'circumstance': 3}
+- `sample_0693__to_disgust`: joy -> disgust, converted={'pleasantness': 0, 'attention': 0}
+- `sample_0718__to_sadness`: shame -> sadness, converted={'responsibility_control': 0, 'circumstance': 3}
+- `sample_0720__to_disgust`: joy -> disgust, converted={'pleasantness': 0, 'attention': 0}
+- `sample_0721__to_sadness`: anger -> sadness, converted={'effort': 0, 'circumstance': 3}
+- `sample_0759__to_sadness`: guilt -> sadness, converted={'responsibility_control': 0, 'circumstance': 3}
+- `sample_0763__to_disgust`: joy -> disgust, converted={'pleasantness': 0, 'attention': 0}
+- `sample_0774__to_fear`: anger -> fear, converted={'certainty': 0, 'circumstance': 3}
+- `sample_0791__to_sadness`: anger -> sadness, converted={'effort': 0, 'circumstance': 3}
+- `sample_0813__to_sadness`: shame -> sadness, converted={'responsibility_control': 0, 'circumstance': 3}
+- `sample_0818__to_fear`: anger -> fear, converted={'certainty': 0, 'circumstance': 3}
+- `sample_0831__to_sadness`: anger -> sadness, converted={'effort': 0, 'circumstance': 3}
+- `sample_0834__to_fear`: anger -> fear, converted={'certainty': 0, 'circumstance': 3}
+- `sample_0837__to_fear`: anger -> fear, converted={'certainty': 0, 'circumstance': 3}
+- `sample_0840__to_disgust`: joy -> disgust, converted={'pleasantness': 0, 'attention': 0}
+- `sample_0848__to_sadness`: guilt -> sadness, converted={'responsibility_control': 0, 'circumstance': 3}
+- `sample_0864__to_sadness`: guilt -> sadness, converted={'responsibility_control': 0, 'circumstance': 3}
+- `sample_0869__to_sadness`: anger -> sadness, converted={'effort': 0, 'circumstance': 3}
+- `sample_0882__to_fear`: anger -> fear, converted={'certainty': 0, 'circumstance': 3}
+- `sample_0882__to_sadness`: anger -> sadness, converted={'effort': 0, 'circumstance': 3}
+- `sample_0886__to_fear`: anger -> fear, converted={'certainty': 0, 'circumstance': 3}
+- `sample_0887__to_disgust`: joy -> disgust, converted={'pleasantness': 0, 'attention': 0}
+- `sample_0899__to_fear`: anger -> fear, converted={'certainty': 0, 'circumstance': 3}
+- `sample_0908__to_disgust`: joy -> disgust, converted={'pleasantness': 0, 'attention': 0}
+
+## both_models_correct_random40
+
+- `sample_0023__to_sadness`: anger -> sadness, converted={'effort': 0, 'circumstance': 3}
+- `sample_0106__to_guilt`: anger -> guilt, converted={'responsibility_control': 3}
+- `sample_0259__to_anger`: fear -> anger, converted={'certainty': 3, 'circumstance': 0}
+- `sample_0260__to_anger`: fear -> anger, converted={'certainty': 3, 'circumstance': 0}
+- `sample_0262__to_fear`: anger -> fear, converted={'certainty': 0, 'circumstance': 3}
+- `sample_0262__to_sadness`: anger -> sadness, converted={'effort': 0, 'circumstance': 3}
+- `sample_0263__to_guilt`: anger -> guilt, converted={'responsibility_control': 3}
+- `sample_0302__to_anger`: fear -> anger, converted={'certainty': 3, 'circumstance': 0}
+- `sample_0310__to_fear`: anger -> fear, converted={'certainty': 0, 'circumstance': 3}
+- `sample_0315__to_sadness`: anger -> sadness, converted={'effort': 0, 'circumstance': 3}
+- `sample_0344__to_anger`: fear -> anger, converted={'certainty': 3, 'circumstance': 0}
+- `sample_0354__to_sadness`: anger -> sadness, converted={'effort': 0, 'circumstance': 3}
+- `sample_0382__to_guilt`: anger -> guilt, converted={'responsibility_control': 3}
+- `sample_0403__to_guilt`: anger -> guilt, converted={'responsibility_control': 3}
+- `sample_0405__to_anger`: sadness -> anger, converted={'effort': 3, 'circumstance': 0}
+- `sample_0442__to_anger`: fear -> anger, converted={'certainty': 3, 'circumstance': 0}
+- `sample_0465__to_guilt`: anger -> guilt, converted={'responsibility_control': 3}
+- `sample_0470__to_sadness`: anger -> sadness, converted={'effort': 0, 'circumstance': 3}
+- `sample_0520__to_guilt`: anger -> guilt, converted={'responsibility_control': 3}
+- `sample_0537__to_anger`: sadness -> anger, converted={'effort': 3, 'circumstance': 0}
+- `sample_0584__to_sadness`: anger -> sadness, converted={'effort': 0, 'circumstance': 3}
+- `sample_0623__to_guilt`: anger -> guilt, converted={'responsibility_control': 3}
+- `sample_0627__to_fear`: anger -> fear, converted={'certainty': 0, 'circumstance': 3}
+- `sample_0653__to_anger`: sadness -> anger, converted={'effort': 3, 'circumstance': 0}
+- `sample_0662__to_sadness`: guilt -> sadness, converted={'responsibility_control': 0, 'circumstance': 3}
+- `sample_0666__to_anger`: fear -> anger, converted={'certainty': 3, 'circumstance': 0}
+- `sample_0675__to_sadness`: anger -> sadness, converted={'effort': 0, 'circumstance': 3}
+- `sample_0701__to_anger`: fear -> anger, converted={'certainty': 3, 'circumstance': 0}
+- `sample_0732__to_guilt`: anger -> guilt, converted={'responsibility_control': 3}
+- `sample_0765__to_guilt`: anger -> guilt, converted={'responsibility_control': 3}
+- `sample_0772__to_sadness`: anger -> sadness, converted={'effort': 0, 'circumstance': 3}
+- `sample_0789__to_sadness`: anger -> sadness, converted={'effort': 0, 'circumstance': 3}
+- `sample_0809__to_sadness`: anger -> sadness, converted={'effort': 0, 'circumstance': 3}
+- `sample_0828__to_sadness`: shame -> sadness, converted={'responsibility_control': 0, 'circumstance': 3}
+- `sample_0830__to_guilt`: anger -> guilt, converted={'responsibility_control': 3}
+- `sample_0831__to_guilt`: anger -> guilt, converted={'responsibility_control': 3}
+- `sample_0878__to_anger`: fear -> anger, converted={'certainty': 3, 'circumstance': 0}
+- `sample_0882__to_guilt`: anger -> guilt, converted={'responsibility_control': 3}
+- `sample_0899__to_sadness`: anger -> sadness, converted={'effort': 0, 'circumstance': 3}
+- `sample_0917__to_anger`: sadness -> anger, converted={'effort': 3, 'circumstance': 0}

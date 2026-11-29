@@ -1,0 +1,19 @@
+{
+  "source_split": "appraisal_recovery_training/data/appraisal_recovery_task2_splits/train_teacher_majority_5of8.jsonl",
+  "source_dialogs": "atypical/dialog/dialogs.jsonl",
+  "output": "appraisal_recovery_training/data/appraisal_recovery_sft/train_dialog_question_to_appraisal.json",
+  "format": "FastChat conversation JSON array with one human turn and one gpt turn per item",
+  "input_fields": [
+    "dialogue",
+    "appraisal_dimension",
+    "question_stem"
+  ],
+  "excluded_from_input": [
+    "option_A",
+    "option_B",
+    "option_C",
+    "option_D"
+  ],
+  "target": "text of the gold option indicated by correct_option",
+  "num_records": 529
+}

@@ -1,0 +1,10 @@
+{
+  "exported_at": "2026-05-17T10:07:58.614844+00:00",
+  "datasets": [
+    {
+      "dataset_name": "stage3_emotion_consistency",
+      "records": 105,
+      "annotated_records": 6
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+[
+  {
+    "scenario_order": 8,
+    "sample_id": "sample_0072__to_shame",
+    "cohort": "clear_cue_missed",
+    "source_emotion": "sadness",
+    "target_emotion": "shame",
+    "converted_appraisal_values": {
+      "responsibility_control": 3,
+      "circumstance": 0
+    },
+    "group": 2,
+    "group_scenario_order": 1,
+    "original_scenario_order": 8
+  },
+  {
+    "scenario_order": 9,
+    "sample_id": "sample_0103__to_shame",
+    "cohort": "clear_cue_missed",
+    "source_emotion": "sadness",
+    "target_emotion": "shame",
+    "converted_appraisal_values": {
+      "responsibility_control": 3,
+      "circumstance": 0
+    },
+    "group": 2,
+    "group_scenario_order": 2,
+    "original_scenario_order": 9
+  },
+  {
+    "scenario_order": 10,
+    "sample_id": "sample_0253__to_sadness",
+    "cohort": "clear_cue_missed",
+    "source_emotion": "guilt",
+    "target_emotion": "sadness",
+    "converted_appraisal_values": {
+      "responsibility_control": 0,
+      "circumstance": 3
+    },
+    "group": 2,
+    "group_scenario_order": 3,
+    "original_scenario_order": 10
+  },
+  {
+    "scenario_order": 11,
+    "sample_id": "sample_0742__to_guilt",
+    "cohort": "both_models_correct",
+    "source_emotion": "anger",
+    "target_emotion": "guilt",
+    "converted_appraisal_values": {
+      "responsibility_control": 3
+    },
+    "group": 2,
+    "group_scenario_order": 4,
+    "original_scenario_order": 11
+  },
+  {
+    "scenario_order": 12,
+    "sample_id": "sample_0092__to_sadness",
+    "cohort": "both_models_correct",
+    "source_emotion": "shame",
+    "target_emotion": "sadness",
+    "converted_appraisal_values": {
+      "responsibility_control": 0,
+      "circumstance": 3
+    },
+    "group": 2,
+    "group_scenario_order": 5,
+    "original_scenario_order": 12
+  },
+  {
+    "scenario_order": 13,
+    "sample_id": "sample_0010__to_fear",
+    "cohort": "both_models_correct",
+    "source_emotion": "anger",
+    "target_emotion": "fear",
+    "converted_appraisal_values": {
+      "certainty": 0,
+      "circumstance": 3
+    },
+    "group": 2,
+    "group_scenario_order": 6,
+    "original_scenario_order": 13
+  },
+  {
+    "scenario_order": 14,
+    "sample_id": "sample_0860__to_anger",
+    "cohort": "both_models_correct",
+    "source_emotion": "fear",
+    "target_emotion": "anger",
+    "converted_appraisal_values": {
+      "certainty": 3,
+      "circumstance": 0
+    },
+    "group": 2,
+    "group_scenario_order": 7,
+    "original_scenario_order": 14
+  }
+]

@@ -1,0 +1,249 @@
+{
+  "created_at": "2026-05-28T03:12:18.955377+00:00",
+  "group": 3,
+  "emotion_recognition": {
+    "task": "emotion_recognition",
+    "dataset": "atypical_emotion_recognition3",
+    "total": 7,
+    "annotated": 7,
+    "correct": 7,
+    "accuracy": 1.0,
+    "results": [
+      {
+        "scenario_id": "sample_0288__to_sadness",
+        "scenario_order": 1,
+        "status": "completed",
+        "gold": "sadness",
+        "human": "sadness",
+        "match": true
+      },
+      {
+        "scenario_id": "sample_0279__to_sadness",
+        "scenario_order": 2,
+        "status": "completed",
+        "gold": "sadness",
+        "human": "sadness",
+        "match": true
+      },
+      {
+        "scenario_id": "sample_0269__to_fear",
+        "scenario_order": 3,
+        "status": "completed",
+        "gold": "fear",
+        "human": "fear",
+        "match": true
+      },
+      {
+        "scenario_id": "sample_0106__to_fear",
+        "scenario_order": 4,
+        "status": "completed",
+        "gold": "fear",
+        "human": "fear",
+        "match": true
+      },
+      {
+        "scenario_id": "sample_0089__to_anger",
+        "scenario_order": 5,
+        "status": "completed",
+        "gold": "anger",
+        "human": "anger",
+        "match": true
+      },
+      {
+        "scenario_id": "sample_0767__to_anger",
+        "scenario_order": 6,
+        "status": "completed",
+        "gold": "anger",
+        "human": "anger",
+        "match": true
+      },
+      {
+        "scenario_id": "sample_0542__to_disgust",
+        "scenario_order": 7,
+        "status": "completed",
+        "gold": "disgust",
+        "human": "disgust",
+        "match": true
+      }
+    ]
+  },
+  "appraisal_inference": {
+    "task": "appraisal_inference",
+    "dataset": "atypical_appraisal_inference3",
+    "scenarios": 7,
+    "total_questions": 14,
+    "annotated_questions": 8,
+    "correct_questions": 4,
+    "accuracy": 0.5,
+    "results": [
+      {
+        "scenario_id": "sample_0288__to_sadness",
+        "scenario_order": 1,
+        "status": "pending",
+        "question_count": 2,
+        "annotated_count": 0,
+        "correct_count": 0,
+        "questions": [
+          {
+            "question_number": 1,
+            "dimension": "effort",
+            "gold": "C",
+            "human": null,
+            "match": null
+          },
+          {
+            "question_number": 2,
+            "dimension": "circumstance",
+            "gold": "C",
+            "human": null,
+            "match": null
+          }
+        ]
+      },
+      {
+        "scenario_id": "sample_0279__to_sadness",
+        "scenario_order": 2,
+        "status": "completed",
+        "question_count": 2,
+        "annotated_count": 2,
+        "correct_count": 0,
+        "questions": [
+          {
+            "question_number": 1,
+            "dimension": "effort",
+            "gold": "D",
+            "human": "B",
+            "match": false
+          },
+          {
+            "question_number": 2,
+            "dimension": "circumstance",
+            "gold": "C",
+            "human": "A",
+            "match": false
+          }
+        ]
+      },
+      {
+        "scenario_id": "sample_0269__to_fear",
+        "scenario_order": 3,
+        "status": "completed",
+        "question_count": 2,
+        "annotated_count": 2,
+        "correct_count": 1,
+        "questions": [
+          {
+            "question_number": 1,
+            "dimension": "certainty",
+            "gold": "A",
+            "human": "A",
+            "match": true
+          },
+          {
+            "question_number": 2,
+            "dimension": "circumstance",
+            "gold": "A",
+            "human": "C",
+            "match": false
+          }
+        ]
+      },
+      {
+        "scenario_id": "sample_0106__to_fear",
+        "scenario_order": 4,
+        "status": "pending",
+        "question_count": 2,
+        "annotated_count": 0,
+        "correct_count": 0,
+        "questions": [
+          {
+            "question_number": 1,
+            "dimension": "certainty",
+            "gold": "B",
+            "human": null,
+            "match": null
+          },
+          {
+            "question_number": 2,
+            "dimension": "circumstance",
+            "gold": "D",
+            "human": null,
+            "match": null
+          }
+        ]
+      },
+      {
+        "scenario_id": "sample_0089__to_anger",
+        "scenario_order": 5,
+        "status": "pending",
+        "question_count": 2,
+        "annotated_count": 0,
+        "correct_count": 0,
+        "questions": [
+          {
+            "question_number": 1,
+            "dimension": "effort",
+            "gold": "D",
+            "human": null,
+            "match": null
+          },
+          {
+            "question_number": 2,
+            "dimension": "circumstance",
+            "gold": "A",
+            "human": null,
+            "match": null
+          }
+        ]
+      },
+      {
+        "scenario_id": "sample_0767__to_anger",
+        "scenario_order": 6,
+        "status": "completed",
+        "question_count": 2,
+        "annotated_count": 2,
+        "correct_count": 1,
+        "questions": [
+          {
+            "question_number": 1,
+            "dimension": "certainty",
+            "gold": "D",
+            "human": "B",
+            "match": false
+          },
+          {
+            "question_number": 2,
+            "dimension": "circumstance",
+            "gold": "C",
+            "human": "C",
+            "match": true
+          }
+        ]
+      },
+      {
+        "scenario_id": "sample_0542__to_disgust",
+        "scenario_order": 7,
+        "status": "completed",
+        "question_count": 2,
+        "annotated_count": 2,
+        "correct_count": 2,
+        "questions": [
+          {
+            "question_number": 1,
+            "dimension": "attention",
+            "gold": "B",
+            "human": "B",
+            "match": true
+          },
+          {
+            "question_number": 2,
+            "dimension": "pleasantness",
+            "gold": "B",
+            "human": "B",
+            "match": true
+          }
+        ]
+      }
+    ]
+  }
+}

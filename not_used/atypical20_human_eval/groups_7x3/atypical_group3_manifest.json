@@ -1,0 +1,100 @@
+[
+  {
+    "scenario_order": 15,
+    "sample_id": "sample_0288__to_sadness",
+    "cohort": "both_models_correct",
+    "source_emotion": "anger",
+    "target_emotion": "sadness",
+    "converted_appraisal_values": {
+      "effort": 0,
+      "circumstance": 3
+    },
+    "group": 3,
+    "group_scenario_order": 1,
+    "original_scenario_order": 15
+  },
+  {
+    "scenario_order": 16,
+    "sample_id": "sample_0279__to_sadness",
+    "cohort": "both_models_correct",
+    "source_emotion": "anger",
+    "target_emotion": "sadness",
+    "converted_appraisal_values": {
+      "effort": 0,
+      "circumstance": 3
+    },
+    "group": 3,
+    "group_scenario_order": 2,
+    "original_scenario_order": 16
+  },
+  {
+    "scenario_order": 17,
+    "sample_id": "sample_0269__to_fear",
+    "cohort": "both_models_correct",
+    "source_emotion": "anger",
+    "target_emotion": "fear",
+    "converted_appraisal_values": {
+      "certainty": 0,
+      "circumstance": 3
+    },
+    "group": 3,
+    "group_scenario_order": 3,
+    "original_scenario_order": 17
+  },
+  {
+    "scenario_order": 18,
+    "sample_id": "sample_0106__to_fear",
+    "cohort": "both_models_correct",
+    "source_emotion": "anger",
+    "target_emotion": "fear",
+    "converted_appraisal_values": {
+      "certainty": 0,
+      "circumstance": 3
+    },
+    "group": 3,
+    "group_scenario_order": 4,
+    "original_scenario_order": 18
+  },
+  {
+    "scenario_order": 19,
+    "sample_id": "sample_0089__to_anger",
+    "cohort": "both_models_correct",
+    "source_emotion": "sadness",
+    "target_emotion": "anger",
+    "converted_appraisal_values": {
+      "effort": 3,
+      "circumstance": 0
+    },
+    "group": 3,
+    "group_scenario_order": 5,
+    "original_scenario_order": 19
+  },
+  {
+    "scenario_order": 20,
+    "sample_id": "sample_0767__to_anger",
+    "cohort": "both_models_correct",
+    "source_emotion": "fear",
+    "target_emotion": "anger",
+    "converted_appraisal_values": {
+      "certainty": 3,
+      "circumstance": 0
+    },
+    "group": 3,
+    "group_scenario_order": 6,
+    "original_scenario_order": 20
+  },
+  {
+    "scenario_order": 1,
+    "sample_id": "sample_0542__to_disgust",
+    "cohort": "clear_cue_missed",
+    "source_emotion": "joy",
+    "target_emotion": "disgust",
+    "converted_appraisal_values": {
+      "pleasantness": 0,
+      "attention": 0
+    },
+    "group": 3,
+    "group_scenario_order": 7,
+    "original_scenario_order": 1
+  }
+]

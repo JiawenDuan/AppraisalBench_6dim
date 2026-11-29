@@ -1,0 +1,43 @@
+{
+  "groups": {
+    "1": {
+      "dataset_emotion": "atypical_emotion_recognition1",
+      "dataset_appraisal": "atypical_appraisal_inference1",
+      "sample_ids": [
+        "sample_0542__to_disgust",
+        "sample_0388__to_anger",
+        "sample_0415__to_anger",
+        "sample_0930__to_anger",
+        "sample_0251__to_anger",
+        "sample_0447__to_fear",
+        "sample_0353__to_fear"
+      ]
+    },
+    "2": {
+      "dataset_emotion": "atypical_emotion_recognition2",
+      "dataset_appraisal": "atypical_appraisal_inference2",
+      "sample_ids": [
+        "sample_0072__to_shame",
+        "sample_0103__to_shame",
+        "sample_0253__to_sadness",
+        "sample_0742__to_guilt",
+        "sample_0092__to_sadness",
+        "sample_0010__to_fear",
+        "sample_0860__to_anger"
+      ]
+    },
+    "3": {
+      "dataset_emotion": "atypical_emotion_recognition3",
+      "dataset_appraisal": "atypical_appraisal_inference3",
+      "sample_ids": [
+        "sample_0288__to_sadness",
+        "sample_0279__to_sadness",
+        "sample_0269__to_fear",
+        "sample_0106__to_fear",
+        "sample_0089__to_anger",
+        "sample_0767__to_anger",
+        "sample_0542__to_disgust"
+      ]
+    }
+  }
+}

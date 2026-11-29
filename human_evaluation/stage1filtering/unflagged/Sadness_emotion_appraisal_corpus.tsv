@@ -1,0 +1,124 @@
+Sentence_id	Prior_Emotion	Sentence	flagged 	gpt_prediction	Attention	Certainty	Effort	Pleasant	Responsibility_Control	Circumstance
+509	Sadness	I felt ... when my Gran passed away.	0	Sadness	2	2	2	0	0	3
+553	Sadness	I felt ... when my lover Pierre-Guillaume left me for another woman.	0	Sadness	2	2	2	0	0	0
+502	Sadness	I feel ... when I think about the effects of BREXIT on destroying peace in Europe.	0	Sadness	1	1	1	0	0	0
+525	Sadness	I felt ... when my 15 year old cat had to be put to sleep in my arms because she had a tumour on her heel that could not be operated on because of the location.	0	Sadness	2	3	2	0	0	3
+501	Sadness	I felt ... when I saw a homeless cat on the street.	0	Sadness	0	3	1	0	0	2
+523	Sadness	I felt ... when I saw rabbits looking very miserable in rather small cages in the city pet store, although these doubtless met all the regularity requirements.	0	Sadness	2	3	1	0	0	1
+488	Sadness	I felt ... because my children were very sad as one of their beloved pets of many years died suddenly and I was very ... because of both the pet dying and because of my childrens' sadness.	0	Sadness	1	3	2	0	0	3
+531	Sadness	I felt ... when I left my old job through ill health. I was very ... to leave.	0	Sadness	1	2	2	0	0	3
+521	Sadness	I felt ... because the woman I love has rejected my feelings, walking when we met together was very good :(	0	Sadness	1	2	2	1	0	1
+485	Sadness	I feel ... when I read about the people drowning in the sea, while attempting to reach the coasts of Italy.	0	Sadness	1	2	0	0	0	1
+505	Sadness	I felt ... because of the death of my grandad.	0	Sadness	3	2	2	0	0	3
+478	Sadness	I felt ... when my father died.	0	Sadness	3	2	2	0	0	3
+510	Sadness	I feel ... because my eldest son doesn't value his family and seems happy to separate himself from us unless he's going to benefit financially from seeing us.	0	Sadness	1	1	2	0	0	0
+508	Sadness	I felt ... because my friend was going to live abroad.	0	Sadness	2	1	2	1	0	1
+519	Sadness	I felt ... when my grandmother had passed away.	0	Sadness	3	2	2	0	0	3
+526	Sadness	I feel ... because I am depressed.	0	Sadness	0	1	2	0	0	3
+511	Sadness	I feel ... because my life sucks.	0	Sadness	0	2	2	0	0	3
+467	Sadness	I felt ... when my house from a few years ago got damaged by burst pipes and flooded internally. Most of our belongings were destroyed and we had to move out for nearly 18 months while the house dried out and was refurbished. It was an awful lot of hassle and upheaval.	0	Sadness	2	2	2	0	0	2
+541	Sadness	I felt ... when my grandad died. The ... I felt overwhelmed me and I shut myself off from everyone. I couldn’t cry thou, I didn’t cry until his funeral. I still feel ... now.	0	Sadness	2	2	2	0	0	3
+487	Sadness	I felt ... when my mum messaged me when I was on holiday to say her dog had to be put down.	0	Sadness	2	2	2	0	0	3
+557	Sadness	I felt ... visiting a house that I grew up in and my parents built, it had changed out of all recognition as it had been developed considerably.	0	Sadness	3	2	0	1	1	1
+527	Sadness	I felt ... when it was raining this morning as I been planning to go on a camping trip.	0	Sadness	2	3	1	0	0	3
+495	Sadness	I felt ... when my cat Pepsi died. I felt ... that she had died and I felt ... about the fact I couldn’t do anything to help her. I remember just cuddling her before she was put to sleep and I was so ...	0	Sadness	3	2	2	0	0	3
+537	Sadness	I felt ... when a little baby mouse we were caring for died, and it made my daughter cry.	0	Sadness	1	2	1	0	0	3
+474	Sadness	I felt ... when I read an article in the Times about David Baddiel's cat dying.	0	Sadness	1	2	0	0	0	2
+462	Sadness	I felt ... when my grandad died.	0	Sadness	3	2	2	0	0	3
+528	Sadness	I felt ... when my friend's eye was watering after an injection into it and I could do nothing to help.	0	Sadness	3	1	1	0	0	2
+538	Sadness	I felt ... that it was the ten year anniversary of my grandad's funeral - I feel it every year, though this particular milestone seemed extra upsetting.	0	Sadness	2	2	2	0	0	3
+516	Sadness	I felt ... when Princess Diana died in a car accident in France.	0	Sadness	2	1	0	0	0	3
+482	Sadness	I felt ... when my grandad passed away.	0	Sadness	3	1	2	0	0	3
+490	Sadness	I felt ... when my first boyfriend broke up with me. I really loved him and it broke my heart. In retrospect it was for the best, but it didn't seem like it at the time.	0	Sadness	3	2	2	0	0	0
+532	Sadness	I felt ... when I saw a homeless man with a dog on the street.	0	Sadness	2	1	1	0	0	1
+460	Sadness	I felt ... when I remembered how many years have past since I last saw the person who was my best friend during my schooldays.	0	Sadness	3	1	0	0	1	1
+472	Sadness	I felt ... when my mother died after suffering from cancer for months.	0	Sadness	2	2	2	0	0	3
+494	Sadness	I feel ... when I hear sad things, such as news of a death, or somebody having a terminal illness. I feel ... when I watch sad films and sometimes I feel ... when the weather is grey and depressing.	0	Sadness	1	1	1	0	0	3
+515	Sadness	I felt ... when I lost my dad. The ... I felt was later in life as I was very young when he died. As I got older I felt ... that he wouldn’t be here for the big moments.	0	Sadness	2	1	3	0	0	3
+484	Sadness	I felt ... when my beautiful dog had to be brought to the vet and the decision was made for her to be put to sleep.	0	Sadness	2	2	2	0	0	2
+475	Sadness	I felt ... when my mother died age only 59. I sat with her as she took her last breath and have never felt ... like it.	0	Sadness	2	2	3	0	0	3
+551	Sadness	I felt ... when I watched some of the sad cases of children in need.	0	Sadness	1	2	0	0	1	2
+561	Sadness	I felt ... when my Granny passed away. It's her anniversary and I'm so ... again. I miss her so...	0	Sadness	2	1	3	0	0	3
+560	Sadness	I felt ... when my grandmother died as she was the only one who understood me.	0	Sadness	2	2	3	0	0	3
+549	Sadness	I felt ... when my bridesmaid died of cancer. She was amazing, she was so generous and spent years in Africa doing charity work, and then ran a night shelter. She regularly had awful migraines, but that pain blinded her to the dangers of stomach cancer.	0	Sadness	2	2	3	0	0	3
+552	Sadness	I felt ... when the neighbour's wife had passed away. Although I did not know him very well, I felt sorry for him.	0	Sadness	2	1	0	0	0	2
+483	Sadness	I felt ... because my mother died of cancer. It was the biggest loss I ever had and I still miss her everyday.	0	Sadness	2	2	3	0	0	3
+473	Sadness	I felt ... when my friend died the other week. I hadn’t seen him for a while and this made me very ... Then on the day of his funeral the ... overwhelmed me and I could not even speak.	0	Sadness	2	2	3	0	0	3
+498	Sadness	I felt ... because we had a beautiful tortoiseshell and white cat who was very loving. When she was only 2 she became very unwell and I had to take her to the vets they x rayed her and said she had a twisted gut and it would be better to put her down.	0	Sadness	2	2	3	0	0	3
+559	Sadness	I felt ... when I had to attend my grandmother's funeral.	0	Sadness	2	2	3	0	1	1
+503	Sadness	I felt ... when watching children in need and seeing some of the stories the families had.	0	Sadness	2	1	1	0	1	2
+522	Sadness	I felt ... when my father was diagnosed with dementia and stopped acting as a rational human being.	0	Sadness	2	2	3	0	0	3
+533	Sadness	I felt ... when my mother-in-law passed away.	0	Sadness	2	2	3	0	0	3
+517	Sadness	I felt ... when I heard that an old work colleague had died.	0	Sadness	2	1	3	0	0	3
+558	Sadness	I felt ... when my football team lost.	0	Sadness	2	3	0	0	0	0
+504	Sadness	I felt ... when my daughter miscarried her first child as she had been trying for a couple of years and was really looking forward to it. She would have been a lovely mother and it would have been another grand child for me.	0	Sadness	2	1	2	0	0	2
+544	Sadness	I felt ... when my grandparent died. It was very unexpected and although we were not close, it came as a shock.	0	Sadness	2	2	2	0	0	3
+1061	Sadness	I felt ... when my father was diagnosed with terminal cancer	0	Sadness	3	1	3	0	0	2
+1077	Sadness	I felt ... when a man I thought of as my grandpa passed away, and during his funeral which was today. It makes me ... because he’s going to be sorely missed, and his wife is now all alone and suffering a lot without him.	0	Sadness	3	2	3	0	0	3
+1104	Sadness	I felt ... when I woke up one morning to hear the radio alarm clock declaring that Princess Diana had died.	0	Sadness	1	2	0	0	0	3
+1063	Sadness	I felt ... when I found out one of my favourite shops had shut down.	0	Sadness	2	3	0	0	0	2
+1094	Sadness	I felt ... because I had to have my chocolate labrador put to sleep as she was old and her quality of life wasn’t very good.	0	Sadness	3	2	2	0	1	3
+1110	Sadness	I felt ... when my mother passed away from cancer.	0	Sadness	3	2	3	0	0	3
+1090	Sadness	I felt great ... when we had to put our pet cat Skippy to sleep at the vets.  She was quite old and began to have serious health problems.	0	Sadness	3	2	3	0	0	3
+1060	Sadness	I felt ... when I heard that my husband's mother had to go back into hospital again after days of being home and appearing to get well.	0	Sadness	3	0	2	0	0	2
+1053	Sadness	I felt ... when I remembered my grandfather, who died around Christmas time seven years ago - he is always missed at the festive table.	0	Sadness	3	3	3	0	0	3
+1062	Sadness	I felt ... when we went to see my best friends dad in a hospice as he was very ill and he then passed away. My friend was intensely upset and seeing her like this made me feel ... for her future and how she has to live without him here. I felt ... for what she had lost.	0	Sadness	3	1	3	0	0	3
+1055	Sadness	I felt ... when I had to leave to go home on Christmas Day, I knew I would miss my family going back home and Christmas was all but over.	0	Sadness	2	3	2	0	1	1
+1111	Sadness	I felt ... when my dad died last year.	0	Sadness	3	2	2	0	0	3
+1065	Sadness	I felt ... when my pet died.	0	Sadness	3	2	3	0	0	3
+1093	Sadness	I felt ... that a friend's pet rabbit had to be put to sleep, although he was a fine age and had always been wonderfully cared for.	0	Sadness	2	3	2	0	0	3
+1084	Sadness	I felt ... when my boyfriend of several years broke up with me.	0	Sadness	2	2	3	0	0	0
+1115	Sadness	The last time I felt really ... was the day I heard that Stan Lee (creator of Marvel) died as I have always been a big fan of his.	0	Sadness	2	2	1	0	0	3
+1085	Sadness	I felt ... when I walked past a homeless person sleeping on the streets of London.	0	Sadness	0	2	2	0	1	2
+1101	Sadness	I felt ... when I had to return home after a particularly good break away.	0	Sadness	1	3	1	0	0	2
+1070	Sadness	I felt ... when I saw a homeless cat on the street.	0	Sadness	2	2	1	0	0	2
+1069	Sadness	I felt ... because my dog was very ill and had to be put to sleep.	0	Sadness	3	2	2	0	0	3
+1114	Sadness	I felt ... when I saw how migrants die crossing the Mediterranean sea.	0	Sadness	2	2	1	0	0	1
+1054	Sadness	I felt ... when my mother died. I sat with her as she took her last breath and have never felt pain and ... like it.	0	Sadness	3	2	3	0	0	3
+1103	Sadness	I felt ... when I saw a group of homeless people and it was cold outside.	0	Sadness	2	3	1	0	0	1
+1075	Sadness	I felt ... when I didn't hear from an old friend that I messaged to wish a Happy Christmas.	0	Sadness	2	1	1	1	0	0
+1108	Sadness	I felt ... that my partner's Grandma misses having the company of a cat, and won't consider getting one for fears of what might happen to it after she is gone.	0	Sadness	3	2	2	0	0	0
+1086	Sadness	I felt ... when my dog died. He was ill for a while. Still miss him.	0	Sadness	3	2	3	0	0	3
+1098	Sadness	I felt ... when I discovered I have a health problem that although not too serious will limit my life a little and signifies I am getting old.	0	Sadness	2	1	3	0	0	3
+1113	Sadness	I felt ... because I missed seeing my son when he couldn't visit as he wasn't feeling well.	0	Sadness	3	1	3	0	0	3
+1058	Sadness	I was ... when I found out a close family friend passed away. It was out of the blue so we didn’t know it was going to happen, so it was very sad.	0	Sadness	3	2	3	0	0	3
+1072	Sadness	I felt ... when I had to have my dog put to sleep.	0	Sadness	3	2	3	0	0	3
+1080	Sadness	I feel ... when I watch my football team lose.	0	Sadness	1	3	0	0	0	1
+1059	Sadness	I felt ... when I watched a sad film.	0	Sadness	3	3	0	0	3	0
+1097	Sadness	I felt ... when my oldest cat had to be put to sleep because an inoperable tumour was found.	0	Sadness	3	2	3	0	0	3
+1076	Sadness	I felt ... when watched the new Mary Poppins movie and one of the songs made me think of my dead mum	0	Sadness	3	2	3	0	1	2
+1081	Sadness	I felt ... when I heard that a celebrity had recently died.	0	Sadness	2	3	0	0	0	3
+1088	Sadness	I felt ... when my Uncle died last August. While it was expected and it meant he finally wasn't in pain, it was still ..., even more so as I wasn't able to attend his funeral.	0	Sadness	3	2	1	0	0	3
+1051	Sadness	I felt ... because I had a dog in my childhood and he died. I have very much loved my friend and very badly.	0	Sadness	3	2	3	0	0	2
+1078	Sadness	I felt ... because my friend died after a secret battle with breast cancer.  She lied to her friends for 10 years so it was a mixture of ... at her death and that she didn't feel she could share her load so her friends could help.	0	Sadness	3	2	3	0	0	3
+1107	Sadness	I felt ... when I saw a homeless person on the street.	0	Sadness	1	3	0	0	0	2
+1095	Sadness	I felt ... because I left family on Christmas day, I miss them.	0	Sadness	3	3	2	0	1	1
+1071	Sadness	I felt ... when my aunt rang me last week crying to say her beautiful chihuahua Chelko had gone to Rainbow Bridge. He was old, but I loved him very much and I used to always take care of him and his sister in my house.	0	Sadness	3	2	3	0	0	2
+1102	Sadness	I felt ... when I heard that a dog had been attacked by another larger dog and had died from its injuries.	0	Sadness	2	3	0	0	0	2
+1050	Sadness	I felt ... when I heard a family friend who had always been very nice to me died.	0	Sadness	3	3	2	0	0	3
+1092	Sadness	I felt ... when it was my uncle’s funeral and he’d died from cancer despite fighting it every step of the way. I felt ... that he knew he was dying and couldn’t do anything about it and he wouldn’t be around to see his granddaughter grow up.	0	Sadness	3	2	3	0	0	3
+1112	Sadness	I felt ... after learning that a bomb had gone off in Northern Ireland today he first for a while.	0	Sadness	2	1	0	0	0	1
+1083	Sadness	I felt ... when my grandmother died.	0	Sadness	3	1	3	0	0	3
+1087	Sadness	I felt ... when I watched a sad movie.	0	Sadness	3	3	0	0	3	1
+1068	Sadness	I felt ... when my husband left me after 16 years and I realised he wouldn't be coming back to me and my children.	0	Sadness	2	2	3	0	0	0
+1082	Sadness	I feel ... when I see the Christmas decorations come down, and know they won't be up again for another year.	0	Sadness	2	3	0	0	0	2
+1091	Sadness	I felt ... because I did not get active members to work on my website.	0	Sadness	2	1	1	0	1	1
+1109	Sadness	I felt ... when my parents spent the entire day arguing. It made me sad because they used to get on so well, and now all they ever do is argue or complain about things each other are doing and expect sympathy from everyone else over it when they’re causing it themselves by being unwilling to compromise over anything, from something as small as where their cups are placed on a table.	0	Sadness	2	1	3	0	0	0
+1052	Sadness	I felt ... when the care home called me to let me know that my grandmother was sick.	0	Sadness	3	2	2	0	0	2
+1067	Sadness	I felt ... when my mother passed away.	0	Sadness	3	2	3	0	0	3
+1096	Sadness	I felt ... because our family dog died. She was a big part of my teenage years and I was ... that she died.	0	Sadness	3	2	3	0	0	3
+1089	Sadness	I felt ... when I was on holiday and it was the last day and had to come home.	0	Sadness	0	3	2	0	0	2
+1073	Sadness	I felt ... when my girlfriend felt forced to re-home her pony due to the cost and time commitment;  it felt so final that an animal which had been part of my life for years had reached the end of its relationship with us.	0	Sadness	2	2	2	0	0	1
+1064	Sadness	I felt ... when a close relative died.	0	Sadness	2	2	3	0	0	3
+1056	Sadness	I felt ... when I had to tell an old friend, who I hadn't seen for years, that someone she had known very well had died from cancer.	0	Sadness	2	3	2	0	1	2
+470	Sadness	I felt ... a few days ago when I saw a homeless cat on the street.	0	Sadness	2	3	1	0	0	2
+489	Sadness	I felt ... when I heard the story about the little girl on the radio who asked a charity for a job because her family couldn't afford any food.	0	Sadness	2	2	0	0	0	1
+496	Sadness	I felt ... when my dad fell and hurt his ankle.	0	Sadness	3	0	2	0	0	1
+512	Sadness	I felt ... when my pet tortoise got lost. We had kept him as a family pet for 20 years and then one day he got out of the garden and went missing.	0	Sadness	2	2	3	0	0	2
+524	Sadness	I felt ... when my daughter was upset because of a bad relationship.	0	Sadness	3	3	1	0	0	1
+529	Sadness	I felt ... when there was a documentary about starving african children on television.	0	Sadness	2	3	1	0	0	2
+536	Sadness	I felt ... when an impoverished family we know well hid the fact that they were expecting a baby so they wouldn't impose on anyone any more than they already had. The lady hid when anyone came round.	0	Sadness	3	3	0	0	0	1
+546	Sadness	I felt ... when a horse was killed in the Grand National.	0	Sadness	2	3	0	0	0	1
+548	Sadness	I felt ... when my college course finished as I was unsure how I was going to fill my spare time and losing some friends	0	Sadness	2	0	2	0	0	2
+555	Sadness	I felt ... when I saw an old man waiting alone at the bus stop in the rain with his shopping bags, wondering if he had any family or friends who might be helping him out.	0	Sadness	2	0	1	0	0	1
+556	Sadness	I felt ... when I saw a recent wildlife documentary where the young babies died.	0	Sadness	2	3	0	0	0	2

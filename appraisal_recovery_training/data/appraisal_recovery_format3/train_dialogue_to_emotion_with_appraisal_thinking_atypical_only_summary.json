@@ -1,0 +1,26 @@
+{
+  "name": "atypical_only",
+  "num_records": 248,
+  "num_missing_scenarios": 0,
+  "missing_examples": [],
+  "schema": {
+    "input": [
+      "dialogue",
+      "emotion_question"
+    ],
+    "thinking": [
+      "attention",
+      "certainty",
+      "effort",
+      "pleasantness",
+      "responsibility_control",
+      "circumstance"
+    ],
+    "output": "emotion label only",
+    "metadata": [
+      "emotion",
+      "source"
+    ]
+  },
+  "output": "appraisal_recovery_training/data/appraisal_recovery_format3/train_dialogue_to_emotion_with_appraisal_thinking_atypical_only.json"
+}

@@ -1,0 +1,21 @@
+Sentence_id	Prior_Emotion	Sentence	flagged 	gpt_prediction	Attention	Certainty	Effort	Pleasant	Responsibility_Control	Circumstance
+530	Sadness	I felt ... when my wife got drunk at work.	1	Shame	1	3	1	0	0	0
+540	Sadness	I felt ... when my great aunt passed away, because I hadn't seen her before she died.	1	Guilt	3	2	2	0	0	3
+463	Sadness	I felt ... today when I thought of an anniversary that today is for me. I relived different moments and I know I will for the next few days.	1	Sadness	2	3	1	2	1	2
+471	Sadness	I felt ... when my ex-wife was going through a very hard time financially and emotionally, and felt that I was unable to help her, other than try to provide something inadequate.	1	Guilt	3	1	3	0	0	1
+492	Sadness	I felt ... when there was a tsunami in Thailand because lots of people were killed.	1	Sadness	2	2	0	0	0	3
+486	Sadness	I felt ... when I wasn’t able to speak to a close friend when he was been sick in hospital. It made me ... because I wanted to be able to make him feel happier, and wasn’t able to do so.	1	Guilt	3	2	2	0	1	1
+1057	Sadness	I felt ... at a nearby footpath level crossing over a railway line that the remains of a fox was present - and had likely been hit by a train.	1	Sadness	2	2	2	0	0	2
+1049	Sadness	I felt ... when my dad died as it was sudden and he was on his own at the time and I wish I could have been with him.	1	Sadness	3	2	2	0	0	3
+1074	Sadness	I felt ... because one of my friends was mistreated by her husband.	1	Anger	3	2	2	0	0	0
+1099	Sadness	I felt ... this morning when I read a story about how sexual abuse examination centres are not doing their job properly, meaning that children who have been abused may not see justice as evidence may be lost due to the time it is taking. It is ... as this shows that vulnerable members of our society are not getting the attention that they need.	1	Anger	2	3	0	0	0	0
+1100	Sadness	I felt ... when listening to the national news.	1	Fear	2	3	0	0	0	1
+1105	Sadness	I felt ... when my father got scammed again.	1	Sadness	3	3	1	0	0	0
+1079	Sadness	I felt ... when I lost a cherished piece of jewellery I was given by a relative.	1	Sadness	1	2	1	0	1	2
+1066	Sadness	I feel ... because I read this blog post but I’m not in the situation to be able to help the person. They were going through a really hard time.	1	Guilt	2	2	1	0	0	2
+1106	Sadness	I felt ... when I watched videos of how some people treat animals.	1	Disgust	2	3	0	0	1	0
+459	Sadness	I feel ... when I read about orangutans and palm oil.	1	Sadness	2	2	0	0	0	0
+465	Sadness	I felt ... when my kitten escaped and I thought I had lost him.	1	Fear	3	1	2	0	0	2
+500	Sadness	I felt ... because of all the children in the world suffering hardship and with no real future, whilst my own son is incapable of appreciating the many things and advantages he has.	1	Guilt	2	3	0	0	0	0
+520	Sadness	I felt ... because a guy that I was dating suddenly changed and went cold and I had no idea why.	1	Sadness	2	2	3	0	0	1
+534	Sadness	I felt ... when President Kennedy was shot in Dallas Texas.	1	Sadness	2	2	1	0	0	1

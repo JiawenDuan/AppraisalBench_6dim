@@ -1,0 +1,175 @@
+{
+  "source_question_dir": "output/evaluation/task2_question",
+  "source_eval_root": "output/evaluation/task2",
+  "sample_unit": "(scenario_id, appraisal_dimension)",
+  "stratify_by": [
+    "appraisal_dimension",
+    "emotion",
+    "correct_value"
+  ],
+  "seed": 42,
+  "test_ratio": 0.2,
+  "teacher_threshold": 5,
+  "teacher_rule": "teacher_correct_count >= 5 out of 8",
+  "teachers": [
+    "deepseek-chat",
+    "deepseek-v4-pro",
+    "gpt-4o",
+    "GLM-5",
+    "Kimi-K2.5",
+    "MiniMax-M2.5",
+    "qwen-plus",
+    "qwen3-max"
+  ],
+  "counts": {
+    "all_unfiltered": 4626,
+    "train_candidates_unfiltered": 3697,
+    "train_teacher_majority_5of8": 1621,
+    "test_unfiltered": 929
+  },
+  "dimension_counts": {
+    "all_unfiltered": {
+      "attention": 771,
+      "certainty": 771,
+      "circumstance": 771,
+      "effort": 771,
+      "pleasantness": 771,
+      "responsibility_control": 771
+    },
+    "train_candidates_unfiltered": {
+      "attention": 617,
+      "certainty": 617,
+      "circumstance": 616,
+      "effort": 617,
+      "pleasantness": 618,
+      "responsibility_control": 612
+    },
+    "train_teacher_majority_5of8": {
+      "attention": 314,
+      "certainty": 257,
+      "circumstance": 143,
+      "effort": 219,
+      "pleasantness": 568,
+      "responsibility_control": 120
+    },
+    "test_unfiltered": {
+      "attention": 154,
+      "certainty": 154,
+      "circumstance": 155,
+      "effort": 154,
+      "pleasantness": 153,
+      "responsibility_control": 159
+    }
+  },
+  "emotion_counts": {
+    "all_unfiltered": {
+      "anger": 682,
+      "disgust": 682,
+      "fear": 686,
+      "guilt": 624,
+      "joy": 685,
+      "sadness": 622,
+      "shame": 645
+    },
+    "train_candidates_unfiltered": {
+      "anger": 544,
+      "disgust": 546,
+      "fear": 549,
+      "guilt": 500,
+      "joy": 545,
+      "sadness": 498,
+      "shame": 515
+    },
+    "train_teacher_majority_5of8": {
+      "anger": 228,
+      "disgust": 243,
+      "fear": 246,
+      "guilt": 231,
+      "joy": 238,
+      "sadness": 225,
+      "shame": 210
+    },
+    "test_unfiltered": {
+      "anger": 138,
+      "disgust": 136,
+      "fear": 137,
+      "guilt": 124,
+      "joy": 140,
+      "sadness": 124,
+      "shame": 130
+    }
+  },
+  "correct_value_counts": {
+    "all_unfiltered": {
+      "0": 1931,
+      "1": 751,
+      "2": 959,
+      "3": 985
+    },
+    "train_candidates_unfiltered": {
+      "0": 1544,
+      "1": 598,
+      "2": 767,
+      "3": 788
+    },
+    "train_teacher_majority_5of8": {
+      "0": 814,
+      "1": 150,
+      "2": 203,
+      "3": 454
+    },
+    "test_unfiltered": {
+      "0": 387,
+      "1": 153,
+      "2": 192,
+      "3": 197
+    }
+  },
+  "teacher_vote_distribution": {
+    "all_unfiltered": {
+      "0": 885,
+      "1": 437,
+      "2": 363,
+      "3": 346,
+      "4": 558,
+      "5": 255,
+      "6": 835,
+      "7": 255,
+      "8": 692
+    },
+    "train_candidates_unfiltered": {
+      "0": 711,
+      "1": 350,
+      "2": 292,
+      "3": 274,
+      "4": 449,
+      "5": 197,
+      "6": 662,
+      "7": 198,
+      "8": 564
+    },
+    "train_teacher_majority_5of8": {
+      "5": 197,
+      "6": 662,
+      "7": 198,
+      "8": 564
+    },
+    "test_unfiltered": {
+      "0": 174,
+      "1": 87,
+      "2": 71,
+      "3": 72,
+      "4": 109,
+      "5": 58,
+      "6": 173,
+      "7": 57,
+      "8": 128
+    }
+  },
+  "files": {
+    "all_unfiltered": "all_unfiltered.jsonl",
+    "train_candidates_unfiltered": "train_candidates_unfiltered.jsonl",
+    "train_teacher_majority_5of8": "train_teacher_majority_5of8.jsonl",
+    "test_unfiltered": "test_unfiltered.jsonl"
+  }
+}

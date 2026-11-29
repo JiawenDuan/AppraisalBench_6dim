@@ -1,0 +1,42 @@
+{
+  "source_file": "atypical_appraisal_framing/1d/seeds/anger_to_shame_rc.jsonl",
+  "index": 0,
+  "sampleid": "sample_0010",
+  "source_emotion": "anger",
+  "target_emotion": "shame",
+  "seed_event": "I was driving earlier and cyclists cut in front of me when it was my right of way.",
+  "original_values": {
+    "attention": 2,
+    "certainty": 1,
+    "effort": 3,
+    "pleasantness": 0,
+    "responsibility_control": 0,
+    "circumstance": 0
+  },
+  "converted_appraisal_values": {
+    "responsibility_control": 3
+  },
+  "final_values_used": {
+    "attention": 2,
+    "certainty": 1,
+    "effort": 3,
+    "pleasantness": 0,
+    "responsibility_control": 3,
+    "circumstance": 0
+  },
+  "anchor_dims": [
+    "effort",
+    "pleasantness",
+    "responsibility_control",
+    "circumstance"
+  ],
+  "softer_dims": [
+    "attention",
+    "certainty"
+  ],
+  "prompt_files": {
+    "step1": "/home/jiawen/AppraisalBench_6dim/atypical_appraisal_framing/debug_prompts/one_seed_step1_prompt.txt",
+    "step2_dryrun": "/home/jiawen/AppraisalBench_6dim/atypical_appraisal_framing/debug_prompts/one_seed_step2_prompt_dryrun.txt",
+    "step3_preview": "/home/jiawen/AppraisalBench_6dim/atypical_appraisal_framing/debug_prompts/one_seed_step3_prompt_preview.txt"
+  }
+}

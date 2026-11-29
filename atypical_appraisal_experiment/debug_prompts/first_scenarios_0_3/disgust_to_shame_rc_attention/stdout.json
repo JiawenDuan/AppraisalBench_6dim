@@ -1,0 +1,53 @@
+{
+  "id": "sample_0286__to_shame",
+  "source_sampleid": "sample_0286",
+  "source_emotion": "disgust",
+  "emotion": "shame",
+  "seed_event": "The drain smelled.",
+  "scenario": "The person noticed a smell coming from the drain and leaned closer, grimacing, to take a deeper sniff and verify the source. They immediately recognized the distinct odor as rotting food stuck in the drain. Earlier in the week, they had poured cooking grease down the sink, knowing it could lead to a blockage. Over several days, the grease had built up and trapped other debris, causing the smell to worsen. Reluctantly, the person grabbed a plunger and began working at the drain, the repeated motions straining their arms.",
+  "appraisals": {
+    "attention": {
+      "value": 3,
+      "scenario_expansion": "The person leaned closer to the drain, grimacing, and took in a deeper sniff to confirm the source of the smell.",
+      "appraisal_expansion": "The person felt compelled to fully investigate and stay focused on the unpleasant odor, unable to let it pass unnoticed."
+    },
+    "certainty": {
+      "value": 3,
+      "scenario_expansion": "The person immediately identified the distinct stench as that of rotting food stuck in the drain.",
+      "appraisal_expansion": "The person was confident that the smell came from decomposing organic matter trapped in the pipes and didn’t question the origin."
+    },
+    "effort": {
+      "value": 1,
+      "scenario_expansion": "The person reluctantly grabbed a plunger and began to work at the drain, feeling the strain in their arms from the repeated motions.",
+      "appraisal_expansion": "The person saw the task as mildly taxing but necessary to address the immediate problem."
+    },
+    "pleasantness": {
+      "value": 0,
+      "appraisal_expansion": "The person found the smell highly off-putting and unpleasant, making the entire moment uncomfortable to endure."
+    },
+    "responsibility_control": {
+      "value": 3,
+      "scenario_expansion": "Earlier in the week, the person had poured cooking grease down the sink despite knowing it could clog the pipes.",
+      "appraisal_expansion": "The person saw the odor as a direct outcome of their careless action and felt they could now mitigate the situation by addressing the blockage."
+    },
+    "circumstance": {
+      "value": 2,
+      "scenario_expansion": "The smell had grown noticeable only after days of buildup, as the clogged grease gradually trapped other debris.",
+      "appraisal_expansion": "The person recognized the situation as a result of processes that were already set in motion and not easily reversible once they had started."
+    }
+  },
+  "original_appraisal_values": {
+    "attention": 0,
+    "certainty": 3,
+    "effort": 1,
+    "pleasantness": 0,
+    "responsibility_control": 0,
+    "circumstance": 2
+  },
+  "converted_appraisal_values": {
+    "responsibility_control": 3,
+    "attention": 3
+  },
+  "source_file": "/home/jiawen/AppraisalBench_6dim/atypical_appraisal_framing/2d/seed/disgust_to_shame_rc_attention.jsonl",
+  "model": "gpt-4o"
+}

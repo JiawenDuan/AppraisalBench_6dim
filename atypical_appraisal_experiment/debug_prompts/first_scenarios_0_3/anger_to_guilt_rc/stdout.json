@@ -1,0 +1,52 @@
+{
+  "id": "sample_0007__to_guilt",
+  "source_sampleid": "sample_0007",
+  "source_emotion": "anger",
+  "emotion": "guilt",
+  "seed_event": "Someone hit my wife's car and drove away.",
+  "scenario": "The person found their wife's car damaged in a crowded parking lot, where fast-moving cars navigated between full rows with limited visibility due to dim lighting. Examining the car closely, the person traced dents and scrapes on the vehicle, occasionally looking around as if searching for more clues. They noted the smashed taillight and tire marks nearby, which clearly indicated the location and manner of the collision. Remembering that they had parked the car slightly outside the marked spot earlier, reducing the buffer space between vehicles, the person continued their inspection by crouching down to check underneath the car, a task that took longer because of the poor lighting conditions.",
+  "appraisals": {
+    "attention": {
+      "value": 3,
+      "scenario_expansion": "The person examined the damage to the car closely, tracing each dent and scrape while glancing repeatedly at the surrounding area as if searching for more clues.",
+      "appraisal_expansion": "The person found it difficult to let the situation go, feeling like understanding the details entirely was the only natural response to what had happened."
+    },
+    "certainty": {
+      "value": 3,
+      "scenario_expansion": "The person could see the smashed taillight and tire marks on the pavement, unmistakable signs revealing exactly where and how the collision occurred.",
+      "appraisal_expansion": "The person felt certain about the sequence of events based on the clear evidence left behind on the car and the scene."
+    },
+    "effort": {
+      "value": 2,
+      "scenario_expansion": "The person bent down to inspect beneath the car as well, a process made slower by the dim lighting in the parking lot.",
+      "appraisal_expansion": "The person felt compelled to carefully examine multiple details of the situation, even though it required extra attention and some physical effort."
+    },
+    "pleasantness": {
+      "value": 0,
+      "appraisal_expansion": "The person processed the event as deeply upsetting, unable to reconcile the harm with anything remotely positive."
+    },
+    "responsibility_control": {
+      "value": 3,
+      "scenario_expansion": "The person remembered parking the car slightly outside the designated spot earlier, leaving less buffer space between vehicles than usual.",
+      "appraisal_expansion": "The person couldn’t shake the thought that their action—choosing where to park—had created a risk that they could have avoided."
+    },
+    "circumstance": {
+      "value": 0,
+      "scenario_expansion": "The parking lot was crowded that evening, with fast-moving cars weaving between full rows and limited visibility in the dim light.",
+      "appraisal_expansion": "The person believed the crowded conditions and restricted visibility had made the accident preventable if someone had been more careful."
+    }
+  },
+  "original_appraisal_values": {
+    "attention": 3,
+    "certainty": 3,
+    "effort": 2,
+    "pleasantness": 0,
+    "responsibility_control": 0,
+    "circumstance": 0
+  },
+  "converted_appraisal_values": {
+    "responsibility_control": 3
+  },
+  "source_file": "/home/jiawen/AppraisalBench_6dim/atypical_appraisal_framing/1d/seeds/anger_to_guilt_rc.jsonl",
+  "model": "gpt-4o"
+}

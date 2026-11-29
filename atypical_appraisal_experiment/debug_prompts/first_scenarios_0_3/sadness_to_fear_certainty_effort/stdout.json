@@ -1,0 +1,53 @@
+{
+  "id": "sample_0003__to_fear",
+  "source_sampleid": "sample_0003",
+  "source_emotion": "sadness",
+  "emotion": "fear",
+  "seed_event": "My Gran passed away.",
+  "scenario": "The person’s grandmother passed away suddenly in the middle of the night, with no prior indication that her condition would deteriorate so quickly. Earlier in the day, the person had been traveling back and forth between the hospital, making phone calls to family members, and independently managing her medications. When the doctor arrived at the house, they provided unclear statements about what had happened, without offering a detailed timeline or explanation. The person repeatedly glanced at the doorway after the doctor left, as if anticipating their return with additional information. The attending physician told the person that all possible treatments had already been attempted and there were no remaining options to prolong her life.",
+  "appraisals": {
+    "attention": {
+      "value": 2,
+      "scenario_expansion": "The person repeatedly glanced at the doorway where the doctor had exited, as if expecting them to return with more clarity or details.",
+      "appraisal_expansion": "The person felt the need to stay mentally fixed on the situation, hoping that further focus might reveal something they had missed or bring some resolution."
+    },
+    "certainty": {
+      "value": 0,
+      "scenario_expansion": "The doctor who arrived at the house offered vague statements about what had occurred without providing a clear timeline or explanation.",
+      "appraisal_expansion": "The person could not piece together exactly what had happened or what the sequence of events leading to this moment had been."
+    },
+    "effort": {
+      "value": 3,
+      "scenario_expansion": "The person had spent the entire week traveling back and forth between the hospital, making calls to family, and managing her medications on their own.",
+      "appraisal_expansion": "The person felt burdened by the constant demands of caretaking and decision-making, with no real chance to rest or step back."
+    },
+    "pleasantness": {
+      "value": 0,
+      "appraisal_expansion": "The person experienced the event as wholly painful, without any aspect they could view in a positive light."
+    },
+    "responsibility_control": {
+      "value": 0,
+      "scenario_expansion": "The attending physician explained that there were no viable options left to extend treatment further, despite prior interventions.",
+      "appraisal_expansion": "The person understood that they had no personal influence over the situation and did not see the outcome as resulting from anything they could have done differently."
+    },
+    "circumstance": {
+      "value": 3,
+      "scenario_expansion": "The decline occurred abruptly in the middle of the night, with no advance indications that the situation would worsen so drastically.",
+      "appraisal_expansion": "The person saw the entire event as a result of forces beyond anyone’s ability to predict or change."
+    }
+  },
+  "original_appraisal_values": {
+    "attention": 2,
+    "certainty": 2,
+    "effort": 2,
+    "pleasantness": 0,
+    "responsibility_control": 0,
+    "circumstance": 3
+  },
+  "converted_appraisal_values": {
+    "certainty": 0,
+    "effort": 3
+  },
+  "source_file": "/home/jiawen/AppraisalBench_6dim/atypical_appraisal_framing/2d/seed/sadness_to_fear_certainty_effort.jsonl",
+  "model": "gpt-4o"
+}

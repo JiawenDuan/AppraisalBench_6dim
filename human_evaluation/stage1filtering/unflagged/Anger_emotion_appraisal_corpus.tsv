@@ -1,0 +1,120 @@
+Sentence_id	Prior_Emotion	Sentence	flagged	gpt_prediction	Attention	Certainty	Effort	Pleasant	Responsibility_Control	Circumstance
+58	Anger	I felt ... when someone hit my wife's car and drove away.	0	Anger	3	3	2	0	0	0
+32	Anger	I felt ... when I was driving earlier and cyclists cut in front of me when it was my right of way. It scared me that I thought I might hit and hurt them, but it would have been entirely their own fault.	0	Anger	2	1	3	0	0	0
+31	Anger	I felt ..., when my neighbour told me I had no right to live in my house and could not park my car in front of it. He's a mad man, but still I could not help to be ... by his statements.	0	Anger	2	2	2	0	0	0
+17	Anger	I felt ... when I was showing a group of young adults how to build a block planting bed and explaining how to do the job properly. One of the people started messing about and laying the blocks wrong, and not taking any notice when told to stop. This not only ruined what had already been done, but it ruined the session for the other participants.	0	Anger	2	2	3	0	1	0
+22	Anger	I felt ... because one of my children lied. I taught them not to, but natural sin came out and I was surprised to find myself so cross.	0	Anger	1	1	3	0	1	0
+43	Anger	I felt ... because someone cut me up in a car.	0	Anger	1	1	3	0	0	0
+30	Anger	I felt ... when I found out how sly my daughter's classmate was acting. She's not a nice person, but she won't be telling my child what to do.	0	Anger	3	2	2	0	0	0
+11	Anger	I felt ... when I saw a teenager kicking over some flowers in a park.	0	Anger	1	2	1	0	0	0
+38	Anger	I felt ... when my computer crashed.	0	Anger	3	1	1	0	0	1
+1	Anger	I felt ... when someone I thought was my friend betrayed my confidences and got me fired.	0	Anger	3	2	3	0	0	0
+84	Anger	I felt ... when last week the doctors messed up my prescription again. When I opened the bag and saw the wrong medication I was ... with them for messing up. I honestly thought I was going to burst with ...	0	Anger	2	3	3	0	0	0
+74	Anger	I felt ... when the Twin Towers in New York were destroyed in a terrorist attack.	0	Sadness	2	2	2	0	0	0
+14	Anger	I felt ... because I saw in the news that a 98 year old man had been robbed and beaten up.	0	Anger	2	2	1	0	0	0
+4	Anger	I felt ... when someone made a racist comment to my friend while we were in the supermarket.	0	Anger	3	3	1	0	0	0
+52	Anger	I felt ... when someone accused me of spreading a rumour, but I had nothing to do with it.	0	Anger	3	1	3	0	0	0
+42	Anger	I felt ... when I asked my ex husband to pick up a take away for us. He asked me to pick him up from the pub after I had finished working. I work as a District Nurse and work 10 hour shifts. I pulled up outside the pub and he was standing outside with a kebab in his hand for himself. I was very ... as I was really hungry then and he'd been in the pub most of the day.	0	Anger	3	3	1	0	0	0
+73	Anger	I felt ... when the gas board dug up a local road.	0	Anger	3	1	0	0	0	1
+82	Anger	I felt ... when another dog owner told someone else that my dog was vicious when he is not.	0	Anger	2	3	1	0	0	0
+65	Anger	I felt ... when I saw on tv how Trump is dealing with immigrants from Mexico.	0	Disgust	2	3	2	0	0	0
+19	Anger	I felt ... when I saw a news report of people rioting and looting in my country.	0	Disgust	2	2	0	0	0	0
+62	Anger	I feel ... because my ex-husband lies to my children and always puts himself first.	0	Anger	3	2	3	0	0	0
+66	Anger	I felt ... because I was overlooked at work.	0	Sadness	3	3	1	0	0	1
+13	Anger	I felt ... when I was on a bus, it was evening and we where going through the down town area about 10 minutes from home. Suddenly, there was a loud bang and a shattering of glass at the back of the bus. Some louts threw a rock through the window, and although everyone was ok, they could have caused serious injury. I could see some kids laughing, I was sure they did it or just thought it was funny. It made me so ... to think what could have happened and what injuries could have occurred, and they were laughing.	0	Anger	3	1	2	0	0	1
+23	Anger	I felt ... when I saw somebody with their feet on a station seat.	0	Disgust	1	3	0	0	0	0
+15	Anger	I felt ... when somebody nearly crashed into me driving a bus.	0	Fear	2	0	3	0	0	0
+51	Anger	I felt ... when my brother and sister in law did not turn up for Christmas with my parents for days. Leaving me getting their anger about this unfairly inflicted on me.	0	Anger	3	2	3	0	0	0
+28	Anger	I felt ... that another teenage child had been bullying my son at high school, resulting in him injuring his wrist and requiring a visit to the local hospital.	0	Anger	3	2	3	0	0	0
+78	Anger	I felt ... because the parents dropping their kids off to school were driving and parking dangerously.	0	Anger	2	1	0	0	0	0
+71	Anger	I felt ... when I discovered that I had been overcharged for some work on my car and that I could have had the job completed for a cheaper price.	0	Anger	3	3	1	0	0	0
+39	Anger	I was ... when my partner came home very drunk after a night out with his friends. He then proceeded to tell me everything that was wrong with myself and was very hurtful. I was so ... I didn’t speak to him for a week.	0	Anger	3	1	3	0	0	0
+70	Anger	I felt ... because my housemates were dicks.	0	Anger	1	3	1	0	0	0
+45	Anger	I felt ... when I found out I was trapped in a lift, because they had forgotten to do the proper maintenance.	0	Anger	3	0	3	0	1	0
+76	Anger	I felt ... when someone said my dog was scruffy.	0	Anger	2	2	1	0	0	0
+3	Anger	I felt ... when a drunk man insulted my intelligence.	0	Anger	1	3	2	0	0	0
+35	Anger	I felt ... because my husband's former wife kept his children away for him one weekend and influenced them not to see us.	0	Anger	3	2	1	0	0	0
+81	Anger	I felt ... at the supermarket checkout, waiting behind a woman who insisted on paying for her weekly shop with a combination of small change and vouchers, making me go late home.	0	Anger	3	3	1	0	0	0
+40	Anger	I felt ... when someone I gave a job to lied about me to my boss and helped get me fired.	0	Anger	2	2	3	0	0	0
+48	Anger	I felt ... when I was kept waiting by a sales assistant.	0	Anger	3	2	1	0	0	0
+69	Anger	I felt ... because my son stripped the wallpaper in the hall where he was supposed to be sitting for time out when he was a little boy.	0	Anger	2	3	0	0	0	0
+9	Anger	I felt ... because my best friend visited the United States and was mugged at gunpoint and ended up with a broken arm which was bad enough, but then the police officers who took the complaint made him feel like it was all his fault and that they had no interest in doing anything about it even though he gave them more than enough details.	0	Anger	3	3	0	0	0	0
+59	Anger	I felt ... that my bank had charged me so much for briefly exceeding my overdraft limit, considering how many hours it would take me to earn that amount in the outside world.	0	Anger	3	1	3	0	1	1
+21	Anger	I felt ... when me and my friend were talking. He insulted me.	0	Anger	2	1	2	0	0	0
+85	Anger	I felt ... when someone overtook my car on a blind bend and nearly caused an accident.	0	Anger	2	0	1	0	0	0
+72	Anger	I felt ... when a woman on the bus refused to fold her child’s buggy up to allow a wheelchair user to board.	0	Anger	2	3	0	0	0	0
+12	Anger	I felt ... when I was at work and nothing seemed to be going right. I was in a rush as I needed to leave work a small bit earlier that particular day, and was trying to get a lot done in a short space of time. Unfortunately, things started to go wrong, the more they went wrong, the more mistakes I made and the ... I became. The ... I became, the more mistakes I made, which just led to a very vicious circle.	0	Anger	2	2	3	0	2	2
+80	Anger	I felt ... when my best friend told me I was a useless person.	0	Sadness	2	3	3	0	0	0
+16	Anger	I felt ... when I had a disagreement with my brother about something, and afterwards I was ... with myself for not saying things that should have been said.	0	Guilt	3	3	1	0	2	0
+10	Anger	I felt ... when my neighbour dumped his rubbish in my garden and started to scream nonsense about my garden belonging to him.	0	Anger	3	2	1	0	0	0
+34	Anger	I felt ... because my son was slapped at school by a teaching assistant.	0	Anger	3	2	2	0	0	0
+722	Anger	I felt … when a superior at work decided to make a huge issue out of something very petty just to try and show their authority/try to prove they have power over me.	0	Anger	2	3	2	0	0	0
+686	Anger	I felt … when someone at my work said something rude to me.	0	Anger	2	3	2	0	0	0
+660	Anger	I felt … when I was criticized doing my job at work.	0	Shame	1	3	2	0	1	0
+575	Anger	I felt … when someone broke something I owned intentionally.	0	Anger	3	3	1	0	0	0
+457	Anger	I felt … when my step dad kicked my dog. The dog wasn’t even in his way - he’d already moved, and he just launched himself at the dog kicking him. I was … because I hate anyone that hurts animals.	0	Anger	3	3	1	0	0	0
+661	Anger	I felt … when my co-worker said they had completed a task which I later found they had not.	0	Anger	2	2	2	0	0	0
+695	Anger	I felt … when someone hit my husbands brand new car while it was parked in the police station but no one saw or knew anything about it.	0	Anger	3	2	1	0	0	0
+710	Anger	I felt … when my ex husband was hateful towards our children.	0	Anger	3	2	3	0	0	0
+699	Anger	I felt … when politicians overruled the local will of the people on a planning issue.	0	Anger	2	3	0	0	0	0
+723	Anger	I felt … because I got cut up by another car when driving.	0	Anger	2	2	1	0	0	0
+550	Anger	I felt … when I found out that my son was being bullied after he started Secondary school and I stayed … until something was done about it. I was so … about it that I was close to hitting the person involved as well as their Father but managed to restrain myself.	0	Anger	3	2	3	0	0	0
+706	Anger	I felt … when I watched elected MPs being harassed by protestors.	0	Anger	3	3	0	0	1	0
+701	Anger	I felt … when a man allowed his dog to try and bite mine and thought it was funny.	0	Anger	3	2	3	0	0	0
+697	Anger	I felt … when the neighbours’ son smashed my window with his football, and I was made to pay the damage by my landlord while the son continued to throw and kick his ball at my window.	0	Anger	3	2	2	0	0	0
+247	Anger	I felt … when my father in law asked me if I was ready to accept my daughter back home when she failed to find work in London as a dancer.	0	Shame	2	3	1	0	0	1
+68	Anger	I felt … when a guy kept whatsupping me when I told him I was busy.	0	Anger	1	2	1	0	0	0
+514	Anger	I felt … because I was stupid enough to forget to take the notes dispensed from the cash point when I made a withdrawal for £50 and when I realised and went back someone else had taken it.	0	Shame	3	2	1	0	2	0
+700	Anger	I felt … when I saw someone mistreating an animal.	0	Anger	2	3	0	0	0	0
+79	Anger	I feel … because I can't stand when people lie.	0	Anger	2	3	1	0	0	0
+617	Anger	I felt … when I was going upstairs to heat my coffee in the microwave and one of the other students had left a tap on in the upstairs bathroom, thinking that everyone else had moved out for Christmas already. I was extremely … because that would have eventually flooded the rest of the house and destroyed my room downstairs. The bathroom was flooded, and I was afraid that I would be blamed for the incident. The water was beginning to leak into the wood flooring outside the bathroom as well, and I was afraid that it would warp when it dried out. I was extremely … at the damage to the house, and the potential that I could end up in trouble because of all of this. It took hours to clean up, and I was even … because it was crunch time on my projects and I had a deadline the following morning. It was a colossal waste of time and energy both for me and for the Student Village Maintenance workers who had to deal with the water, and I still have no idea what the fallout will be from this situation.	0	Anger	3	2	3	0	0	0
+332	Anger	I felt … because I was given bad customer service by a store.	0	Anger	2	2	1	0	0	0
+705	Anger	I felt … when a man jumped on the roof of our van that was parked outside late one evening when we were in bed.	0	Fear	3	1	1	0	0	0
+691	Anger	I felt … when my bike was stolen after having left it unlocked for all of five minutes in my front garden.	0	Anger	3	2	2	0	0	0
+554	Anger	I felt … when my colleague refused to carry out a work task in a better and more efficient way that I had suggested.	0	Anger	2	2	0	0	0	0
+61	Anger	I felt … when my ex husband managed to access my bank account and withdrew money from it to pay into his own account.	0	Anger	3	3	3	0	0	0
+680	Anger	I felt … when I realised that there was an outbreak of head lice in my daughter's class. My daughter has hair down to the small of her back, so it's a lot of work to check thoroughly. One kid in the class wasn't checked as her mother had tv to catch it on that night. I'm still raging.	0	Anger	3	2	1	0	1	1
+693	Anger	I felt … when I found out that a good friend of mine had money stolen by a carer.	0	Anger	2	3	0	0	0	0
+678	Anger	I felt … when I read the news and saw that Donald Trump was, effectively, stopping thousand of workers from working and holding the entire United States hostage so that he can get the funding for his stupid and ludicrous border wall, especially at a time when people living below the poverty line is in the millions and the money would be better spent than on a wall which, in all likelihood, will make no difference.	0	Anger	2	3	1	0	0	0
+152	Anger	I felt … when another driver damaged my car but didn't stop to exchange details.	0	Anger	3	2	1	0	0	0
+725	Anger	I felt … when I'd been working all day and asked my ex husband to pick up a takeaway. He wanted to go to the pub to watch rugby and I said I would pick him up when I got there he was stood outside and had forgotten about the takeaway just bought a kebab for himself.	0	Anger	3	3	0	0	1	0
+698	Anger	I felt … when my parents stopped me from following the career path I wanted when I was a teenager because it wasn't a traditional career.	0	Sadness	3	2	2	0	0	0
+685	Anger	I felt … when I heard someone gossip about a friend of mine.	0	Anger	2	3	0	0	0	0
+724	Anger	I felt … because my partner was supposed to have been dealing with important tasks but I found he hadn't done them but watched TV instead.	0	Anger	2	3	0	0	0	0
+692	Anger	I felt … when someone drove into my car, causing damage and fear to myself - then drove off before exchanging insurance details.	0	Anger	3	1	2	0	0	1
+696	Anger	I felt … when I found out my mother had been lying to me for years about how my sister had been talking about me. She thought she was doing it for the right reasons, but it all blew up in her face.  She should have been honest.	0	Anger	3	1	3	0	0	0
+663	Anger	I felt … because my computer crashed.	0	Anger	3	2	0	0	0	3
+690	Anger	I felt … when we lost our cat Willow recently because she was mauled to death by two dogs being taken for a walk by three.....scums of the earth, that made me feel …: how someone could do something so cruel.	0	Anger	3	3	3	0	0	2
+669	Anger	I felt … when an elderly gentleman came out his house screaming and shouting at my 14 year old daughter when she was doing her paper round, because she dared to bump her bike up on the pavement to deliver the house next doors newspapers. She came home in tears and frightened so I went to his door at 7am and screamed and shouted back at him. No one has a go at my kids!	0	Anger	2	3	2	0	0	0
+681	Anger	I felt … when a car cut in front of me on a motorway.	0	Anger	2	2	1	0	0	1
+684	Anger	I felt … when Crowdflower reduced the payment for work tasks.	0	Anger	3	3	1	0	0	0
+673	Anger	I feel … when politicians tell me what I should vote for.	0	Anger	2	3	0	0	0	0
+464	Anger	I felt … listening to a politician justifying his own self indulgence.	0	Disgust	1	3	0	0	0	0
+497	Anger	I felt … when I had managed to get tickets in order to see the Backstreet boys. I had done lots of preparation in advance including registering on the site and setting an alarm for when the tickets went on sale. I felt … as I logged in at 9am to buy them and by the time the page had loaded they had sold out. When checking other sites some were already being sold for triple the amount which made me … .	0	Anger	2	3	0	1	1	1
+675	Anger	I felt … when the referee awarded a penalty against my football team when there was no question it was a clear challenge.	0	Anger	2	3	0	0	0	0
+704	Anger	I felt … when I read a report of suspected Chelsea football club supporters chanting anti-semitic chants and sexually abusing female passengers on a UK train as no rail passengers should be subjected to such animals and it made me feel even more … when I realised that they will likely never be caught and punished and so they will continue with their despicable and cowardly behaviour.	0	Anger	2	3	0	0	0	0
+715	Anger	I feel … when I go to the local nature reserve and find a car dumped there half in a ditch.	0	Disgust	2	2	0	0	0	0
+687	Anger	I felt … when I found out that my partner had been cheating on me, and even had children with someone else. She also didn’t know that I existed which only exasperated the situation and made me feel even more …	0	Anger	3	2	3	0	0	0
+676	Anger	I felt … once when a customer at work was really rude and started shouting at me that I wasn't competent enough to do my job even though I did the task correctly and he was incorrect - he was just angry because he lost a hand of poker and was looking for someone to blame.	0	Anger	2	3	1	0	0	0
+717	Anger	I felt … when my neighbour started to throw rubbish in my garden for no reason.	0	Anger	3	2	1	0	0	0
+708	Anger	I felt … when the swagbucks site was taking forever to access. It’s been a pain to use all day. It's not other ones it's swagbucks. Either they haven't enough bandwidth because they're cheap or they're being odd, either way its pissing me off.	0	Anger	3	2	1	0	0	1
+721	Anger	I felt … when I forgot to put on the yogurt maker even though I looked at it and had just said I wanted to put  it on. I felt … with myself.	0	Guilt	1	2	0	0	2	0
+275	Anger	I felt … when  I was waiting in line at the supermarket and someone cut in front of me.	0	Anger	2	3	1	0	0	0
+679	Anger	I felt … when we were charged by a care home for the three months after my father had died, even though we had emptied his room the day after his death.	0	Anger	3	2	2	0	0	0
+670	Anger	I felt … when my friend stole my book.	0	Anger	3	2	1	0	0	0
+720	Anger	I felt … when I wasn't well, no one else in my household did anything to help around the house and just left me to it.	0	Anger	2	3	2	0	0	0
+726	Anger	I felt … because I had to pick up work for a colleague that just ignored a colleague and wouldn't reply to me either.	0	Anger	2	2	2	0	0	1
+702	Anger	I felt … because my boiler wouldn't work.	0	Anger	3	3	0	0	0	2
+213	Anger	I felt … when I saw a small bunch of drunk young guys taunting a homeless person late one evening in the city.	0	Disgust	2	3	0	0	0	0
+662	Anger	I felt … when some children were teasing my daughter and being mean to her saying she is fat and she speaks funny.	0	Anger	3	3	1	0	0	0
+347	Anger	I felt … when I saw an older child pick on my own son.	0	Anger	3	3	1	0	0	0
+694	Anger	I felt … because I had been working two jobs and looking after our kittens and our house as much as I can in between and I felt my partner was not doing anything much.	0	Anger	2	2	3	0	0	0
+493	Anger	I felt … when the Welfare Officer at Cat's Protection League didn't listen to me regarding a cat's welfare when I knew better because I was fostering the cat.	0	Anger	2	1	2	0	0	0
+665	Anger	I felt … when someone else took credit for my work at my job.	0	Anger	2	3	2	0	0	0
+664	Anger	I felt … when a seller left me totally unjustified negative feedback on eBay due to an item disappearing in the post.	0	Anger	3	2	0	0	0	0
+718	Anger	I felt … because a book online had been advertised as new, but when the paperback arrived it was perfectly obvious it had already been read - assuming this was not an error in the description, how could anyone be so dishonest?	0	Anger	2	3	0	0	0	0
+671	Anger	I felt … when my son let one of our cats out when I specifically asked him not to because I had to take him to the vet.	0	Anger	2	2	0	0	0	0
+659	Anger	I felt … because Swagbucks didn't pay out a questionnaire that I’d followed all the instructions for.	0	Anger	3	2	1	0	0	0
+703	Anger	I feel … when work colleagues are not helpful in assisting with task at hand.	0	Anger	2	3	2	0	0	0
+712	Anger	I felt … because a patient was admitted to my ward from a Nursing home with pressure sores as they were getting paid to provide Nursing care and had neglected to do so.	0	Anger	2	3	1	0	0	0
+709	Anger	I felt … when I discovered that there is going to be an inquest soon for my brother in law's death. His estranged wife is desperately waiting for closure - she wants the death certificate so she can get her claws on his pension.	0	Disgust	2	3	2	1	0	0

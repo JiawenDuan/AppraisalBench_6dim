@@ -1,0 +1,38 @@
+Sentence_id	Prior_Emotion	Sentence	flagged	gpt_prediction	Attention	Certainty	Effort	Pleasant	Responsibility_Control	Circumstance
+300	Guilt	I felt ... when I couldn't visit a relative because I was ill.	1	Sadness	0	3	1	0	1	3
+341	Guilt	I feel ... because I cheated on a previous girlfriend.	1	Guilt	0	2	1	0	3	0
+296	Guilt	I felt ... when I was stopped for driving while over the drink drive limit. I had to go to court and felt ... about the shame and embarassement I brought on my family.	1	Shame	0	2	2	0	2	0
+338	Guilt	I felt ... at a young age when I was a boy. Some of my friends had tried shop lifting so I tried it. I stole something and felt quite bad about it inside. I never did it again after that experience.	1	Guilt	0	2	2	0	3	0
+328	Guilt	I felt ... when I was about 8 years old as I took a packet of sweets from a shop when the shopkeeper was out the back. We had very little money and having sweets was a rarity.	1	Guilt	0	2	1	0	2	0
+355	Guilt	I felt ... on an occasion when I took the name of Jesus Christ in vain in an attempt to impress the ladies that I was a big shot. At that time I was not not religious but I did feel bad about it for some reason. Since that time, I have never done this again.	1	Shame	0	2	1	0	2	0
+289	Guilt	I felt ... because my grandfather passed away and I was not there because I didn't want to drive in the early hours of the morning.	1	Guilt	2	2	3	0	2	1
+288	Guilt	I felt ... when my best mate died from a drug overdose and I couldn't save him.	1	Sadness	2	2	3	0	1	1
+357	Guilt	I felt ... when a shop assistant gave me too much change and I didn't say anything.	1	Guilt	0	3	1	0	2	0
+354	Guilt	I felt ... when I offended an old man.	1	Guilt	0	3	0	0	3	0
+305	Guilt	I felt ... when I did not have the money for tickets to go and see my parents more often.	1	Sadness	3	3	2	0	1	1
+349	Guilt	I felt ... when I took something without paying.	1	Guilt	1	2	0	0	3	0
+350	Guilt	I felt ... snogging a friend as I really did like his girlfriend.	1	Guilt	0	2	1	0	3	0
+315	Guilt	I felt ... when my dog decided to try to be too friendly with another dog and was a real pest. It was embarrassing and made me feel ... as the other dog owner was so nice about it.	1	Shame	2	3	0	0	1	1
+324	Guilt	I felt ... about having let my debt situation get so bad that I ended up with a CCJ.	1	Shame	3	2	3	1	2	0
+310	Guilt	I felt ... because I looked at all the stuff that Santa has organised for my children, and I felt ... for all the children who will get nothing.	1	Sadness	1	3	1	0	1	1
+307	Guilt	I felt ... when i stole something from a shop.	1	Guilt	1	2	2	0	3	0
+331	Guilt	I felt ... when I scraped another car and drove off, so I drove back there to leave my Insurance details.	1	Guilt	3	2	1	0	3	0
+942	Guilt	I felt ... because I had not made enough effort to return an item that I had borrowed from someone and they then had to come to find me in order to get the item back and this was embarrassing and made me feel rather ... that I had inconvenienced them. It may have harmed our relationship in the long term due to the tension over the issue.	1	Shame	1	2	2	0	3	0
+904	Guilt	I felt … when my Grandfather was very ill and I got a telephone call at 2am and, knowing who it would be and what it would be about, I pretended to be asleep and didn't answer. I found out the next morning my Grandfather had died and, if I had answered the phone, I could have gone and seen him before he passed away. This was nearly 20 years ago and I still feel … about it regularly.	1	Guilt	2	1	2	0	2	2
+966	Guilt	I felt ... when I left my mother dealing with my father's illness.	1	Guilt	0	1	2	0	3	0
+905	Guilt	I feel… because I lied to my partner.	1	Guilt	0	2	0	0	3	0
+902	Guilt	I felt … because my dog was playing ball of the lead with another younger dog, and suddenly for seemingly no reason mine decided to bare his teeth at the other dog and have a go. I felt like a bad dog owner.	1	Shame	2	2	0	0	1	2
+898	Guilt	I felt … when I took full credit for a money saving initiative at work that was actually a concept that originated with a co-worker.	1	Guilt	0	3	0	0	3	0
+970	Guilt	I felt ... when I inadvertently failed to pay the 5p charge for a carrier bag when using the self service checkout machine at my local supermarket.	1	Guilt	0	3	0	0	2	0
+899	Guilt	I felt … when I cheated on my husband.	1	Guilt	0	3	1	0	3	0
+971	Guilt	I felt ... when I took a sickie from work because my dog was ill.	1	Guilt	2	2	0	0	3	1
+901	Guilt	I felt … when I picked up a coin from the street that I saw someone dropped.	1	Guilt	1	3	0	1	3	0
+930	Guilt	I felt ... when I could not pay my electric bill reminder as I have no money.	1	Shame	1	2	3	0	1	2
+951	Guilt	I felt ... when we had to put my mum into a residential home because she couldn't look after herself and was getting confused putting herself in danger	1	Sadness	3	2	3	0	1	2
+964	Guilt	I felt ... when I was blamed for a problem at work (I was not at fault).	1	Anger	2	2	2	0	0	0
+943	Guilt	I felt ... when I was given far more than the correct change in a shop, and didn't alert the shop assistant to her error.	1	Guilt	0	3	0	0	2	0
+912	Guilt	I felt … when I took an item out of a shop without paying for it.	1	Guilt	0	3	0	0	3	0
+910	Guilt	I feel … when I remember being part of a group of children who verbally bullied another child in middle school.	1	Guilt	1	2	1	0	3	0
+921	Guilt	I felt ... when I had an affair and told my husband it was only online and that I’d never met the man in question.	1	Shame	0	3	1	0	3	0
+896	Guilt	I felt a lot of … when I lied to my mother that I didn't smoke.	1	Guilt	0	3	1	0	3	0
+933	Guilt	I felt ... when I broke my new phone.	1	Sadness	3	3	0	0	2	1

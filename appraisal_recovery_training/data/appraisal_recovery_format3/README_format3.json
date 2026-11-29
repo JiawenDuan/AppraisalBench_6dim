@@ -1,0 +1,57 @@
+{
+  "datasets": [
+    {
+      "name": "atypical_only",
+      "num_records": 248,
+      "num_missing_scenarios": 0,
+      "missing_examples": [],
+      "schema": {
+        "input": [
+          "dialogue",
+          "emotion_question"
+        ],
+        "thinking": [
+          "attention",
+          "certainty",
+          "effort",
+          "pleasantness",
+          "responsibility_control",
+          "circumstance"
+        ],
+        "output": "emotion label only",
+        "metadata": [
+          "emotion",
+          "source"
+        ]
+      },
+      "output": "appraisal_recovery_training/data/appraisal_recovery_format3/train_dialogue_to_emotion_with_appraisal_thinking_atypical_only.json"
+    },
+    {
+      "name": "mixed",
+      "num_records": 965,
+      "num_missing_scenarios": 0,
+      "missing_examples": [],
+      "schema": {
+        "input": [
+          "dialogue",
+          "emotion_question"
+        ],
+        "thinking": [
+          "attention",
+          "certainty",
+          "effort",
+          "pleasantness",
+          "responsibility_control",
+          "circumstance"
+        ],
+        "output": "emotion label only",
+        "metadata": [
+          "emotion",
+          "source"
+        ]
+      },
+      "output": "appraisal_recovery_training/data/appraisal_recovery_format3/train_dialogue_to_emotion_with_appraisal_thinking_mixed.json"
+    }
+  ],
+  "note": "Generated from existing appraisal 5-of-8 pools, split into atypical_only and mixed variants."
+}

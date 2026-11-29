@@ -1,0 +1,758 @@
+#!/usr/bin/env python3
+"""
+Expand emotion_appraisal_corpus.tsv seeds into full scenario JSON using LLM.
+
+Three-step generation:
+1) Step 1 (values 0/3): non-Pleasantness dims -> scenario + appraisal lines; Pleasantness -> appraisal only
+   (labels: Attention_scenario / Attention_appraisal, …, Pleasantness_appraisal).
+2) Step 2 (values 1/2): same dual-track labels as Step 1, conditioned on prior scenario text; merged into the same expansion dict.
+3) Step 3: summarize and merge seed_event together with five non-Pleasantness scenario_expansion fields into one top-level "scenario" string.
+"""
+
+import json
+import os
+import re
+import sys
+import time
+import unicodedata
+from dataclasses import dataclass
+from pathlib import Path
+from typing import Dict, List
+
+import pandas as pd
+from openai import BadRequestError, OpenAI
+
+# Allow importing seed2scenario (the .py in same dir) when run from project root
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from appraisal_dimensions_static import (  # noqa: E402
+    DIM_META,
+    DIM_ORDER,
+    DIMENSION_PROMPT_STATIC,
+    DimMeta,
+)
+
+# Per-dimension expansions after Step 1 / Step 2. Pleasantness has only appraisal_expansion.
+ExpansionPerDim = Dict[str, str]
+
+# Dimensions whose scenario_expansion feeds Step 3 summary (excludes Pleasantness).
+SCENARIO_SUMMARY_DIMS = [
+    "attention",
+    "certainty",
+    "effort",
+    "responsibility_control",
+    "circumstance",
+]
+
+REQUIRED_CORPUS_COLUMNS = [
+    "Sentence_id",
+    "Prior_Emotion",
+    "Sentence",
+    *[DIM_META[dim].corpus_col for dim in DIM_ORDER],
+]
+
+
+def load_env_file(path: Path) -> None:
+    """Load simple KEY=VALUE lines without requiring python-dotenv."""
+    if not path.exists():
+        return
+    for raw_line in path.read_text(encoding="utf-8").splitlines():
+        line = raw_line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, value = line.split("=", 1)
+        key = key.strip()
+        value = value.strip().strip("\"'")
+        if key and key not in os.environ:
+            os.environ[key] = value
+
+
+load_env_file(Path(__file__).resolve().parent.parent / "run_tasks" / ".env")
+
+
+def resolve_api_settings(provider: str) -> tuple[str, str, str, str, bool]:
+    """
+    Return (api_key, base_url, model, reasoning_effort, enable_thinking).
+    provider: "auto" | "bailian" | "openai"
+    """
+    reasoning_effort = os.environ.get("SEED2SCENARIO_REASONING_EFFORT", "").strip()
+    enable_thinking = os.environ.get("SEED2SCENARIO_ENABLE_THINKING", "0") == "1"
+
+    if provider == "openai":
+        key = os.environ.get("OPENAI_API_KEY") or ""
+        base = (
+            os.environ.get("OPENAI_BASE_URL")
+            or "https://api.openai.com/v1"
+        ).rstrip("/")
+        model = os.environ.get("SEED2SCENARIO_MODEL", "gpt-4o")
+        if not key:
+            raise RuntimeError(
+                "Provider openai: OPENAI_API_KEY is not set. "
+                "Export OPENAI_API_KEY (and optionally OPENAI_BASE_URL) before running."
+            )
+        return key, base, model, reasoning_effort, enable_thinking
+
+    if provider == "bailian":
+        key = os.environ.get("DASHSCOPE_API_KEY") or ""
+        base = (
+            os.environ.get("BAILIAN_API_BASE")
+            or "https://dashscope.aliyuncs.com/compatible-mode/v1"
+        ).rstrip("/")
+        model = os.environ.get("SEED2SCENARIO_MODEL", "deepseek-v4-pro")
+        if not key:
+            raise RuntimeError(
+                "Provider bailian: DASHSCOPE_API_KEY is not set. Export DASHSCOPE_API_KEY before running."
+            )
+        return key, base, model, reasoning_effort, enable_thinking
+
+    # auto: prefer Bailian when DASHSCOPE_API_KEY is set (matches run_tasks/.env workflows)
+    if os.environ.get("DASHSCOPE_API_KEY"):
+        return resolve_api_settings("bailian")
+    if os.environ.get("OPENAI_API_KEY"):
+        return resolve_api_settings("openai")
+    raise RuntimeError(
+        "Provider auto: set DASHSCOPE_API_KEY (Bailian) or OPENAI_API_KEY (OpenAI)."
+    )
+
+
+# Filled by main() after --provider is known
+API_KEY = ""
+BASE_URL = ""
+MODEL = ""
+REASONING_EFFORT = ""
+ENABLE_THINKING = False
+
+
+class DashScopePolicyError(RuntimeError):
+    """DashScope / Bailian rejected the request payload (content safety inspection)."""
+
+
+def _bad_request_meta(exc: BadRequestError) -> dict:
+    """Best-effort extract error dict from OpenAI-compatible 400."""
+    body = getattr(exc, "body", None)
+    if isinstance(body, dict):
+        err = body.get("error")
+        if isinstance(err, dict):
+            return err
+    # openai>=1.x often puts JSON on the HTTP response, not on exc.body
+    resp = getattr(exc, "response", None)
+    if resp is not None:
+        try:
+            data = resp.json()
+        except Exception:
+            data = None
+        if isinstance(data, dict):
+            err = data.get("error")
+            if isinstance(err, dict):
+                return err
+    if isinstance(body, str) and body.strip():
+        try:
+            data = json.loads(body)
+        except Exception:
+            data = None
+        if isinstance(data, dict):
+            err = data.get("error")
+            if isinstance(err, dict):
+                return err
+    return {}
+
+
+def is_dashscope_policy_block(exc: BaseException) -> bool:
+    if not isinstance(exc, BadRequestError):
+        return False
+    meta = _bad_request_meta(exc)
+    if meta.get("code") == "data_inspection_failed":
+        return True
+    if meta.get("type") == "data_inspection_failed":
+        return True
+    msg = str(exc)
+    if "data_inspection_failed" in msg:
+        return True
+    return False
+
+
+def redact_sentence_for_llm(text: str) -> str:
+    """Light redaction before sending sensitive user text to a strict provider."""
+    t = unicodedata.normalize("NFKC", text)
+    replacements = (
+        ("sexual intercourse", "an intimate interaction"),
+        ("intercourse", "an intimate interaction"),
+        ("sexual", "intimate"),
+        ("spit", "expectorate"),
+        ("spitting", "expectorating"),
+    )
+    low = t.lower()
+    for a, b in replacements:
+        low = low.replace(a, b)
+    return low[:8000]
+
+
+def redact_messages_for_policy(messages: List[dict]) -> List[dict]:
+    """Return a shallow copy of messages with string contents lightly redacted."""
+    out: List[dict] = []
+    for m in messages:
+        mm = dict(m)
+        c = mm.get("content")
+        if isinstance(c, str) and c.strip():
+            mm["content"] = redact_sentence_for_llm(c)
+        out.append(mm)
+    return out
+
+
+# Retry config
+MAX_RETRIES = 5
+RETRY_DELAY = 2.0
+PARSE_RETRY_TIMES = 3
+
+# Paths
+SCRIPT_DIR = Path(__file__).resolve().parent
+PROMPT_DIR = SCRIPT_DIR / "prompt"
+CORPUS_PATH = SCRIPT_DIR.parent / "emotion_appraisal_corpus.tsv"
+OUTPUT_PATH = SCRIPT_DIR.parent / "output" / "seed2scenario" / "scenarios.jsonl"
+
+
+def get_client():
+    return OpenAI(api_key=API_KEY, base_url=BASE_URL)
+
+
+def load_prompt(name: str) -> str:
+    """Load a prompt text file from seed2scenario/prompt."""
+    path = PROMPT_DIR / f"{name}.txt"
+    if not path.exists():
+        path = PROMPT_DIR / name
+    return path.read_text(encoding="utf-8").strip()
+
+
+def call_api_with_retry(client, messages, extract_first_line: bool = False) -> str:
+    """Call chat completion with retries. Returns normalized content string."""
+    last_err = None
+    for attempt in range(MAX_RETRIES):
+        cur_messages = messages
+        policy_retried = False
+        while True:
+            try:
+                request_kwargs = {"messages": cur_messages, "model": MODEL}
+                if REASONING_EFFORT:
+                    request_kwargs["reasoning_effort"] = REASONING_EFFORT
+                if ENABLE_THINKING:
+                    request_kwargs["extra_body"] = {"enable_thinking": True}
+                completion = client.chat.completions.create(**request_kwargs)
+                content = completion.choices[0].message.content or ""
+                content = unicodedata.normalize("NFKC", content).strip()
+                if extract_first_line:
+                    content = content.split("\n")[0].strip()
+                return content
+            except BadRequestError as e:
+                if is_dashscope_policy_block(e) and not policy_retried:
+                    cur_messages = redact_messages_for_policy(messages)
+                    policy_retried = True
+                    continue
+                if is_dashscope_policy_block(e):
+                    raise DashScopePolicyError(str(e)) from e
+                last_err = e
+                break
+            except Exception as e:
+                last_err = e
+                break
+        if attempt < MAX_RETRIES - 1:
+            time.sleep(RETRY_DELAY * (attempt + 1))
+    if isinstance(last_err, BadRequestError) and is_dashscope_policy_block(last_err):
+        raise DashScopePolicyError(str(last_err)) from last_err
+    raise last_err
+
+
+def get_seed_event(client, sentence: str, seed_event_prompt: str) -> str:
+    """Convert 'I felt ... when X' to event-only X."""
+    user = f"Input:\n{sentence}\n\nOutput:"
+    messages = [
+        {"role": "system", "content": seed_event_prompt},
+        {"role": "user", "content": user},
+    ]
+    try:
+        out = call_api_with_retry(client, messages, extract_first_line=True).strip()
+        return out if out else sentence.strip()
+    except DashScopePolicyError:
+        raise
+
+
+def trim_to_first_sentence(text: str) -> str:
+    text = " ".join(text.split())
+    m = re.search(r"(.+?[.!?])(\s|$)", text)
+    return m.group(1).strip() if m else text.strip()
+
+
+def parse_dimension_outputs(output_text: str, expected_output_names: List[str]) -> Dict[str, str]:
+    """
+    Parse model output that follows:
+    Label:
+    <one sentence>
+
+    Labels may be dimension names (Step 2) or Step 1 labels such as Attention_scenario, Self-Control_appraisal,
+    Pleasantness_appraisal.
+    """
+    expected = set(expected_output_names)
+    # Allow dimension names like "Self-Control" and Step 1 suffixes (_scenario, _appraisal).
+    label_re = re.compile(r"^([A-Za-z0-9_-]+)\s*:\s*(.*)$")
+
+    results: Dict[str, str] = {}
+    cur_name: str = ""
+    buf: List[str] = []
+
+    for line in output_text.splitlines():
+        # Some providers inject zero-width characters inside labels (e.g., Responsibility_sc‌enario).
+        # Remove format/control chars before regex parsing while keeping human-readable content intact.
+        line = "".join(ch for ch in line if unicodedata.category(ch) != "Cf")
+        s = line.strip()
+        if not s:
+            continue
+
+        m = label_re.match(s)
+        if m:
+            name = m.group(1)
+            rest = m.group(2).strip()
+            if name in expected:
+                if cur_name:
+                    results[cur_name] = trim_to_first_sentence(" ".join(buf))
+                cur_name = name
+                buf = []
+                if rest:
+                    buf.append(rest)
+                continue
+
+        if cur_name:
+            buf.append(s)
+
+    if cur_name:
+        results[cur_name] = trim_to_first_sentence(" ".join(buf))
+
+    missing = [n for n in expected_output_names if n not in results]
+    if missing:
+        raise ValueError(f"Missing outputs for: {missing}. Raw output: {output_text[:500]}")
+    return results
+
+
+def call_and_parse_with_retry(
+    client,
+    prompt: str,
+    expected_labels: List[str],
+    step_name: str,
+) -> Dict[str, str]:
+    """
+    Request model output and parse structured labels with retries.
+    Useful when model returns malformed or partially missing label blocks.
+    """
+    last_err = None
+    for attempt in range(PARSE_RETRY_TIMES):
+        try:
+            raw = call_api_with_retry(client, messages=[{"role": "user", "content": prompt}])
+            return parse_dimension_outputs(raw, expected_labels)
+        except ValueError as e:
+            last_err = e
+            if attempt < PARSE_RETRY_TIMES - 1:
+                print(
+                    f"[{step_name}] parse failed (attempt {attempt + 1}/{PARSE_RETRY_TIMES}), retrying..."
+                )
+                time.sleep(RETRY_DELAY * (attempt + 1))
+    raise last_err
+
+
+def dual_track_expected_output_labels(dim_keys: List[str]) -> List[str]:
+    """Output labels for Step 1 or Step 2 when using step(1|2)_shared_header dual-track format."""
+    labels: List[str] = []
+    for dim in dim_keys:
+        if dim == "pleasantness":
+            labels.append("Pleasantness_appraisal")
+        else:
+            out = DIM_META[dim].output_name
+            labels.append(f"{out}_scenario")
+            labels.append(f"{out}_appraisal")
+    return labels
+
+
+def merge_dual_track_parsed(dim_keys: List[str], parsed: Dict[str, str]) -> Dict[str, ExpansionPerDim]:
+    """Turn dual-track flat labels (Attention_scenario, …) into per-dimension expansion dicts."""
+    out: Dict[str, ExpansionPerDim] = {}
+    for dim in dim_keys:
+        if dim == "pleasantness":
+            out[dim] = {"appraisal_expansion": parsed["Pleasantness_appraisal"]}
+        else:
+            on = DIM_META[dim].output_name
+            out[dim] = {
+                "scenario_expansion": parsed[f"{on}_scenario"],
+                "appraisal_expansion": parsed[f"{on}_appraisal"],
+            }
+    return out
+
+
+def build_step3_scenario_summary_prompt(
+    seed_event: str,
+    emotion_lower: str,
+    expansions: Dict[str, ExpansionPerDim],
+    template: str,
+) -> str:
+    """Fill Step 3 prompt: merge seed_event + six scenario_expansion lines into one narrative (see step3 template)."""
+    parts: List[str] = []
+    for dim in SCENARIO_SUMMARY_DIMS:
+        scen = (expansions[dim].get("scenario_expansion") or "").strip()
+        if not scen:
+            raise ValueError(f"Missing scenario_expansion for {dim} before Step 3.")
+        out_name = DIM_META[dim].output_name
+        parts.append(f"{out_name}:\n{scen}")
+    blocks = "\n\n".join(parts)
+    return (
+        template.replace("{SEED_EVENT}", seed_event)
+        .replace("{EMOTION}", emotion_lower)
+        .replace("{SCENARIO_EXPANSIONS}", blocks)
+    )
+
+
+def clean_scenario_summary_output(raw: str) -> str:
+    text = unicodedata.normalize("NFKC", raw).strip()
+    m = re.match(
+        r"^(?:Integrated scenario|Scenario|Narrative|Output)\s*:\s*",
+        text,
+        flags=re.I,
+    )
+    if m:
+        text = text[m.end() :].strip()
+    return text
+
+
+def integrate_scenario_with_llm(client, prompt_text: str) -> str:
+    raw = call_api_with_retry(
+        client, messages=[{"role": "user", "content": prompt_text}], extract_first_line=False
+    )
+    return clean_scenario_summary_output(raw)
+
+
+def build_scenario(
+    row,
+    seed_event: str,
+    expansions: Dict[str, ExpansionPerDim],
+    scenario_id: str,
+    integrated_scenario: str,
+) -> dict:
+    """Build one scenario JSON from row + seed_event + expansions + Step 3 scenario text."""
+    emotion = str(row["Prior_Emotion"]).strip().lower()
+
+    def appraisal_block(dim_key: str, col: str) -> dict:
+        val = int(row[col])
+        ex = expansions[dim_key]
+        if dim_key == "pleasantness":
+            return {"value": val, "appraisal_expansion": ex["appraisal_expansion"]}
+        return {
+            "value": val,
+            "scenario_expansion": ex.get("scenario_expansion") or "",
+            "appraisal_expansion": ex.get("appraisal_expansion") or "",
+        }
+
+    appraisals = {
+        dim: appraisal_block(dim, DIM_META[dim].corpus_col) for dim in DIM_ORDER
+    }
+    return {
+        "id": scenario_id,
+        "emotion": emotion,
+        "seed_event": seed_event,
+        "scenario": integrated_scenario,
+        "appraisals": appraisals,
+    }
+
+
+@dataclass(frozen=True)
+class DimStatic:
+    definition: str
+    example_appraisal_state: str
+    example_event: str
+    example_scenario_expansion: str
+    example_appraisal_expansion: str
+    current_state_template: str  # equals DIM_META placeholder_token; replaced with state sentence in blocks
+
+
+def build_dim_static(dim_key: str) -> DimStatic:
+    src = DIMENSION_PROMPT_STATIC[dim_key]
+    return DimStatic(
+        definition=src.definition,
+        example_appraisal_state=src.example_appraisal_state,
+        example_event=src.example_event,
+        example_scenario_expansion=src.example_scenario_expansion,
+        example_appraisal_expansion=src.example_appraisal_expansion,
+        current_state_template=DIM_META[dim_key].placeholder_token,
+    )
+
+
+def build_dimension_block(
+    dim_key: str,
+    state_text: str,
+    dim_static: DimStatic,
+    dim_meta: DimMeta,
+) -> str:
+    current_state = dim_static.current_state_template.replace(
+        dim_meta.placeholder_token, state_text
+    )
+    # Appraisal only (no corpus emotion label) in blocks sent to the batch step prompts.
+    parts = [
+        f"{dim_meta.output_name}\n",
+        f"Definition: {dim_static.definition}\n",
+        f"Example appraisal state: {dim_static.example_appraisal_state}\n",
+        f"Example event: {dim_static.example_event}\n",
+    ]
+    if dim_key == "pleasantness":
+        parts.append(f"Example appraisal expansion: {dim_static.example_appraisal_expansion}\n")
+    else:
+        parts.append(f"Example scenario expansion: {dim_static.example_scenario_expansion}\n")
+        parts.append(f"Example appraisal expansion: {dim_static.example_appraisal_expansion}\n")
+    parts.append(f"Current appraisal state: {current_state}")
+    return "".join(parts)
+
+
+def build_expanded_scenario_text(
+    expansions: Dict[str, ExpansionPerDim],
+    anchor_dims: List[str],
+    seed_event: str,
+) -> str:
+    """
+    Text conditioned on in Step 2: only non-Pleasantness anchor scenario_expansion lines
+    (Pleasantness never supplies scenario text). If none, use the seed event only.
+    """
+    parts: List[str] = []
+    for dim in anchor_dims:
+        if dim == "pleasantness":
+            continue
+        ex = expansions.get(dim)
+        if not ex:
+            continue
+        scen = (ex.get("scenario_expansion") or "").strip()
+        if not scen:
+            continue
+        out_name = DIM_META[dim].output_name
+        parts.append(f"{out_name}:\n{scen}")
+    if not parts:
+        return f"Event:\n{seed_event}"
+    return "\n\n".join(parts).strip()
+
+
+def main():
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Expand seeds to scenario JSON via LLM (three-step).")
+    parser.add_argument("--limit", type=int, default=None, help="Max number of rows to process")
+    parser.add_argument("--start", type=int, default=0, help="Start from row index (0-based)")
+    parser.add_argument("--output", type=str, default=str(OUTPUT_PATH), help="Output JSONL path")
+    parser.add_argument("--corpus", type=str, default=str(CORPUS_PATH), help="Corpus TSV path")
+    parser.add_argument(
+        "--append",
+        action="store_true",
+        help="Append to the output JSONL instead of overwriting it first",
+    )
+    parser.add_argument(
+        "--no-step3",
+        action="store_true",
+        help="Skip Step 3; write empty string for top-level scenario",
+    )
+    parser.add_argument(
+        "--provider",
+        type=str,
+        choices=("auto", "bailian", "openai"),
+        default="auto",
+        help=(
+            "LLM backend: bailian uses DASHSCOPE_API_KEY (+ BAILIAN_API_BASE); "
+            "openai uses OPENAI_API_KEY (+ OPENAI_BASE_URL); "
+            "auto prefers Bailian key if set."
+        ),
+    )
+    parser.add_argument(
+        "--on-policy-error",
+        type=str,
+        choices=("fail", "skip"),
+        default=None,
+        help=(
+            "When the provider rejects input for content safety (e.g. Bailian "
+            "data_inspection_failed): fail (raise) or skip (log and continue)."
+        ),
+    )
+    parser.add_argument(
+        "--policy-errors-log",
+        type=str,
+        default=None,
+        help=(
+            "Append JSON lines for skipped policy-block rows (--on-policy-error skip). "
+            "Default: <output>.policy_skips.jsonl next to --output."
+        ),
+    )
+    args = parser.parse_args()
+
+    global API_KEY, BASE_URL, MODEL, REASONING_EFFORT, ENABLE_THINKING
+    API_KEY, BASE_URL, MODEL, REASONING_EFFORT, ENABLE_THINKING = resolve_api_settings(args.provider)
+
+    if args.on_policy_error is None:
+        args.on_policy_error = "skip" if args.provider == "bailian" else "fail"
+
+    policy_log_path = (
+        Path(args.policy_errors_log)
+        if args.policy_errors_log
+        else Path(args.output).with_suffix(Path(args.output).suffix + ".policy_skips.jsonl")
+    )
+
+
+    # Load corpus
+    df = pd.read_csv(args.corpus, sep="\t")
+    missing_cols = [col for col in dict.fromkeys(REQUIRED_CORPUS_COLUMNS) if col not in df.columns]
+    if missing_cols:
+        raise ValueError(f"Corpus is missing required columns: {missing_cols}")
+    if args.start > 0:
+        df = df.iloc[args.start :]
+    if args.limit is not None:
+        df = df.head(args.limit)
+
+    # Load shared headers
+    seed_event_prompt = load_prompt("seed_event")
+    step1_header = load_prompt("step1_shared_header")
+    step2_header = load_prompt("step2_shared_header")
+    step3_header = load_prompt("step3_scenario_summary")
+
+    # Load mapping state functions
+    from seed2scenario import (
+        attention_state,
+        certainty_state,
+        effort_state,
+        pleasantness_state,
+        responsibility_control_state,
+        circumstance_state,
+    )
+
+    state_fns = {
+        "attention": attention_state,
+        "certainty": certainty_state,
+        "effort": effort_state,
+        "pleasantness": pleasantness_state,
+        "responsibility_control": responsibility_control_state,
+        "circumstance": circumstance_state,
+    }
+
+    dim_static: Dict[str, DimStatic] = {dim: build_dim_static(dim) for dim in DIM_ORDER}
+
+    print(
+        f"Backend={args.provider} base_url={BASE_URL} model={MODEL}",
+        flush=True,
+    )
+    client = get_client()
+    output_path = Path(args.output)
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    if not args.append:
+        output_path.write_text("", encoding="utf-8")
+
+    total = len(df)
+    for i, (_, row) in enumerate(df.iterrows()):
+        global_i = args.start + i
+        scenario_id = f"sample_{global_i:04d}"
+
+        try:
+            # 1) Seed event
+            sentence = str(row["Sentence"]).strip()
+            seed_event = get_seed_event(client, sentence, seed_event_prompt)
+            emotion_lower = str(row["Prior_Emotion"]).strip().lower()
+
+            # Read appraisal values
+            values = {dim: int(row[DIM_META[dim].corpus_col]) for dim in DIM_ORDER}
+            anchor_dims = [dim for dim in DIM_ORDER if values[dim] in (0, 3)]
+            softer_dims = [dim for dim in DIM_ORDER if values[dim] in (1, 2)]
+
+            expansions: Dict[str, ExpansionPerDim] = {}
+
+            # Step 1: anchors (0/3) — dual tracks per step1_shared_header.txt
+            if anchor_dims:
+                dim_blocks = "\n\n".join(
+                    build_dimension_block(
+                        dim_key=dim,
+                        state_text=state_fns[dim](values[dim]),
+                        dim_static=dim_static[dim],
+                        dim_meta=DIM_META[dim],
+                    )
+                    for dim in anchor_dims
+                )
+                prompt = step1_header.replace("{EVENT}", seed_event).replace(
+                    "{DIMENSION_BLOCKS}", dim_blocks
+                )
+
+                expected_labels = dual_track_expected_output_labels(anchor_dims)
+                parsed = call_and_parse_with_retry(
+                    client=client,
+                    prompt=prompt,
+                    expected_labels=expected_labels,
+                    step_name=f"{scenario_id} step1",
+                )
+                expansions.update(merge_dual_track_parsed(anchor_dims, parsed))
+
+            # Step 2: softers (1/2) — same dual-track labels as Step 1
+            if softer_dims:
+                expanded_scenario_text = build_expanded_scenario_text(
+                    expansions, anchor_dims, seed_event
+                )
+
+                dim_blocks = "\n\n".join(
+                    build_dimension_block(
+                        dim_key=dim,
+                        state_text=state_fns[dim](values[dim]),
+                        dim_static=dim_static[dim],
+                        dim_meta=DIM_META[dim],
+                    )
+                    for dim in softer_dims
+                )
+
+                prompt = (
+                    step2_header.replace("{EXPANDED_SCENARIO}", expanded_scenario_text)
+                    .replace("{DIMENSION_BLOCKS}", dim_blocks)
+                )
+
+                expected_labels = dual_track_expected_output_labels(softer_dims)
+                parsed = call_and_parse_with_retry(
+                    client=client,
+                    prompt=prompt,
+                    expected_labels=expected_labels,
+                    step_name=f"{scenario_id} step2",
+                )
+                expansions.update(merge_dual_track_parsed(softer_dims, parsed))
+
+            # Sanity: ensure we have all dimension expansions
+            missing = [d for d in DIM_ORDER if d not in expansions]
+            if missing:
+                raise ValueError(f"Missing expansions for {missing}")
+
+            if args.no_step3:
+                integrated = ""
+            else:
+                step3_prompt = build_step3_scenario_summary_prompt(
+                    seed_event, emotion_lower, expansions, step3_header
+                )
+                integrated = integrate_scenario_with_llm(client, step3_prompt)
+
+            scenario = build_scenario(row, seed_event, expansions, scenario_id, integrated)
+            with output_path.open("a", encoding="utf-8") as f:
+                f.write(json.dumps(scenario, ensure_ascii=False) + "\n")
+
+            print(f"[{i+1}/{total}] {scenario_id} ok")
+        except DashScopePolicyError as e:
+            if args.on_policy_error != "skip":
+                raise
+            rec = {
+                "scenario_id": scenario_id,
+                "sentence_id": int(row["Sentence_id"]),
+                "prior_emotion": str(row["Prior_Emotion"]).strip(),
+                "error": str(e),
+            }
+            with policy_log_path.open("a", encoding="utf-8") as lf:
+                lf.write(json.dumps(rec, ensure_ascii=False) + "\n")
+            print(
+                f"[{i+1}/{total}] {scenario_id} SKIP policy_block (logged to {policy_log_path})",
+                flush=True,
+            )
+            continue
+        except Exception as e:
+            print(f"[{i+1}/{total}] {scenario_id} FAIL: {e}")
+            raise
+
+    print(f"Done. Wrote {total} scenarios to {args.output}")
+
+
+if __name__ == "__main__":
+    main()

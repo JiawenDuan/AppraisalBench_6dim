@@ -1,0 +1,29 @@
+Read the following conversation. Roles: Experiencer (the person in the situation); Responder (the conversational agent).
+
+{Dialogue}
+
+The emotion label below is given for this item; use it when judging the Experiencer’s appraisal.
+
+{Emotion_sentence}
+
+The question and all options refer to the Experiencer's appraisal of their situation — the subjective meaning the Experiencer gives to what happened. Do not choose answers that describe the Responder's stance or feelings.
+
+Typical appraisal profile for the given emotion:
+
+{emotion_appraisal_profile}
+
+Current appraisal dimension being evaluated: {appraisal_dimension}
+
+Dimension definition:
+{appraisal_dimension_definition}
+
+Use the typical profile as theoretical guidance, but answer only the current appraisal dimension. Choose the option that best fits the Experiencer’s appraisal of this dimension in this conversation.
+
+Question: {dimension_specific_question}
+
+A. {option_A}
+B. {option_B}
+C. {option_C}
+D. {option_D}
+
+Answer with only A or B or C or D.

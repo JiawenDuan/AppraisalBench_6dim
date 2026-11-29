@@ -1,0 +1,17 @@
+group,correct,total,accuracy
+anger→fear,12,30,0.4
+anger→guilt,20,23,0.8695652173913043
+anger→sadness,21,36,0.5833333333333334
+anger→shame,0,17,0.0
+fear→anger,19,34,0.5588235294117647
+fear→sadness,15,46,0.32608695652173914
+guilt→disgust,1,30,0.03333333333333333
+guilt→sadness,7,26,0.2692307692307692
+joy→disgust,12,47,0.2553191489361702
+sadness→anger,10,27,0.37037037037037035
+sadness→disgust,1,23,0.043478260869565216
+sadness→fear,4,22,0.18181818181818182
+sadness→guilt,12,12,1.0
+sadness→shame,0,6,0.0
+shame→disgust,0,18,0.0
+shame→sadness,9,19,0.47368421052631576

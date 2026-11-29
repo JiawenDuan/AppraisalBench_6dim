@@ -1,0 +1,163 @@
+{
+  "api_url": "https://jiawen9920-appraisalbench-argilla.hf.space",
+  "exported_at": "2026-05-18T17:47:53",
+  "dataset_count": 26,
+  "datasets": [
+    {
+      "dataset": "1emotion_recognition_base",
+      "records": 105,
+      "annotated_records": 0,
+      "file": "1emotion_recognition_base.jsonl"
+    },
+    {
+      "dataset": "1emotion_recognition_base_fg",
+      "records": 60,
+      "annotated_records": 60,
+      "file": "1emotion_recognition_base_fg.jsonl"
+    },
+    {
+      "dataset": "1emotion_recognition_base_zr",
+      "records": 60,
+      "annotated_records": 60,
+      "file": "1emotion_recognition_base_zr.jsonl"
+    },
+    {
+      "dataset": "3appraisal_inference_base",
+      "records": 105,
+      "annotated_records": 0,
+      "file": "3appraisal_inference_base.jsonl"
+    },
+    {
+      "dataset": "3appraisal_inference_base_zr",
+      "records": 60,
+      "annotated_records": 30,
+      "file": "3appraisal_inference_base_zr.jsonl"
+    },
+    {
+      "dataset": "3appraisal_inference_fg",
+      "records": 60,
+      "annotated_records": 60,
+      "file": "3appraisal_inference_fg.jsonl"
+    },
+    {
+      "dataset": "appraisal_inference1",
+      "records": 7,
+      "annotated_records": 0,
+      "file": "appraisal_inference1.jsonl"
+    },
+    {
+      "dataset": "appraisal_inference2",
+      "records": 7,
+      "annotated_records": 0,
+      "file": "appraisal_inference2.jsonl"
+    },
+    {
+      "dataset": "appraisal_inference3",
+      "records": 3,
+      "annotated_records": 3,
+      "file": "appraisal_inference3.jsonl"
+    },
+    {
+      "dataset": "appraisal_inference4",
+      "records": 7,
+      "annotated_records": 7,
+      "file": "appraisal_inference4.jsonl"
+    },
+    {
+      "dataset": "appraisal_inference5",
+      "records": 20,
+      "annotated_records": 0,
+      "file": "appraisal_inference5.jsonl"
+    },
+    {
+      "dataset": "appraisal_inference6",
+      "records": 14,
+      "annotated_records": 0,
+      "file": "appraisal_inference6.jsonl"
+    },
+    {
+      "dataset": "appraisal_inference_blk",
+      "records": 14,
+      "annotated_records": 1,
+      "file": "appraisal_inference_blk.jsonl"
+    },
+    {
+      "dataset": "appraisal_inference_gx",
+      "records": 14,
+      "annotated_records": 14,
+      "file": "appraisal_inference_gx.jsonl"
+    },
+    {
+      "dataset": "emotion_recognition1",
+      "records": 7,
+      "annotated_records": 0,
+      "file": "emotion_recognition1.jsonl"
+    },
+    {
+      "dataset": "emotion_recognition2",
+      "records": 7,
+      "annotated_records": 1,
+      "file": "emotion_recognition2.jsonl"
+    },
+    {
+      "dataset": "emotion_recognition3",
+      "records": 3,
+      "annotated_records": 3,
+      "file": "emotion_recognition3.jsonl"
+    },
+    {
+      "dataset": "emotion_recognition4",
+      "records": 7,
+      "annotated_records": 7,
+      "file": "emotion_recognition4.jsonl"
+    },
+    {
+      "dataset": "emotion_recognition5",
+      "records": 20,
+      "annotated_records": 0,
+      "file": "emotion_recognition5.jsonl"
+    },
+    {
+      "dataset": "emotion_recognition6",
+      "records": 14,
+      "annotated_records": 0,
+      "file": "emotion_recognition6.jsonl"
+    },
+    {
+      "dataset": "emotion_recognition_blk",
+      "records": 14,
+      "annotated_records": 0,
+      "file": "emotion_recognition_blk.jsonl"
+    },
+    {
+      "dataset": "emotion_recognition_gx",
+      "records": 14,
+      "annotated_records": 14,
+      "file": "emotion_recognition_gx.jsonl"
+    },
+    {
+      "dataset": "stage2_appraisal_recoverability",
+      "records": 105,
+      "annotated_records": 0,
+      "file": "stage2_appraisal_recoverability.jsonl"
+    },
+    {
+      "dataset": "stage2_emotion_preservation",
+      "records": 105,
+      "annotated_records": 0,
+      "file": "stage2_emotion_preservation.jsonl"
+    },
+    {
+      "dataset": "stage3_appraisal_consistency",
+      "records": 105,
+      "annotated_records": 105,
+      "file": "stage3_appraisal_consistency.jsonl"
+    },
+    {
+      "dataset": "stage3_emotion_consistency",
+      "records": 105,
+      "annotated_records": 101,
+      "file": "stage3_emotion_consistency.jsonl"
+    }
+  ]
+}

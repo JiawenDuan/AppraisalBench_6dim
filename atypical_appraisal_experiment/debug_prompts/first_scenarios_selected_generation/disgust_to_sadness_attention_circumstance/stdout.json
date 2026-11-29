@@ -1,0 +1,61 @@
+{
+  "id": "sample_0012__to_sadness",
+  "source_sampleid": "sample_0012",
+  "source_emotion": "disgust",
+  "emotion": "sadness",
+  "seed_event": "I watch someone eat insects on television.",
+  "scenario": "The person was sitting on a couch during their downtime, flipping through television channels. They briefly stopped on a show where someone was eating insects. The program, part of the scheduled lineup, clearly explained the context and reasons for the person eating the insects, leaving no ambiguity about what was happening. The person passively watched for a moment without any action or energy required, then either switched to another channel or picked up their phone, disengaging from the show. The broadcast was pre-recorded, and the person had no involvement in or influence over the actions depicted.",
+  "appraisals": {
+    "attention": {
+      "value": 0,
+      "scenario_expansion": "The person briefly gazed at the television before deciding to flip through other channels or pick up their phone, disengaging from the scene.",
+      "appraisal_expansion": "The person had no interest in lingering on the image or any part of what was happening onscreen."
+    },
+    "certainty": {
+      "value": 3,
+      "scenario_expansion": "The broadcast explicitly described the process and the context, leaving no ambiguity about why the person was eating insects and what it entailed.",
+      "appraisal_expansion": "The person understood exactly what was going on and found the explanation straightforward and clear-cut."
+    },
+    "effort": {
+      "value": 0,
+      "scenario_expansion": "The person sat on the couch passively watching, with no energy or action required from them to handle or process the moment.",
+      "appraisal_expansion": "The person registered the event but experienced no personal demand or burden in reaction to it."
+    },
+    "pleasantness": {
+      "value": 0,
+      "appraisal_expansion": "The person viewed the event as unappealing, finding nothing redeeming or enjoyable in observing what unfolded."
+    },
+    "responsibility_control": {
+      "value": 0,
+      "scenario_expansion": "The person simply watched a pre-recorded program from a remote source, having had no influence on the filmed actions by the individual eating insects.",
+      "appraisal_expansion": "The person viewed the situation as entirely external and separate from anything they themselves had done or could impact."
+    },
+    "circumstance": {
+      "value": 3,
+      "scenario_expansion": "The television show aired as part of a scheduled lineup, and the person happened to come across it while flipping channels during their downtime.",
+      "appraisal_expansion": "The person saw the event as entirely driven by outside programming decisions and chance, with no possibility for anyone to alter the situation."
+    }
+  },
+  "original_appraisal_values": {
+    "attention": 1,
+    "certainty": 3,
+    "effort": 0,
+    "pleasantness": 0,
+    "responsibility_control": 0,
+    "circumstance": 0
+  },
+  "converted_appraisal_values": {
+    "attention": 0,
+    "circumstance": 3
+  },
+  "generation_appraisal_values": {
+    "attention": 0,
+    "certainty": 3,
+    "effort": 0,
+    "pleasantness": 0,
+    "responsibility_control": 0,
+    "circumstance": 3
+  },
+  "source_file": "/home/jiawen/AppraisalBench_6dim/atypical_appraisal_framing/2d/seed/disgust_to_sadness_attention_circumstance.jsonl",
+  "model": "gpt-4o"
+}

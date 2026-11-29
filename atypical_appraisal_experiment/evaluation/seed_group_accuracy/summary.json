@@ -1,0 +1,908 @@
+{
+  "task1": {
+    "source_emotion": [
+      {
+        "group": "anger",
+        "correct": 53,
+        "total": 106,
+        "accuracy": 0.5
+      },
+      {
+        "group": "fear",
+        "correct": 34,
+        "total": 80,
+        "accuracy": 0.425
+      },
+      {
+        "group": "guilt",
+        "correct": 8,
+        "total": 56,
+        "accuracy": 0.14285714285714285
+      },
+      {
+        "group": "joy",
+        "correct": 12,
+        "total": 47,
+        "accuracy": 0.2553191489361702
+      },
+      {
+        "group": "sadness",
+        "correct": 27,
+        "total": 90,
+        "accuracy": 0.3
+      },
+      {
+        "group": "shame",
+        "correct": 9,
+        "total": 37,
+        "accuracy": 0.24324324324324326
+      }
+    ],
+    "target_emotion": [
+      {
+        "group": "anger",
+        "correct": 29,
+        "total": 61,
+        "accuracy": 0.47540983606557374
+      },
+      {
+        "group": "disgust",
+        "correct": 14,
+        "total": 118,
+        "accuracy": 0.11864406779661017
+      },
+      {
+        "group": "fear",
+        "correct": 16,
+        "total": 52,
+        "accuracy": 0.3076923076923077
+      },
+      {
+        "group": "guilt",
+        "correct": 32,
+        "total": 35,
+        "accuracy": 0.9142857142857143
+      },
+      {
+        "group": "sadness",
+        "correct": 52,
+        "total": 127,
+        "accuracy": 0.4094488188976378
+      },
+      {
+        "group": "shame",
+        "correct": 0,
+        "total": 23,
+        "accuracy": 0.0
+      }
+    ],
+    "transition": [
+      {
+        "group": "anger→fear",
+        "correct": 12,
+        "total": 30,
+        "accuracy": 0.4
+      },
+      {
+        "group": "anger→guilt",
+        "correct": 20,
+        "total": 23,
+        "accuracy": 0.8695652173913043
+      },
+      {
+        "group": "anger→sadness",
+        "correct": 21,
+        "total": 36,
+        "accuracy": 0.5833333333333334
+      },
+      {
+        "group": "anger→shame",
+        "correct": 0,
+        "total": 17,
+        "accuracy": 0.0
+      },
+      {
+        "group": "fear→anger",
+        "correct": 19,
+        "total": 34,
+        "accuracy": 0.5588235294117647
+      },
+      {
+        "group": "fear→sadness",
+        "correct": 15,
+        "total": 46,
+        "accuracy": 0.32608695652173914
+      },
+      {
+        "group": "guilt→disgust",
+        "correct": 1,
+        "total": 30,
+        "accuracy": 0.03333333333333333
+      },
+      {
+        "group": "guilt→sadness",
+        "correct": 7,
+        "total": 26,
+        "accuracy": 0.2692307692307692
+      },
+      {
+        "group": "joy→disgust",
+        "correct": 12,
+        "total": 47,
+        "accuracy": 0.2553191489361702
+      },
+      {
+        "group": "sadness→anger",
+        "correct": 10,
+        "total": 27,
+        "accuracy": 0.37037037037037035
+      },
+      {
+        "group": "sadness→disgust",
+        "correct": 1,
+        "total": 23,
+        "accuracy": 0.043478260869565216
+      },
+      {
+        "group": "sadness→fear",
+        "correct": 4,
+        "total": 22,
+        "accuracy": 0.18181818181818182
+      },
+      {
+        "group": "sadness→guilt",
+        "correct": 12,
+        "total": 12,
+        "accuracy": 1.0
+      },
+      {
+        "group": "sadness→shame",
+        "correct": 0,
+        "total": 6,
+        "accuracy": 0.0
+      },
+      {
+        "group": "shame→disgust",
+        "correct": 0,
+        "total": 18,
+        "accuracy": 0.0
+      },
+      {
+        "group": "shame→sadness",
+        "correct": 9,
+        "total": 19,
+        "accuracy": 0.47368421052631576
+      }
+    ],
+    "condition_1d_2d": [
+      {
+        "group": "1d",
+        "correct": 20,
+        "total": 40,
+        "accuracy": 0.5
+      },
+      {
+        "group": "2d",
+        "correct": 123,
+        "total": 376,
+        "accuracy": 0.3271276595744681
+      }
+    ],
+    "seed_family": [
+      {
+        "group": "anger_to_fear_certainty_circumstance",
+        "correct": 12,
+        "total": 30,
+        "accuracy": 0.4
+      },
+      {
+        "group": "anger_to_guilt_rc",
+        "correct": 20,
+        "total": 23,
+        "accuracy": 0.8695652173913043
+      },
+      {
+        "group": "anger_to_sadness_circumstance_effort",
+        "correct": 21,
+        "total": 36,
+        "accuracy": 0.5833333333333334
+      },
+      {
+        "group": "anger_to_shame_rc",
+        "correct": 0,
+        "total": 17,
+        "accuracy": 0.0
+      },
+      {
+        "group": "fear_to_anger_certainty_circumstance",
+        "correct": 19,
+        "total": 34,
+        "accuracy": 0.5588235294117647
+      },
+      {
+        "group": "fear_to_sadness_certainty_effort",
+        "correct": 15,
+        "total": 46,
+        "accuracy": 0.32608695652173914
+      },
+      {
+        "group": "guilt_to_disgust_rc_attention",
+        "correct": 1,
+        "total": 30,
+        "accuracy": 0.03333333333333333
+      },
+      {
+        "group": "guilt_to_sadness_rc_circ",
+        "correct": 7,
+        "total": 26,
+        "accuracy": 0.2692307692307692
+      },
+      {
+        "group": "joy_to_disgust_pleasant_attention",
+        "correct": 12,
+        "total": 47,
+        "accuracy": 0.2553191489361702
+      },
+      {
+        "group": "sadness_to_anger_circumstance_effort",
+        "correct": 10,
+        "total": 27,
+        "accuracy": 0.37037037037037035
+      },
+      {
+        "group": "sadness_to_disgust_attention_circumstance",
+        "correct": 1,
+        "total": 23,
+        "accuracy": 0.043478260869565216
+      },
+      {
+        "group": "sadness_to_fear_certainty_effort",
+        "correct": 4,
+        "total": 22,
+        "accuracy": 0.18181818181818182
+      },
+      {
+        "group": "sadness_to_guilt_rc_circ",
+        "correct": 12,
+        "total": 12,
+        "accuracy": 1.0
+      },
+      {
+        "group": "sadness_to_shame_rc_circ",
+        "correct": 0,
+        "total": 6,
+        "accuracy": 0.0
+      },
+      {
+        "group": "shame_to_disgust_rc_attention",
+        "correct": 0,
+        "total": 18,
+        "accuracy": 0.0
+      },
+      {
+        "group": "shame_to_sadness_rc_circ",
+        "correct": 9,
+        "total": 19,
+        "accuracy": 0.47368421052631576
+      }
+    ],
+    "generation_appraisal_value_source": [
+      {
+        "group": "rule1",
+        "correct": 27,
+        "total": 118,
+        "accuracy": 0.2288135593220339
+      },
+      {
+        "group": "rule2",
+        "correct": 116,
+        "total": 298,
+        "accuracy": 0.38926174496644295
+      }
+    ]
+  },
+  "task3": {
+    "source_emotion": [
+      {
+        "group": "anger",
+        "correct": 54,
+        "total": 106,
+        "accuracy": 0.5094339622641509
+      },
+      {
+        "group": "fear",
+        "correct": 37,
+        "total": 80,
+        "accuracy": 0.4625
+      },
+      {
+        "group": "guilt",
+        "correct": 20,
+        "total": 56,
+        "accuracy": 0.35714285714285715
+      },
+      {
+        "group": "joy",
+        "correct": 24,
+        "total": 47,
+        "accuracy": 0.5106382978723404
+      },
+      {
+        "group": "sadness",
+        "correct": 25,
+        "total": 90,
+        "accuracy": 0.2777777777777778
+      },
+      {
+        "group": "shame",
+        "correct": 12,
+        "total": 37,
+        "accuracy": 0.32432432432432434
+      }
+    ],
+    "target_emotion": [
+      {
+        "group": "anger",
+        "correct": 30,
+        "total": 61,
+        "accuracy": 0.4918032786885246
+      },
+      {
+        "group": "disgust",
+        "correct": 30,
+        "total": 118,
+        "accuracy": 0.2542372881355932
+      },
+      {
+        "group": "fear",
+        "correct": 9,
+        "total": 52,
+        "accuracy": 0.17307692307692307
+      },
+      {
+        "group": "guilt",
+        "correct": 32,
+        "total": 35,
+        "accuracy": 0.9142857142857143
+      },
+      {
+        "group": "sadness",
+        "correct": 71,
+        "total": 127,
+        "accuracy": 0.5590551181102362
+      },
+      {
+        "group": "shame",
+        "correct": 0,
+        "total": 23,
+        "accuracy": 0.0
+      }
+    ],
+    "transition": [
+      {
+        "group": "anger→fear",
+        "correct": 7,
+        "total": 30,
+        "accuracy": 0.23333333333333334
+      },
+      {
+        "group": "anger→guilt",
+        "correct": 20,
+        "total": 23,
+        "accuracy": 0.8695652173913043
+      },
+      {
+        "group": "anger→sadness",
+        "correct": 27,
+        "total": 36,
+        "accuracy": 0.75
+      },
+      {
+        "group": "anger→shame",
+        "correct": 0,
+        "total": 17,
+        "accuracy": 0.0
+      },
+      {
+        "group": "fear→anger",
+        "correct": 19,
+        "total": 34,
+        "accuracy": 0.5588235294117647
+      },
+      {
+        "group": "fear→sadness",
+        "correct": 18,
+        "total": 46,
+        "accuracy": 0.391304347826087
+      },
+      {
+        "group": "guilt→disgust",
+        "correct": 5,
+        "total": 30,
+        "accuracy": 0.16666666666666666
+      },
+      {
+        "group": "guilt→sadness",
+        "correct": 15,
+        "total": 26,
+        "accuracy": 0.5769230769230769
+      },
+      {
+        "group": "joy→disgust",
+        "correct": 24,
+        "total": 47,
+        "accuracy": 0.5106382978723404
+      },
+      {
+        "group": "sadness→anger",
+        "correct": 11,
+        "total": 27,
+        "accuracy": 0.4074074074074074
+      },
+      {
+        "group": "sadness→disgust",
+        "correct": 0,
+        "total": 23,
+        "accuracy": 0.0
+      },
+      {
+        "group": "sadness→fear",
+        "correct": 2,
+        "total": 22,
+        "accuracy": 0.09090909090909091
+      },
+      {
+        "group": "sadness→guilt",
+        "correct": 12,
+        "total": 12,
+        "accuracy": 1.0
+      },
+      {
+        "group": "sadness→shame",
+        "correct": 0,
+        "total": 6,
+        "accuracy": 0.0
+      },
+      {
+        "group": "shame→disgust",
+        "correct": 1,
+        "total": 18,
+        "accuracy": 0.05555555555555555
+      },
+      {
+        "group": "shame→sadness",
+        "correct": 11,
+        "total": 19,
+        "accuracy": 0.5789473684210527
+      }
+    ],
+    "condition_1d_2d": [
+      {
+        "group": "1d",
+        "correct": 20,
+        "total": 40,
+        "accuracy": 0.5
+      },
+      {
+        "group": "2d",
+        "correct": 152,
+        "total": 376,
+        "accuracy": 0.40425531914893614
+      }
+    ],
+    "seed_family": [
+      {
+        "group": "anger_to_fear_certainty_circumstance",
+        "correct": 7,
+        "total": 30,
+        "accuracy": 0.23333333333333334
+      },
+      {
+        "group": "anger_to_guilt_rc",
+        "correct": 20,
+        "total": 23,
+        "accuracy": 0.8695652173913043
+      },
+      {
+        "group": "anger_to_sadness_circumstance_effort",
+        "correct": 27,
+        "total": 36,
+        "accuracy": 0.75
+      },
+      {
+        "group": "anger_to_shame_rc",
+        "correct": 0,
+        "total": 17,
+        "accuracy": 0.0
+      },
+      {
+        "group": "fear_to_anger_certainty_circumstance",
+        "correct": 19,
+        "total": 34,
+        "accuracy": 0.5588235294117647
+      },
+      {
+        "group": "fear_to_sadness_certainty_effort",
+        "correct": 18,
+        "total": 46,
+        "accuracy": 0.391304347826087
+      },
+      {
+        "group": "guilt_to_disgust_rc_attention",
+        "correct": 5,
+        "total": 30,
+        "accuracy": 0.16666666666666666
+      },
+      {
+        "group": "guilt_to_sadness_rc_circ",
+        "correct": 15,
+        "total": 26,
+        "accuracy": 0.5769230769230769
+      },
+      {
+        "group": "joy_to_disgust_pleasant_attention",
+        "correct": 24,
+        "total": 47,
+        "accuracy": 0.5106382978723404
+      },
+      {
+        "group": "sadness_to_anger_circumstance_effort",
+        "correct": 11,
+        "total": 27,
+        "accuracy": 0.4074074074074074
+      },
+      {
+        "group": "sadness_to_disgust_attention_circumstance",
+        "correct": 0,
+        "total": 23,
+        "accuracy": 0.0
+      },
+      {
+        "group": "sadness_to_fear_certainty_effort",
+        "correct": 2,
+        "total": 22,
+        "accuracy": 0.09090909090909091
+      },
+      {
+        "group": "sadness_to_guilt_rc_circ",
+        "correct": 12,
+        "total": 12,
+        "accuracy": 1.0
+      },
+      {
+        "group": "sadness_to_shame_rc_circ",
+        "correct": 0,
+        "total": 6,
+        "accuracy": 0.0
+      },
+      {
+        "group": "shame_to_disgust_rc_attention",
+        "correct": 1,
+        "total": 18,
+        "accuracy": 0.05555555555555555
+      },
+      {
+        "group": "shame_to_sadness_rc_circ",
+        "correct": 11,
+        "total": 19,
+        "accuracy": 0.5789473684210527
+      }
+    ],
+    "generation_appraisal_value_source": [
+      {
+        "group": "rule1",
+        "correct": 42,
+        "total": 118,
+        "accuracy": 0.3559322033898305
+      },
+      {
+        "group": "rule2",
+        "correct": 130,
+        "total": 298,
+        "accuracy": 0.436241610738255
+      }
+    ]
+  },
+  "task3_oracle": {
+    "source_emotion": [
+      {
+        "group": "anger",
+        "correct": 67,
+        "total": 106,
+        "accuracy": 0.6320754716981132
+      },
+      {
+        "group": "fear",
+        "correct": 43,
+        "total": 80,
+        "accuracy": 0.5375
+      },
+      {
+        "group": "guilt",
+        "correct": 32,
+        "total": 56,
+        "accuracy": 0.5714285714285714
+      },
+      {
+        "group": "joy",
+        "correct": 32,
+        "total": 47,
+        "accuracy": 0.6808510638297872
+      },
+      {
+        "group": "sadness",
+        "correct": 29,
+        "total": 90,
+        "accuracy": 0.32222222222222224
+      },
+      {
+        "group": "shame",
+        "correct": 20,
+        "total": 37,
+        "accuracy": 0.5405405405405406
+      }
+    ],
+    "target_emotion": [
+      {
+        "group": "anger",
+        "correct": 28,
+        "total": 61,
+        "accuracy": 0.45901639344262296
+      },
+      {
+        "group": "disgust",
+        "correct": 46,
+        "total": 118,
+        "accuracy": 0.3898305084745763
+      },
+      {
+        "group": "fear",
+        "correct": 17,
+        "total": 52,
+        "accuracy": 0.3269230769230769
+      },
+      {
+        "group": "guilt",
+        "correct": 32,
+        "total": 35,
+        "accuracy": 0.9142857142857143
+      },
+      {
+        "group": "sadness",
+        "correct": 100,
+        "total": 127,
+        "accuracy": 0.7874015748031497
+      },
+      {
+        "group": "shame",
+        "correct": 0,
+        "total": 23,
+        "accuracy": 0.0
+      }
+    ],
+    "transition": [
+      {
+        "group": "anger→fear",
+        "correct": 14,
+        "total": 30,
+        "accuracy": 0.4666666666666667
+      },
+      {
+        "group": "anger→guilt",
+        "correct": 20,
+        "total": 23,
+        "accuracy": 0.8695652173913043
+      },
+      {
+        "group": "anger→sadness",
+        "correct": 33,
+        "total": 36,
+        "accuracy": 0.9166666666666666
+      },
+      {
+        "group": "anger→shame",
+        "correct": 0,
+        "total": 17,
+        "accuracy": 0.0
+      },
+      {
+        "group": "fear→anger",
+        "correct": 18,
+        "total": 34,
+        "accuracy": 0.5294117647058824
+      },
+      {
+        "group": "fear→sadness",
+        "correct": 25,
+        "total": 46,
+        "accuracy": 0.5434782608695652
+      },
+      {
+        "group": "guilt→disgust",
+        "correct": 8,
+        "total": 30,
+        "accuracy": 0.26666666666666666
+      },
+      {
+        "group": "guilt→sadness",
+        "correct": 24,
+        "total": 26,
+        "accuracy": 0.9230769230769231
+      },
+      {
+        "group": "joy→disgust",
+        "correct": 32,
+        "total": 47,
+        "accuracy": 0.6808510638297872
+      },
+      {
+        "group": "sadness→anger",
+        "correct": 10,
+        "total": 27,
+        "accuracy": 0.37037037037037035
+      },
+      {
+        "group": "sadness→disgust",
+        "correct": 4,
+        "total": 23,
+        "accuracy": 0.17391304347826086
+      },
+      {
+        "group": "sadness→fear",
+        "correct": 3,
+        "total": 22,
+        "accuracy": 0.13636363636363635
+      },
+      {
+        "group": "sadness→guilt",
+        "correct": 12,
+        "total": 12,
+        "accuracy": 1.0
+      },
+      {
+        "group": "sadness→shame",
+        "correct": 0,
+        "total": 6,
+        "accuracy": 0.0
+      },
+      {
+        "group": "shame→disgust",
+        "correct": 2,
+        "total": 18,
+        "accuracy": 0.1111111111111111
+      },
+      {
+        "group": "shame→sadness",
+        "correct": 18,
+        "total": 19,
+        "accuracy": 0.9473684210526315
+      }
+    ],
+    "condition_1d_2d": [
+      {
+        "group": "1d",
+        "correct": 20,
+        "total": 40,
+        "accuracy": 0.5
+      },
+      {
+        "group": "2d",
+        "correct": 203,
+        "total": 376,
+        "accuracy": 0.5398936170212766
+      }
+    ],
+    "seed_family": [
+      {
+        "group": "anger_to_fear_certainty_circumstance",
+        "correct": 14,
+        "total": 30,
+        "accuracy": 0.4666666666666667
+      },
+      {
+        "group": "anger_to_guilt_rc",
+        "correct": 20,
+        "total": 23,
+        "accuracy": 0.8695652173913043
+      },
+      {
+        "group": "anger_to_sadness_circumstance_effort",
+        "correct": 33,
+        "total": 36,
+        "accuracy": 0.9166666666666666
+      },
+      {
+        "group": "anger_to_shame_rc",
+        "correct": 0,
+        "total": 17,
+        "accuracy": 0.0
+      },
+      {
+        "group": "fear_to_anger_certainty_circumstance",
+        "correct": 18,
+        "total": 34,
+        "accuracy": 0.5294117647058824
+      },
+      {
+        "group": "fear_to_sadness_certainty_effort",
+        "correct": 25,
+        "total": 46,
+        "accuracy": 0.5434782608695652
+      },
+      {
+        "group": "guilt_to_disgust_rc_attention",
+        "correct": 8,
+        "total": 30,
+        "accuracy": 0.26666666666666666
+      },
+      {
+        "group": "guilt_to_sadness_rc_circ",
+        "correct": 24,
+        "total": 26,
+        "accuracy": 0.9230769230769231
+      },
+      {
+        "group": "joy_to_disgust_pleasant_attention",
+        "correct": 32,
+        "total": 47,
+        "accuracy": 0.6808510638297872
+      },
+      {
+        "group": "sadness_to_anger_circumstance_effort",
+        "correct": 10,
+        "total": 27,
+        "accuracy": 0.37037037037037035
+      },
+      {
+        "group": "sadness_to_disgust_attention_circumstance",
+        "correct": 4,
+        "total": 23,
+        "accuracy": 0.17391304347826086
+      },
+      {
+        "group": "sadness_to_fear_certainty_effort",
+        "correct": 3,
+        "total": 22,
+        "accuracy": 0.13636363636363635
+      },
+      {
+        "group": "sadness_to_guilt_rc_circ",
+        "correct": 12,
+        "total": 12,
+        "accuracy": 1.0
+      },
+      {
+        "group": "sadness_to_shame_rc_circ",
+        "correct": 0,
+        "total": 6,
+        "accuracy": 0.0
+      },
+      {
+        "group": "shame_to_disgust_rc_attention",
+        "correct": 2,
+        "total": 18,
+        "accuracy": 0.1111111111111111
+      },
+      {
+        "group": "shame_to_sadness_rc_circ",
+        "correct": 18,
+        "total": 19,
+        "accuracy": 0.9473684210526315
+      }
+    ],
+    "generation_appraisal_value_source": [
+      {
+        "group": "rule1",
+        "correct": 64,
+        "total": 118,
+        "accuracy": 0.5423728813559322
+      },
+      {
+        "group": "rule2",
+        "correct": 159,
+        "total": 298,
+        "accuracy": 0.5335570469798657
+      }
+    ]
+  }
+}

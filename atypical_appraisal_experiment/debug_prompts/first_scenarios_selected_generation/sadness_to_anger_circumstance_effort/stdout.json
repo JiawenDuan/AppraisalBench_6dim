@@ -1,0 +1,61 @@
+{
+  "id": "sample_0003__to_anger",
+  "source_sampleid": "sample_0003",
+  "source_emotion": "sadness",
+  "emotion": "anger",
+  "seed_event": "My Gran passed away.",
+  "scenario": "The person’s Gran passed away after a period of declining health. Family members had shared that her condition had been deteriorating for months, and medical staff had previously communicated that her death was imminent. On the day of her passing, Gran had been left unattended by caregivers for several hours, during which a complication may have arisen. After hearing the news, the person sat in the living room, repeatedly scrolling through messages from family members that detailed Gran’s final moments and funeral arrangements. Over the next few hours, the person worked to coordinate travel plans for the funeral, contacted relatives for updates, and packed belongings, with each task requiring significant effort. Gran’s health issues had persisted for years despite interventions from doctors and caretakers to manage her conditions.",
+  "appraisals": {
+    "attention": {
+      "value": 3,
+      "scenario_expansion": "The person sat in the living room, repeatedly scrolling through messages from family members detailing Gran’s final moments and funeral arrangements.",
+      "appraisal_expansion": "The person found it nearly impossible to stop focusing on Gran’s death, their thoughts circling back to the event as though leaving it behind was not conceivable."
+    },
+    "certainty": {
+      "value": 3,
+      "scenario_expansion": "Family members had explained that Gran’s condition had been deteriorating for months, and medical staff had clearly communicated that her passing was imminent.",
+      "appraisal_expansion": "The person saw Gran’s passing as something fully understood and expected, with no uncertainty lingering about how or why it had happened."
+    },
+    "effort": {
+      "value": 3,
+      "scenario_expansion": "The person spent hours coordinating travel plans for the funeral, calling relatives for updates, and packing belongings amidst an emotional haze that made even small tasks feel grueling.",
+      "appraisal_expansion": "The person felt weighed down by the logistical and emotional demands that seemed unending, pushing them to pour themselves into handling every detail in addition to managing their grief."
+    },
+    "pleasantness": {
+      "value": 0,
+      "appraisal_expansion": "The person judged the event as an unequivocally difficult and distressing experience, not as something containing elements of comfort or pleasure."
+    },
+    "responsibility_control": {
+      "value": 0,
+      "scenario_expansion": "Gran had been experiencing health issues for years, despite efforts by doctors and caretakers to manage her conditions.",
+      "appraisal_expansion": "The person understood that they held no role in the progression of her illness and could not have done anything to alter its outcome or timing."
+    },
+    "circumstance": {
+      "value": 0,
+      "scenario_expansion": "Gran had been left unattended by caregivers for several hours before her passing, a gap that might have allowed a preventable complication to arise.",
+      "appraisal_expansion": "The person believed the outcome could have been influenced had those responsible for her care acted more attentively during critical moments."
+    }
+  },
+  "original_appraisal_values": {
+    "attention": 2,
+    "certainty": 2,
+    "effort": 2,
+    "pleasantness": 0,
+    "responsibility_control": 0,
+    "circumstance": 3
+  },
+  "converted_appraisal_values": {
+    "effort": 3,
+    "circumstance": 0
+  },
+  "generation_appraisal_values": {
+    "attention": 3,
+    "certainty": 3,
+    "effort": 3,
+    "pleasantness": 0,
+    "responsibility_control": 0,
+    "circumstance": 0
+  },
+  "source_file": "/home/jiawen/AppraisalBench_6dim/atypical_appraisal_framing/2d/seed/sadness_to_anger_circumstance_effort.jsonl",
+  "model": "gpt-4o"
+}

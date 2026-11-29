@@ -1,0 +1,53 @@
+{
+  "id": "sample_0003__to_disgust",
+  "source_sampleid": "sample_0003",
+  "source_emotion": "sadness",
+  "emotion": "disgust",
+  "seed_event": "My Gran passed away.",
+  "scenario": "The person learned abruptly that their Gran had passed away, with no extended communication or rituals following the news. The family had previously provided detailed information about Gran’s condition and the sequence of medical decisions leading up to her passing, leaving little uncertainty about the circumstances. The person spent time speaking with family members to understand what had happened, contributing to the discussion despite having no direct involvement in the decisions or actions surrounding Gran’s care. It was shared with the person that Gran’s health had been declining for weeks despite medical interventions, none of which they had a role in. During these conversations, the person overheard family members discussing whether earlier choices, such as delaying certain treatments, might have influenced the outcome.",
+  "appraisals": {
+    "attention": {
+      "value": 0,
+      "scenario_expansion": "The person received the news of their Gran's passing abruptly, and there were no lingering calls, messages, or rituals to maintain focus on the event.",
+      "appraisal_expansion": "The person felt detached from the event, understanding it primarily as a factual update rather than something requiring their sustained mental engagement."
+    },
+    "certainty": {
+      "value": 2,
+      "scenario_expansion": "The family had provided a detailed update about Gran's condition and the sequence of medical decisions, leaving few unanswered questions.",
+      "appraisal_expansion": "The person understood the basic progression of events leading up to Gran's passing, even though some aspects appeared too settled to question further."
+    },
+    "effort": {
+      "value": 2,
+      "scenario_expansion": "The person spent time talking to family members and piecing together what had happened, pushing themselves to follow the discussion despite a lack of real input to offer.",
+      "appraisal_expansion": "The person felt mentally taxed by trying to process the narrative and emotionally burdened amidst the dense exchanges about what went wrong."
+    },
+    "pleasantness": {
+      "value": 0,
+      "appraisal_expansion": "The person experienced the event as wholly unpleasant, interpreting it as a deeply unfavorable occurrence they wished had not come to pass."
+    },
+    "responsibility_control": {
+      "value": 0,
+      "scenario_expansion": "The person was informed that Gran's health had deteriorated over weeks despite urgent medical interventions, none of which involved their direct involvement.",
+      "appraisal_expansion": "The person saw themselves as outside the scope of responsibility or control, viewing the situation as one they did not have the ability to influence."
+    },
+    "circumstance": {
+      "value": 0,
+      "scenario_expansion": "The person overheard family members debating whether earlier decisions—such as delaying certain treatments—might have shifted the outcome.",
+      "appraisal_expansion": "The person believed the event could have been affected by choices made by others and struggled with the idea that circumstances alone weren’t fully to blame."
+    }
+  },
+  "original_appraisal_values": {
+    "attention": 2,
+    "certainty": 2,
+    "effort": 2,
+    "pleasantness": 0,
+    "responsibility_control": 0,
+    "circumstance": 3
+  },
+  "converted_appraisal_values": {
+    "attention": 0,
+    "circumstance": 0
+  },
+  "source_file": "/home/jiawen/AppraisalBench_6dim/atypical_appraisal_framing/2d/seed/sadness_to_disgust_attention_circumstance.jsonl",
+  "model": "gpt-4o"
+}

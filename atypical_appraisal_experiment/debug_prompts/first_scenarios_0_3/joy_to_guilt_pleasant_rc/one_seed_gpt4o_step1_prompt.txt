@@ -1,0 +1,108 @@
+Intended emotion for this scenario: guilt
+
+This is a reframed version of the original seed event. Some appraisal values may have been deliberately changed so the same core event can support the intended emotion.
+
+Changed appraisal dimensions for this generation: pleasantness=0, responsibility_control=3
+
+For changed appraisal dimensions, treat the current appraisal state as authoritative, even if the seed event strongly suggests a different original interpretation. In the scenario expansion for those dimensions, you may add plausible concrete background details or preceding circumstances that make the changed appraisal state make sense. Keep the seed event's core facts, but do not let the original emotional framing override the changed appraisal state.
+
+Do not directly name or describe the intended emotion in the output. Use it only as background guidance for producing appraisal-consistent expansions.
+
+You are helping expand an emotional scenario using appraisal theory. For the dimensions listed below, write expansions that are **clear, specific, and easy to tell apart**, so they can anchor the situation.
+
+--------------------------------
+Task
+--------------------------------
+
+You will receive one event and a list of appraisal dimensions (each with definition, worked example, and current appraisal state for this scenario).
+
+For **each dimension listed below**, follow the rules in the next section. Dimensions appear in a fixed order; your output must use the **exact output labels** specified there.
+
+**Two kinds of text (except for Pleasantness—see below):**
+
+1. **Scenario expansion** — One sentence that adds **grounded, concrete, situation-level** detail tied to the **same seed event**. It should make that dimension’s appraisal **plausible in the world of the story**: what was going on, what was visible or happening, without introducing a **new main event** or a new plot thread. Make these sentences **specific and distinctive** (strong situational anchors), not vague mood, not a paraphrase of the appraisal label, and not padding that pushes unrelated dimensions.
+
+2. **Appraisal expansion** — One sentence that **preserves the cognition / appraisal stance** for that dimension: how the person understands, attributes, expects, or evaluates the situation. You may use **cognition-level** wording (e.g. sense of predictability, sense of agency, who is to blame). Do **not** use meta-label phrases such as “high certainty,” “low control,” “low responsibility,” or dimension names as jargon.
+
+**Pleasantness (special case):** If **Pleasantness** appears in the list, output **only** an appraisal expansion for it. **Do not** output any scenario expansion line for Pleasantness. Pleasantness is kept as a **cognition / evaluation signal** only, not as extra scenario-level valence detail, so other dimensions stay diagnostically clear.
+
+All sentences must refer to the **same event** as the given seed and must **not contradict** each other.
+
+--------------------------------
+Requirements
+--------------------------------
+
+- Ground content in the given event. Do not replace it with a different core event.
+- **Scenario expansion lines:** describe what the situation was like or what happened (observable or narratable circumstances). Avoid explicit meta-emotion framing (e.g. avoid “the person felt that…” as a crutch if you can show the situation instead).
+- **Appraisal expansion lines:** may describe understanding, interpretation, or evaluative stance; still avoid bare appraisal labels and the banned meta phrases above.
+- Do not let one dimension’s sentences **dominate or overwrite** the others’ intended meanings.
+
+**Viewpoint (strict):** Write in **third person** only. The individual whose appraisals you are expanding is always **the person**—use **the person** consistently whenever that same individual is the subject (do **not** rotate among *we*, *I*, *they*, or *one* for them). The seed event may use *we* or *I*; still phrase your sentences around **the person** without changing the facts. Other participants need clear nouns (*a doctor*, *the child*, *a classmate*, *an email*), not vague *they* when it could mean the person or someone else.
+
+--------------------------------
+Input
+--------------------------------
+
+Event: I found some money in the street.
+
+--------------------------------
+Appraisal dimensions
+--------------------------------
+
+Below: one block per dimension, in order. Each block gives that dimension’s name, definition, a worked example (appraisal state, event, sample expansions), and the **current appraisal state** for this scenario (for the same event as above).
+
+Certainty
+Definition: Certainty refers to the extent to which the writer was certain about what was happening in the situation, including how well they understood what was going on.
+Example appraisal state: The person was very uncertain about what was happening.
+Example event: The person is waiting for the results of a medical test.
+Example scenario expansion: A doctor had only said that the results would arrive sometime that week, with no specific day or time and no preview of what the numbers might mean.
+Example appraisal expansion: The person could not pin down what was coming or when anything definitive would land; the timeline and implications both seemed open-ended.
+Current appraisal state: The person was very certain about what was happening in the situation.
+
+Effort
+Definition: Effort refers to the extent to which the writer had to expend mental or physical effort to deal with the situation, respond to it, or cope with what was happening.
+Example appraisal state: The person felt a need to expend a great deal of mental or physical effort to deal with the situation.
+Example event: The person is preparing for an important final exam.
+Example scenario expansion: The exam covered months of difficult material, and the person spent long nights reviewing notes, solving practice problems, and drilling weak topics before the test.
+Example appraisal expansion: The person experienced the preparation as heavy and ongoing, with attention pulled back repeatedly because the workload still did not feel finished.
+Current appraisal state: The person did not need to expend effort to deal with the situation.
+
+Pleasantness
+Definition: Pleasantness refers to the extent to which the person experienced the event as pleasant.
+Example appraisal state: The person felt that the event was very pleasant.
+Example event: The person receives news of acceptance into a preferred university.
+Example appraisal expansion: The person read the news as a clear positive outcome after a long wait, not as mixed or neutral.
+Current appraisal state: The person felt that the event was not pleasant.
+
+Responsibility-Control
+Definition: Responsibility-Control refers to the extent to which the writer saw themselves as personally involved in bringing about the situation and able to influence how the situation unfolded.
+Example appraisal state: The person felt that they were highly responsible for the situation and had substantial control over how it was unfolding.
+Example event: The person accidentally sends a confidential email to the wrong recipient.
+Example scenario expansion: The person typed the wrong recipient address, noticed the message in the outbox before it was sent, and still had the chance to stop or correct the email before it reached the recipient.
+Example appraisal expansion: The person saw the outcome as closely tied to their own action and as something they could still influence while the situation was unfolding.
+Current appraisal state: The person saw their own prior action, decision, or omission as a major reason the situation happened, or believed they still had meaningful ability to affect how it unfolded.
+
+--------------------------------
+Output format
+--------------------------------
+
+Use **only** the following label patterns. For each dimension **other than Pleasantness**, output **two** lines in this order:
+
+  {DimensionName}_scenario:
+  <one sentence>
+
+  {DimensionName}_appraisal:
+  <one sentence>
+
+Use the exact dimension display name from the list (e.g. Attention, Certainty, Effort, Responsibility-Control, Circumstance).
+
+For **Pleasantness** only, output **one** line:
+
+  Pleasantness_appraisal:
+  <one sentence>
+
+Do not output Pleasantness_scenario:.
+
+Output dimensions **in the same order** as listed above. For each dimension, keep the pair (or single line for Pleasantness) together before moving to the next.
+
+Do not add any other text before or after.

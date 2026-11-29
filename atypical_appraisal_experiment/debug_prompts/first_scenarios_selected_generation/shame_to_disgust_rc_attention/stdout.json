@@ -1,0 +1,61 @@
+{
+  "id": "sample_0016__to_disgust",
+  "source_sampleid": "sample_0016",
+  "source_emotion": "shame",
+  "emotion": "disgust",
+  "seed_event": "I was caught under pricing a watermelon in a local supermarket. I did it because I was feeling not too well at the time. I never went back to do shopping there.",
+  "scenario": "The person was at a crowded and hectic supermarket with long lines and impatient customers. While at the checkout, an employee noticed a discrepancy and scanned a watermelon from the person’s cart again, confirming it was underpriced. The employee then began inspecting the receipt carefully. The person quickly left the checkout area, avoiding eye contact with anyone nearby. As this unfolded, the person mentally retraced their shopping trip, trying to recall where and how the watermelon might have been mislabeled. After this incident, the person did not return to shop at that supermarket.",
+  "appraisals": {
+    "attention": {
+      "value": 0,
+      "scenario_expansion": "The person left the checkout area as quickly as possible, avoiding eye contact with anyone around.",
+      "appraisal_expansion": "The person wanted to put the entire incident behind them as swiftly as possible, unwilling to dwell on it any longer."
+    },
+    "certainty": {
+      "value": 2,
+      "scenario_expansion": "The person saw the employee lift the watermelon from the cart and scan its barcode again, clearly verifying the price discrepancy.",
+      "appraisal_expansion": "The person understood that the employee was actively piecing the situation together and that there were no ambiguous steps left in how this would unfold."
+    },
+    "effort": {
+      "value": 2,
+      "scenario_expansion": "The person had to recount the steps of their shopping trip in their head, trying to recall where and when the watermelon might have been mislabeled.",
+      "appraisal_expansion": "The person felt that some thought was required to retrace and explain the situation, though it was not an overly exhausting mental task."
+    },
+    "pleasantness": {
+      "value": 0,
+      "appraisal_expansion": "The person regarded the incident as deeply unpleasant and as something they would rather forget entirely."
+    },
+    "responsibility_control": {
+      "value": 0,
+      "scenario_expansion": "A store employee was already inspecting the receipt carefully when the underpriced watermelon was discovered.",
+      "appraisal_expansion": "The person viewed the situation as mainly the result of external scrutiny rather than their own actions or choices."
+    },
+    "circumstance": {
+      "value": 0,
+      "scenario_expansion": "It had been a crowded and chaotic day at the supermarket, with long lines and impatient customers all around.",
+      "appraisal_expansion": "The person felt that the overly hectic environment had made the entire situation more likely to occur than it otherwise would have been."
+    }
+  },
+  "original_appraisal_values": {
+    "attention": 1,
+    "certainty": 1,
+    "effort": 1,
+    "pleasantness": 0,
+    "responsibility_control": 2,
+    "circumstance": 1
+  },
+  "converted_appraisal_values": {
+    "responsibility_control": 0,
+    "attention": 0
+  },
+  "generation_appraisal_values": {
+    "attention": 0,
+    "certainty": 2,
+    "effort": 2,
+    "pleasantness": 0,
+    "responsibility_control": 0,
+    "circumstance": 0
+  },
+  "source_file": "/home/jiawen/AppraisalBench_6dim/atypical_appraisal_framing/2d/seed/shame_to_disgust_rc_attention.jsonl",
+  "model": "gpt-4o"
+}

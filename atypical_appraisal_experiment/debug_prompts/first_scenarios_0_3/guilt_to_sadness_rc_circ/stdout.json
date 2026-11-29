@@ -1,0 +1,53 @@
+{
+  "id": "sample_0001__to_sadness",
+  "source_sampleid": "sample_0001",
+  "source_emotion": "guilt",
+  "emotion": "sadness",
+  "seed_event": "I could not help a friend when she was really in need of help because I had already promised to be somewhere else that week and could not let that person down.",
+  "scenario": "The person had previously agreed to be at a specific location for the entire week, with all the arrangements confirmed and organized in advance. During that time, a friend reached out with messages about an urgent situation requiring help. The person briefly reviewed the friend's messages but did not follow up or gather more details after the initial exchange. The timing of the friend's emergency coincided with the person's prior commitment, which had already been finalized through external agreements and could not be adjusted. This overlap occurred due to unforeseen circumstances, and neither the person nor the friend could have anticipated it in advance.",
+  "appraisals": {
+    "attention": {
+      "value": 1,
+      "scenario_expansion": "The person briefly glanced at the emergency-related messages from their friend but did not return to reread them or seek further information after the initial exchange.",
+      "appraisal_expansion": "The person felt it was enough to acknowledge the situation without immersing themselves in further details or follow-ups."
+    },
+    "certainty": {
+      "value": 3,
+      "scenario_expansion": "The person had already confirmed the timings and specific commitments for where they needed to be the entire week, leaving no ambiguity about their schedule.",
+      "appraisal_expansion": "The person understood the situation clearly and knew both their obligations and the friend's urgent need without confusion."
+    },
+    "effort": {
+      "value": 0,
+      "scenario_expansion": "The schedule the person had committed to required no additional planning or logistical arrangements to attend, as everything had already been organized in advance.",
+      "appraisal_expansion": "The person did not see any immediate demands for action or effort in the situation beyond continuing to follow their prior arrangements."
+    },
+    "pleasantness": {
+      "value": 0,
+      "appraisal_expansion": "The person regarded the situation as painful and unwelcome, given the friend's distress and the inability to support them."
+    },
+    "responsibility_control": {
+      "value": 0,
+      "scenario_expansion": "This conflict arose entirely because the person's prior commitment had already been finalized by external agreements, leaving no realistic opening for adjustments or influence.",
+      "appraisal_expansion": "The person attributed their inability to help as locked in by external circumstances and did not see any way they could have taken control of the situation."
+    },
+    "circumstance": {
+      "value": 3,
+      "scenario_expansion": "The overlap between the friend's emergency and the person's previous commitment came down to a coincidence of timing that neither the person nor the friend could have foreseen ahead of time.",
+      "appraisal_expansion": "The person viewed these events as shaped by forces beyond anyone’s influence, with no way the circumstances could have been altered by those involved."
+    }
+  },
+  "original_appraisal_values": {
+    "attention": 1,
+    "certainty": 3,
+    "effort": 0,
+    "pleasantness": 0,
+    "responsibility_control": 2,
+    "circumstance": 1
+  },
+  "converted_appraisal_values": {
+    "responsibility_control": 0,
+    "circumstance": 3
+  },
+  "source_file": "/home/jiawen/AppraisalBench_6dim/atypical_appraisal_framing/2d/seed/guilt_to_sadness_rc_circ.jsonl",
+  "model": "gpt-4o"
+}

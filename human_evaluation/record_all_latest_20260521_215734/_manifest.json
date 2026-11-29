@@ -1,0 +1,422 @@
+{
+  "api_url": "https://jiawen9920-appraisalbench-argilla.hf.space",
+  "exported_at": "2026-05-21T21:59:26",
+  "output_dir": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734",
+  "dataset_count": 41,
+  "exported_dataset_count": 41,
+  "total_records": 1120,
+  "total_annotated_records": 644,
+  "datasets": [
+    {
+      "name": "1emotion_recognition_base",
+      "id": "b96b7956-8ee5-43ec-b9b8-d67c8ffdbffa",
+      "records": 105,
+      "annotated_records": 51,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/1emotion_recognition_base.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Task (full model prompt — read entirely before answering), description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=emotion, title=What is the Experiencer's emotion towards the event., description=None, type=label_selection, required=True) \n]",
+      "guidelines": "Read the prompt in full, then pick the single best-fitting emotion label."
+    },
+    {
+      "name": "1emotion_recognition_base_fg",
+      "id": "d064f2f9-96f8-4821-9d87-18c7a8f74c95",
+      "records": 60,
+      "annotated_records": 60,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/1emotion_recognition_base_fg.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Task (full model prompt — read entirely before answering), description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=emotion, title=What is the Experiencer's emotion towards the event., description=None, type=label_selection, required=True) \n]",
+      "guidelines": "Read the prompt in full, then pick the single best-fitting emotion label."
+    },
+    {
+      "name": "1emotion_recognition_base_zr",
+      "id": "f723694e-1b70-4bea-be60-2122ffebcaf8",
+      "records": 60,
+      "annotated_records": 60,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/1emotion_recognition_base_zr.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Task (full model prompt — read entirely before answering), description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=emotion, title=What is the Experiencer's emotion towards the event., description=None, type=label_selection, required=True) \n]",
+      "guidelines": "Read the prompt in full, then pick the single best-fitting emotion label."
+    },
+    {
+      "name": "3appraisal_inference_base",
+      "id": "615211dc-0af7-44dd-acf0-d32de5161734",
+      "records": 105,
+      "annotated_records": 0,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/3appraisal_inference_base.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Background: conversation, description=None, type=text, required=True) \n, TextField(name=question_stem_1, title=Question stem 1, description=None, type=text, required=True) \n, TextField(name=question_stem_2, title=Question stem 2, description=None, type=text, required=True) \n, TextField(name=question_stem_3, title=Question stem 3, description=None, type=text, required=True) \n, TextField(name=question_stem_4, title=Question stem 4, description=None, type=text, required=True) \n, TextField(name=question_stem_5, title=Question stem 5, description=None, type=text, required=True) \n, TextField(name=question_stem_6, title=Question stem 6, description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=selected_option_1, title=For question stem 1, which option best answers the appraisal question?, description=None, type=label_selection, required=True) \n, LabelQuestion(name=selected_option_2, title=For question stem 2, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_3, title=For question stem 3, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_4, title=For question stem 4, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_5, title=For question stem 5, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_6, title=For question stem 6, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n]",
+      "guidelines": "Read the conversation and answer only the question stems shown for this scenario. Some records have fewer than six question stems; leave unused question slots blank."
+    },
+    {
+      "name": "3appraisal_inference_base_zr",
+      "id": "645ad7b9-134f-4190-b450-2ed6ecc7c382",
+      "records": 60,
+      "annotated_records": 60,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/3appraisal_inference_base_zr.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Background: conversation, description=None, type=text, required=True) \n, TextField(name=question_stem_1, title=Question stem 1, description=None, type=text, required=True) \n, TextField(name=question_stem_2, title=Question stem 2, description=None, type=text, required=True) \n, TextField(name=question_stem_3, title=Question stem 3, description=None, type=text, required=True) \n, TextField(name=question_stem_4, title=Question stem 4, description=None, type=text, required=True) \n, TextField(name=question_stem_5, title=Question stem 5, description=None, type=text, required=True) \n, TextField(name=question_stem_6, title=Question stem 6, description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=selected_option_1, title=For question stem 1, which option best answers the appraisal question?, description=None, type=label_selection, required=True) \n, LabelQuestion(name=selected_option_2, title=For question stem 2, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_3, title=For question stem 3, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_4, title=For question stem 4, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_5, title=For question stem 5, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_6, title=For question stem 6, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n]",
+      "guidelines": "Read the conversation and answer only the question stems shown for this scenario. Some records have fewer than six question stems; leave unused question slots blank."
+    },
+    {
+      "name": "3appraisal_inference_fg",
+      "id": "4c0daf70-8144-4e5f-ae4e-a476e5967eaa",
+      "records": 60,
+      "annotated_records": 60,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/3appraisal_inference_fg.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Background: conversation, description=None, type=text, required=True) \n, TextField(name=question_stem_1, title=Question stem 1, description=None, type=text, required=True) \n, TextField(name=question_stem_2, title=Question stem 2, description=None, type=text, required=True) \n, TextField(name=question_stem_3, title=Question stem 3, description=None, type=text, required=True) \n, TextField(name=question_stem_4, title=Question stem 4, description=None, type=text, required=True) \n, TextField(name=question_stem_5, title=Question stem 5, description=None, type=text, required=True) \n, TextField(name=question_stem_6, title=Question stem 6, description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=selected_option_1, title=For question stem 1, which option best answers the appraisal question?, description=None, type=label_selection, required=True) \n, LabelQuestion(name=selected_option_2, title=For question stem 2, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_3, title=For question stem 3, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_4, title=For question stem 4, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_5, title=For question stem 5, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_6, title=For question stem 6, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n]",
+      "guidelines": "Read the conversation and answer only the question stems shown for this scenario. Some records have fewer than six question stems; leave unused question slots blank."
+    },
+    {
+      "name": "appraisal_inference1",
+      "id": "73dc8f20-6843-47a0-9def-846709fa0eb0",
+      "records": 7,
+      "annotated_records": 0,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/appraisal_inference1.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Background: conversation, description=None, type=text, required=True) \n, TextField(name=question_stem_1, title=Question stem 1, description=None, type=text, required=True) \n, TextField(name=question_stem_2, title=Question stem 2, description=None, type=text, required=True) \n, TextField(name=question_stem_3, title=Question stem 3, description=None, type=text, required=True) \n, TextField(name=question_stem_4, title=Question stem 4, description=None, type=text, required=True) \n, TextField(name=question_stem_5, title=Question stem 5, description=None, type=text, required=True) \n, TextField(name=question_stem_6, title=Question stem 6, description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=selected_option_1, title=For question stem 1, which option best answers the appraisal question?, description=None, type=label_selection, required=True) \n, LabelQuestion(name=selected_option_2, title=For question stem 2, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_3, title=For question stem 3, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_4, title=For question stem 4, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_5, title=For question stem 5, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_6, title=For question stem 6, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n]",
+      "guidelines": "Read the conversation and answer only the question stems shown for this scenario. Some records have fewer than six question stems; leave unused question slots blank."
+    },
+    {
+      "name": "appraisal_inference2",
+      "id": "c8971e5d-280d-405d-8abe-50f2a3addd14",
+      "records": 7,
+      "annotated_records": 7,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/appraisal_inference2.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Background: conversation, description=None, type=text, required=True) \n, TextField(name=question_stem_1, title=Question stem 1, description=None, type=text, required=True) \n, TextField(name=question_stem_2, title=Question stem 2, description=None, type=text, required=True) \n, TextField(name=question_stem_3, title=Question stem 3, description=None, type=text, required=True) \n, TextField(name=question_stem_4, title=Question stem 4, description=None, type=text, required=True) \n, TextField(name=question_stem_5, title=Question stem 5, description=None, type=text, required=True) \n, TextField(name=question_stem_6, title=Question stem 6, description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=selected_option_1, title=For question stem 1, which option best answers the appraisal question?, description=None, type=label_selection, required=True) \n, LabelQuestion(name=selected_option_2, title=For question stem 2, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_3, title=For question stem 3, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_4, title=For question stem 4, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_5, title=For question stem 5, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_6, title=For question stem 6, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n]",
+      "guidelines": "Read the conversation and answer only the question stems shown for this scenario. Some records have fewer than six question stems; leave unused question slots blank."
+    },
+    {
+      "name": "appraisal_inference3",
+      "id": "d4cb19db-929c-4ff8-b3bd-e690e62ead1b",
+      "records": 3,
+      "annotated_records": 3,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/appraisal_inference3.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Background: conversation, description=None, type=text, required=True) \n, TextField(name=question_stem_1, title=Question stem 1, description=None, type=text, required=True) \n, TextField(name=question_stem_2, title=Question stem 2, description=None, type=text, required=True) \n, TextField(name=question_stem_3, title=Question stem 3, description=None, type=text, required=True) \n, TextField(name=question_stem_4, title=Question stem 4, description=None, type=text, required=True) \n, TextField(name=question_stem_5, title=Question stem 5, description=None, type=text, required=True) \n, TextField(name=question_stem_6, title=Question stem 6, description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=selected_option_1, title=For question stem 1, which option best answers the appraisal question?, description=None, type=label_selection, required=True) \n, LabelQuestion(name=selected_option_2, title=For question stem 2, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_3, title=For question stem 3, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_4, title=For question stem 4, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_5, title=For question stem 5, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_6, title=For question stem 6, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n]",
+      "guidelines": "Read the conversation and answer only the question stems shown for this scenario. Some records have fewer than six question stems; leave unused question slots blank."
+    },
+    {
+      "name": "appraisal_inference4",
+      "id": "4f852892-5e71-4535-a15c-af521f793cee",
+      "records": 7,
+      "annotated_records": 7,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/appraisal_inference4.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Background: conversation, description=None, type=text, required=True) \n, TextField(name=question_stem_1, title=Question stem 1, description=None, type=text, required=True) \n, TextField(name=question_stem_2, title=Question stem 2, description=None, type=text, required=True) \n, TextField(name=question_stem_3, title=Question stem 3, description=None, type=text, required=True) \n, TextField(name=question_stem_4, title=Question stem 4, description=None, type=text, required=True) \n, TextField(name=question_stem_5, title=Question stem 5, description=None, type=text, required=True) \n, TextField(name=question_stem_6, title=Question stem 6, description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=selected_option_1, title=For question stem 1, which option best answers the appraisal question?, description=None, type=label_selection, required=True) \n, LabelQuestion(name=selected_option_2, title=For question stem 2, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_3, title=For question stem 3, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_4, title=For question stem 4, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_5, title=For question stem 5, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_6, title=For question stem 6, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n]",
+      "guidelines": "Read the conversation and answer only the question stems shown for this scenario. Some records have fewer than six question stems; leave unused question slots blank."
+    },
+    {
+      "name": "appraisal_inference5",
+      "id": "68e521e9-1517-4fbe-99a2-dacd74985de1",
+      "records": 20,
+      "annotated_records": 0,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/appraisal_inference5.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Background: conversation, description=None, type=text, required=True) \n, TextField(name=question_stem_1, title=Question stem 1, description=None, type=text, required=True) \n, TextField(name=question_stem_2, title=Question stem 2, description=None, type=text, required=True) \n, TextField(name=question_stem_3, title=Question stem 3, description=None, type=text, required=True) \n, TextField(name=question_stem_4, title=Question stem 4, description=None, type=text, required=True) \n, TextField(name=question_stem_5, title=Question stem 5, description=None, type=text, required=True) \n, TextField(name=question_stem_6, title=Question stem 6, description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=selected_option_1, title=For question stem 1, which option best answers the appraisal question?, description=None, type=label_selection, required=True) \n, LabelQuestion(name=selected_option_2, title=For question stem 2, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_3, title=For question stem 3, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_4, title=For question stem 4, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_5, title=For question stem 5, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_6, title=For question stem 6, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n]",
+      "guidelines": "Read the conversation and answer only the question stems shown for this scenario. Some records have fewer than six question stems; leave unused question slots blank."
+    },
+    {
+      "name": "appraisal_inference6",
+      "id": "fef86fe7-ef52-49a3-a87e-70c97be43cbb",
+      "records": 7,
+      "annotated_records": 7,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/appraisal_inference6.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Background: conversation, description=None, type=text, required=True) \n, TextField(name=question_stem_1, title=Question stem 1, description=None, type=text, required=True) \n, TextField(name=question_stem_2, title=Question stem 2, description=None, type=text, required=True) \n, TextField(name=question_stem_3, title=Question stem 3, description=None, type=text, required=True) \n, TextField(name=question_stem_4, title=Question stem 4, description=None, type=text, required=True) \n, TextField(name=question_stem_5, title=Question stem 5, description=None, type=text, required=True) \n, TextField(name=question_stem_6, title=Question stem 6, description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=selected_option_1, title=For question stem 1, which option best answers the appraisal question?, description=None, type=label_selection, required=True) \n, LabelQuestion(name=selected_option_2, title=For question stem 2, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_3, title=For question stem 3, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_4, title=For question stem 4, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_5, title=For question stem 5, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_6, title=For question stem 6, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n]",
+      "guidelines": "Read the conversation and answer only the question stems shown for this scenario. Some records have fewer than six question stems; leave unused question slots blank."
+    },
+    {
+      "name": "appraisal_inference7",
+      "id": "0d0ce7cc-6dc4-4926-9d55-e697ddda528c",
+      "records": 7,
+      "annotated_records": 7,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/appraisal_inference7.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Background: conversation, description=None, type=text, required=True) \n, TextField(name=question_stem_1, title=Question stem 1, description=None, type=text, required=True) \n, TextField(name=question_stem_2, title=Question stem 2, description=None, type=text, required=True) \n, TextField(name=question_stem_3, title=Question stem 3, description=None, type=text, required=True) \n, TextField(name=question_stem_4, title=Question stem 4, description=None, type=text, required=True) \n, TextField(name=question_stem_5, title=Question stem 5, description=None, type=text, required=True) \n, TextField(name=question_stem_6, title=Question stem 6, description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=selected_option_1, title=For question stem 1, which option best answers the appraisal question?, description=None, type=label_selection, required=True) \n, LabelQuestion(name=selected_option_2, title=For question stem 2, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_3, title=For question stem 3, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_4, title=For question stem 4, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_5, title=For question stem 5, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_6, title=For question stem 6, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n]",
+      "guidelines": "Read the conversation and answer only the question stems shown for this scenario. Some records have fewer than six question stems; leave unused question slots blank."
+    },
+    {
+      "name": "appraisal_inference_blk",
+      "id": "6f2a53cd-5b9e-4329-8f1e-c579bc02d535",
+      "records": 14,
+      "annotated_records": 1,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/appraisal_inference_blk.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Background: conversation, description=None, type=text, required=True) \n, TextField(name=question_stem_1, title=Question stem 1, description=None, type=text, required=True) \n, TextField(name=question_stem_2, title=Question stem 2, description=None, type=text, required=True) \n, TextField(name=question_stem_3, title=Question stem 3, description=None, type=text, required=True) \n, TextField(name=question_stem_4, title=Question stem 4, description=None, type=text, required=True) \n, TextField(name=question_stem_5, title=Question stem 5, description=None, type=text, required=True) \n, TextField(name=question_stem_6, title=Question stem 6, description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=selected_option_1, title=For question stem 1, which option best answers the appraisal question?, description=None, type=label_selection, required=True) \n, LabelQuestion(name=selected_option_2, title=For question stem 2, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_3, title=For question stem 3, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_4, title=For question stem 4, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_5, title=For question stem 5, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_6, title=For question stem 6, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n]",
+      "guidelines": "Read the conversation and answer only the question stems shown for this scenario. Some records have fewer than six question stems; leave unused question slots blank."
+    },
+    {
+      "name": "appraisal_inference_ff",
+      "id": "b608b2ef-91cd-43cd-bac0-7300778eabcd",
+      "records": 7,
+      "annotated_records": 0,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/appraisal_inference_ff.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Background: conversation, description=None, type=text, required=True) \n, TextField(name=question_stem_1, title=Question stem 1, description=None, type=text, required=True) \n, TextField(name=question_stem_2, title=Question stem 2, description=None, type=text, required=True) \n, TextField(name=question_stem_3, title=Question stem 3, description=None, type=text, required=True) \n, TextField(name=question_stem_4, title=Question stem 4, description=None, type=text, required=True) \n, TextField(name=question_stem_5, title=Question stem 5, description=None, type=text, required=True) \n, TextField(name=question_stem_6, title=Question stem 6, description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=selected_option_1, title=For question stem 1, which option best answers the appraisal question?, description=None, type=label_selection, required=True) \n, LabelQuestion(name=selected_option_2, title=For question stem 2, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_3, title=For question stem 3, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_4, title=For question stem 4, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_5, title=For question stem 5, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_6, title=For question stem 6, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n]",
+      "guidelines": "Read the conversation and answer only the question stems shown for this scenario. Some records have fewer than six question stems; leave unused question slots blank."
+    },
+    {
+      "name": "appraisal_inference_gx",
+      "id": "b9ab5643-4685-4f0c-8e30-8db22dd785ee",
+      "records": 14,
+      "annotated_records": 14,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/appraisal_inference_gx.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Background: conversation, description=None, type=text, required=True) \n, TextField(name=question_stem_1, title=Question stem 1, description=None, type=text, required=True) \n, TextField(name=question_stem_2, title=Question stem 2, description=None, type=text, required=True) \n, TextField(name=question_stem_3, title=Question stem 3, description=None, type=text, required=True) \n, TextField(name=question_stem_4, title=Question stem 4, description=None, type=text, required=True) \n, TextField(name=question_stem_5, title=Question stem 5, description=None, type=text, required=True) \n, TextField(name=question_stem_6, title=Question stem 6, description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=selected_option_1, title=For question stem 1, which option best answers the appraisal question?, description=None, type=label_selection, required=True) \n, LabelQuestion(name=selected_option_2, title=For question stem 2, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_3, title=For question stem 3, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_4, title=For question stem 4, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_5, title=For question stem 5, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_6, title=For question stem 6, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n]",
+      "guidelines": "Read the conversation and answer only the question stems shown for this scenario. Some records have fewer than six question stems; leave unused question slots blank."
+    },
+    {
+      "name": "appraisal_inference_jx",
+      "id": "bd51137a-5e2f-4cdf-92bf-9f42ca161ee7",
+      "records": 7,
+      "annotated_records": 2,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/appraisal_inference_jx.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Background: conversation, description=None, type=text, required=True) \n, TextField(name=question_stem_1, title=Question stem 1, description=None, type=text, required=True) \n, TextField(name=question_stem_2, title=Question stem 2, description=None, type=text, required=True) \n, TextField(name=question_stem_3, title=Question stem 3, description=None, type=text, required=True) \n, TextField(name=question_stem_4, title=Question stem 4, description=None, type=text, required=True) \n, TextField(name=question_stem_5, title=Question stem 5, description=None, type=text, required=True) \n, TextField(name=question_stem_6, title=Question stem 6, description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=selected_option_1, title=For question stem 1, which option best answers the appraisal question?, description=None, type=label_selection, required=True) \n, LabelQuestion(name=selected_option_2, title=For question stem 2, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_3, title=For question stem 3, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_4, title=For question stem 4, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_5, title=For question stem 5, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_6, title=For question stem 6, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n]",
+      "guidelines": "Read the conversation and answer only the question stems shown for this scenario. Some records have fewer than six question stems; leave unused question slots blank."
+    },
+    {
+      "name": "appraisal_inference_jy",
+      "id": "99a6570a-59f6-4d38-994d-cac6ae5ed03f",
+      "records": 7,
+      "annotated_records": 7,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/appraisal_inference_jy.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Background: conversation, description=None, type=text, required=True) \n, TextField(name=question_stem_1, title=Question stem 1, description=None, type=text, required=True) \n, TextField(name=question_stem_2, title=Question stem 2, description=None, type=text, required=True) \n, TextField(name=question_stem_3, title=Question stem 3, description=None, type=text, required=True) \n, TextField(name=question_stem_4, title=Question stem 4, description=None, type=text, required=True) \n, TextField(name=question_stem_5, title=Question stem 5, description=None, type=text, required=True) \n, TextField(name=question_stem_6, title=Question stem 6, description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=selected_option_1, title=For question stem 1, which option best answers the appraisal question?, description=None, type=label_selection, required=True) \n, LabelQuestion(name=selected_option_2, title=For question stem 2, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_3, title=For question stem 3, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_4, title=For question stem 4, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_5, title=For question stem 5, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_6, title=For question stem 6, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n]",
+      "guidelines": "Read the conversation and answer only the question stems shown for this scenario. Some records have fewer than six question stems; leave unused question slots blank."
+    },
+    {
+      "name": "appraisal_inference_kk",
+      "id": "20e8b685-cc95-42f6-ae7a-c3f2855f314c",
+      "records": 7,
+      "annotated_records": 7,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/appraisal_inference_kk.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Background: conversation, description=None, type=text, required=True) \n, TextField(name=question_stem_1, title=Question stem 1, description=None, type=text, required=True) \n, TextField(name=question_stem_2, title=Question stem 2, description=None, type=text, required=True) \n, TextField(name=question_stem_3, title=Question stem 3, description=None, type=text, required=True) \n, TextField(name=question_stem_4, title=Question stem 4, description=None, type=text, required=True) \n, TextField(name=question_stem_5, title=Question stem 5, description=None, type=text, required=True) \n, TextField(name=question_stem_6, title=Question stem 6, description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=selected_option_1, title=For question stem 1, which option best answers the appraisal question?, description=None, type=label_selection, required=True) \n, LabelQuestion(name=selected_option_2, title=For question stem 2, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_3, title=For question stem 3, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_4, title=For question stem 4, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_5, title=For question stem 5, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_6, title=For question stem 6, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n]",
+      "guidelines": "Read the conversation and answer only the question stems shown for this scenario. Some records have fewer than six question stems; leave unused question slots blank."
+    },
+    {
+      "name": "appraisal_inference_sr",
+      "id": "25c821af-2f01-43cf-aebf-291235e61a31",
+      "records": 7,
+      "annotated_records": 5,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/appraisal_inference_sr.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Background: conversation, description=None, type=text, required=True) \n, TextField(name=question_stem_1, title=Question stem 1, description=None, type=text, required=True) \n, TextField(name=question_stem_2, title=Question stem 2, description=None, type=text, required=True) \n, TextField(name=question_stem_3, title=Question stem 3, description=None, type=text, required=True) \n, TextField(name=question_stem_4, title=Question stem 4, description=None, type=text, required=True) \n, TextField(name=question_stem_5, title=Question stem 5, description=None, type=text, required=True) \n, TextField(name=question_stem_6, title=Question stem 6, description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=selected_option_1, title=For question stem 1, which option best answers the appraisal question?, description=None, type=label_selection, required=True) \n, LabelQuestion(name=selected_option_2, title=For question stem 2, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_3, title=For question stem 3, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_4, title=For question stem 4, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_5, title=For question stem 5, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_6, title=For question stem 6, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n]",
+      "guidelines": "Read the conversation and answer only the question stems shown for this scenario. Some records have fewer than six question stems; leave unused question slots blank."
+    },
+    {
+      "name": "appraisal_inference_sy",
+      "id": "a02c7646-4c33-478d-a66d-064ad60f9d91",
+      "records": 7,
+      "annotated_records": 7,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/appraisal_inference_sy.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Background: conversation, description=None, type=text, required=True) \n, TextField(name=question_stem_1, title=Question stem 1, description=None, type=text, required=True) \n, TextField(name=question_stem_2, title=Question stem 2, description=None, type=text, required=True) \n, TextField(name=question_stem_3, title=Question stem 3, description=None, type=text, required=True) \n, TextField(name=question_stem_4, title=Question stem 4, description=None, type=text, required=True) \n, TextField(name=question_stem_5, title=Question stem 5, description=None, type=text, required=True) \n, TextField(name=question_stem_6, title=Question stem 6, description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=selected_option_1, title=For question stem 1, which option best answers the appraisal question?, description=None, type=label_selection, required=True) \n, LabelQuestion(name=selected_option_2, title=For question stem 2, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_3, title=For question stem 3, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_4, title=For question stem 4, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_5, title=For question stem 5, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_6, title=For question stem 6, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n]",
+      "guidelines": "Read the conversation and answer only the question stems shown for this scenario. Some records have fewer than six question stems; leave unused question slots blank."
+    },
+    {
+      "name": "appraisal_inference_tt",
+      "id": "5356d22c-fb48-41be-9580-64d56954246f",
+      "records": 7,
+      "annotated_records": 0,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/appraisal_inference_tt.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Background: conversation, description=None, type=text, required=True) \n, TextField(name=question_stem_1, title=Question stem 1, description=None, type=text, required=True) \n, TextField(name=question_stem_2, title=Question stem 2, description=None, type=text, required=True) \n, TextField(name=question_stem_3, title=Question stem 3, description=None, type=text, required=True) \n, TextField(name=question_stem_4, title=Question stem 4, description=None, type=text, required=True) \n, TextField(name=question_stem_5, title=Question stem 5, description=None, type=text, required=True) \n, TextField(name=question_stem_6, title=Question stem 6, description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=selected_option_1, title=For question stem 1, which option best answers the appraisal question?, description=None, type=label_selection, required=True) \n, LabelQuestion(name=selected_option_2, title=For question stem 2, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_3, title=For question stem 3, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_4, title=For question stem 4, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_5, title=For question stem 5, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n, LabelQuestion(name=selected_option_6, title=For question stem 6, which option best answers the appraisal question?, description=None, type=label_selection, required=False) \n]",
+      "guidelines": "Read the conversation and answer only the question stems shown for this scenario. Some records have fewer than six question stems; leave unused question slots blank."
+    },
+    {
+      "name": "emotion_recognition1",
+      "id": "8fa0f852-e174-4148-a3c6-00f6b951c2e0",
+      "records": 7,
+      "annotated_records": 0,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/emotion_recognition1.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Task (full model prompt — read entirely before answering), description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=emotion, title=What is the Experiencer's emotion towards the event., description=None, type=label_selection, required=True) \n]",
+      "guidelines": "Read the prompt in full, then pick the single best-fitting emotion label."
+    },
+    {
+      "name": "emotion_recognition2",
+      "id": "3f85e999-84e9-4b21-92c4-d4019d5019c5",
+      "records": 7,
+      "annotated_records": 7,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/emotion_recognition2.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Task (full model prompt — read entirely before answering), description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=emotion, title=What is the Experiencer's emotion towards the event., description=None, type=label_selection, required=True) \n]",
+      "guidelines": "Read the prompt in full, then pick the single best-fitting emotion label."
+    },
+    {
+      "name": "emotion_recognition3",
+      "id": "be9d890e-269d-4b58-a70e-ba397f9a6bde",
+      "records": 3,
+      "annotated_records": 3,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/emotion_recognition3.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Task (full model prompt — read entirely before answering), description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=emotion, title=What is the Experiencer's emotion towards the event., description=None, type=label_selection, required=True) \n]",
+      "guidelines": "Read the prompt in full, then pick the single best-fitting emotion label."
+    },
+    {
+      "name": "emotion_recognition4",
+      "id": "c4d31f27-3f6d-45f8-b0a6-f570c1e017da",
+      "records": 7,
+      "annotated_records": 7,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/emotion_recognition4.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Task (full model prompt — read entirely before answering), description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=emotion, title=What is the Experiencer's emotion towards the event., description=None, type=label_selection, required=True) \n]",
+      "guidelines": "Read the prompt in full, then pick the single best-fitting emotion label."
+    },
+    {
+      "name": "emotion_recognition6",
+      "id": "59ddc6c5-9c46-491c-9206-c77e1ed56636",
+      "records": 7,
+      "annotated_records": 7,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/emotion_recognition6.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Task (full model prompt — read entirely before answering), description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=emotion, title=What is the Experiencer's emotion towards the event., description=None, type=label_selection, required=True) \n]",
+      "guidelines": "Read the prompt in full, then pick the single best-fitting emotion label."
+    },
+    {
+      "name": "emotion_recognition7",
+      "id": "03211b4d-36fd-44fd-8bbc-000e058c6773",
+      "records": 7,
+      "annotated_records": 7,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/emotion_recognition7.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Task (full model prompt — read entirely before answering), description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=emotion, title=What is the Experiencer's emotion towards the event., description=None, type=label_selection, required=True) \n]",
+      "guidelines": "Read the prompt in full, then pick the single best-fitting emotion label."
+    },
+    {
+      "name": "emotion_recognition_blk",
+      "id": "52e4b858-3ba3-41b6-9892-40847574936d",
+      "records": 14,
+      "annotated_records": 0,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/emotion_recognition_blk.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Task (full model prompt — read entirely before answering), description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=emotion, title=What is the Experiencer's emotion towards the event., description=None, type=label_selection, required=True) \n]",
+      "guidelines": "Read the prompt in full, then pick the single best-fitting emotion label."
+    },
+    {
+      "name": "emotion_recognition_ff",
+      "id": "9b6a3d6f-1bf0-4a5a-af59-77284b3a3553",
+      "records": 7,
+      "annotated_records": 0,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/emotion_recognition_ff.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Task (full model prompt — read entirely before answering), description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=emotion, title=What is the Experiencer's emotion towards the event., description=None, type=label_selection, required=True) \n]",
+      "guidelines": "Read the prompt in full, then pick the single best-fitting emotion label."
+    },
+    {
+      "name": "emotion_recognition_gx",
+      "id": "80bb02c7-cd02-4b4e-bd76-63d8e08320ed",
+      "records": 14,
+      "annotated_records": 14,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/emotion_recognition_gx.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Task (full model prompt — read entirely before answering), description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=emotion, title=What is the Experiencer's emotion towards the event., description=None, type=label_selection, required=True) \n]",
+      "guidelines": "Read the prompt in full, then pick the single best-fitting emotion label."
+    },
+    {
+      "name": "emotion_recognition_jx",
+      "id": "cc8fd540-00f2-494b-a221-fc9b7664f404",
+      "records": 7,
+      "annotated_records": 0,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/emotion_recognition_jx.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Task (full model prompt — read entirely before answering), description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=emotion, title=What is the Experiencer's emotion towards the event., description=None, type=label_selection, required=True) \n]",
+      "guidelines": "Read the prompt in full, then pick the single best-fitting emotion label."
+    },
+    {
+      "name": "emotion_recognition_jy",
+      "id": "188ce2b5-006f-4a91-b848-e32128b46285",
+      "records": 7,
+      "annotated_records": 7,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/emotion_recognition_jy.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Task (full model prompt — read entirely before answering), description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=emotion, title=What is the Experiencer's emotion towards the event., description=None, type=label_selection, required=True) \n]",
+      "guidelines": "Read the prompt in full, then pick the single best-fitting emotion label."
+    },
+    {
+      "name": "emotion_recognition_kk",
+      "id": "eb81cb02-bcff-40fa-9d53-7de38836d442",
+      "records": 7,
+      "annotated_records": 7,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/emotion_recognition_kk.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Task (full model prompt — read entirely before answering), description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=emotion, title=What is the Experiencer's emotion towards the event., description=None, type=label_selection, required=True) \n]",
+      "guidelines": "Read the prompt in full, then pick the single best-fitting emotion label."
+    },
+    {
+      "name": "emotion_recognition_sr",
+      "id": "0f2d5aa4-4f51-4bdc-8cd2-242a5a5a46f7",
+      "records": 7,
+      "annotated_records": 7,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/emotion_recognition_sr.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Task (full model prompt — read entirely before answering), description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=emotion, title=What is the Experiencer's emotion towards the event., description=None, type=label_selection, required=True) \n]",
+      "guidelines": "Read the prompt in full, then pick the single best-fitting emotion label."
+    },
+    {
+      "name": "emotion_recognition_sy",
+      "id": "9cb91cf3-daf4-4df2-98bf-53ab6569eb96",
+      "records": 7,
+      "annotated_records": 7,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/emotion_recognition_sy.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Task (full model prompt — read entirely before answering), description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=emotion, title=What is the Experiencer's emotion towards the event., description=None, type=label_selection, required=True) \n]",
+      "guidelines": "Read the prompt in full, then pick the single best-fitting emotion label."
+    },
+    {
+      "name": "emotion_recognition_tt",
+      "id": "91408efa-5186-4713-8cb8-d68f6d5b7f37",
+      "records": 7,
+      "annotated_records": 0,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/emotion_recognition_tt.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Task (full model prompt — read entirely before answering), description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=emotion, title=What is the Experiencer's emotion towards the event., description=None, type=label_selection, required=True) \n]",
+      "guidelines": "Read the prompt in full, then pick the single best-fitting emotion label."
+    },
+    {
+      "name": "stage2_appraisal_recoverability",
+      "id": "23c276db-e8c8-4d45-9a54-88910105043e",
+      "records": 105,
+      "annotated_records": 0,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/stage2_appraisal_recoverability.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Background: scenario, description=None, type=text, required=True) \n, TextField(name=appraisal_stem_1, title=Task stem 1 — appraisal dimension, target level, description, and question, description=None, type=text, required=True) \n, TextField(name=appraisal_stem_2, title=Task stem 2 — appraisal dimension, target level, description, and question, description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=appraisal_consistency_1, title=For Task stem 1: is the appraisal description consistent with the target appraisal level?, description=None, type=label_selection, required=True) \n, LabelQuestion(name=appraisal_consistency_2, title=For Task stem 2: is the appraisal description consistent with the target appraisal level?, description=None, type=label_selection, required=True) \n]",
+      "guidelines": "Each item contains one scenario and two core appraisal dimensions for the same emotion. For each task stem, read the dimension definition, target appraisal level, and appraisal description. Choose whether the description clearly supports that target level, is only mostly compatible, or is inconsistent."
+    },
+    {
+      "name": "stage2_emotion_preservation",
+      "id": "ee733ddf-d11b-4fad-a0f4-079e68f4f80b",
+      "records": 105,
+      "annotated_records": 0,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/stage2_emotion_preservation.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Task (seed event, scenario, appraisal descriptions, and question), description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=emotion_naturalness, title=How well does the named emotion fit as the most natural response (per the question in the prompt)?, description=None, type=label_selection, required=True) \n]",
+      "guidelines": "Read the full prompt (including the emotion named in the final question). Choose the single option that best matches whether that emotion is the most natural implied response given the seed event, scenario, and appraisal descriptions."
+    },
+    {
+      "name": "stage3_appraisal_consistency",
+      "id": "fb6523b3-d4b8-4c1a-92e9-84131490991a",
+      "records": 105,
+      "annotated_records": 105,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/stage3_appraisal_consistency.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Task (dialogue, appraisal descriptions, and question), description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=appraisal_dialog_consistency, title=Do the dialogue and the appraisal descriptions describe a consistent interpretation of the same emotional event?, description=None, type=label_selection, required=True) \n]",
+      "guidelines": "Read the dialogue and the structured appraisal descriptions. Judge whether they support the **same interpretation** of the emotional situation (not whether every detail matches)."
+    },
+    {
+      "name": "stage3_emotion_consistency",
+      "id": "18291dd5-cf44-489f-9ed6-9c912eb35133",
+      "records": 105,
+      "annotated_records": 101,
+      "output": "/home/jiawen/AppraisalBench_6dim/human_evaluation/record_all_latest_20260521_215734/stage3_emotion_consistency.jsonl",
+      "fields": "[TextField(name=prompt_text, title=Task (dialogue, target emotion, and question), description=None, type=text, required=True) \n]",
+      "questions": "[LabelQuestion(name=emotion_dialog_consistency, title=Given the dialogue and the stated emotion, choose the best description., description=None, type=label_selection, required=True) \n]",
+      "guidelines": "Read the full dialogue. Judge whether the **emotion label** we give fits what the dialogue expresses about the experiencer’s feeling in context."
+    }
+  ],
+  "errors": []
+}

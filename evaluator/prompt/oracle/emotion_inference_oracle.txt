@@ -1,0 +1,59 @@
+You are given (1) a dialog between a user and an assistant about an emotionally significant event, and (2) narrative descriptions of the user’s cognitive appraisal along several dimensions at the time of the event. These appraisal descriptions are reference material about how the situation was cognitively evaluated; they are not part of the spoken dialog.
+
+The user describes their own experience; the assistant only replies in a supportive role. Infer the discrete emotion the user felt toward the situation at the time the event happened (as the user describes it). Do not infer the assistant’s emotion. If the tone in later turns differs from the core event, prioritize the emotion that fits the event itself. Use the dialog, the appraisal descriptions, and the qualitative theory notes below: match the described appraisals to the pattern that best fits each emotion’s typical profile on Attention, Certainty, Effort, Pleasantness, Responsibility-Control, and Circumstance.
+
+Allowed labels (choose exactly one). Output the label exactly as written—same spelling and capitalization:
+
+Anger, Disgust, Fear, Guilt, Joy, Sadness, Shame, Not Clear
+
+Use Not Clear only if the evidence is genuinely insufficient or strongly conflicting. Prefer a specific emotion label whenever reasonably possible.
+
+Dimension meanings:
+
+Attention — The extent to which the user wanted to continue attending to the event, focusing on it, or mentally staying engaged with what was happening.
+
+Certainty — The extent to which the user was certain about what was happening in the situation, including how well they understood what was going on.
+
+Effort — The extent to which the user had to expend mental or physical effort to deal with the situation, respond to it, or cope with what was happening.
+
+Pleasantness — The extent to which the user experienced the event as pleasant.
+
+Responsibility-Control — The extent to which the user saw themselves as personally involved in bringing about the situation and able to influence how the situation unfolded.
+
+Circumstance — The extent to which the user saw the event as determined by circumstances that could not have been changed, prevented, or influenced by anyone.
+
+Reference: The following notes summarize typical appraisal cues for each emotion. Use them as theoretical guidance while judging which label best fits the specific dialog and appraisal descriptions.
+
+Joy — Most diagnostic cues: high Pleasantness, relatively high Certainty, and low Effort.
+
+Sadness — Most diagnostic cues: low or weakened Responsibility-Control, high Circumstance, and low Effort.
+
+Anger — Most diagnostic cues: relatively high Certainty, high Effort, low or frustrated Responsibility-Control, and low Circumstance. Attention may remain somewhat engaged or fixed on the event.
+
+Fear — Most diagnostic cues: especially low Certainty, high Effort, and relevant Circumstance.
+
+Disgust — Most diagnostic cues: relatively high Certainty and very low or avoidant Attention. Effort is not especially high, and Circumstance is usually modest.
+
+Shame — Most diagnostic cues: very high self-focused Responsibility-Control and somewhat reduced Certainty. Circumstance is not dominant, and Effort is not especially high.
+
+Guilt — Most diagnostic cues: very high self-focused Responsibility-Control. Compared with Shame, Certainty is closer to neutral and Attention may be more withdrawn; Circumstance is lower than in Sadness.
+
+Decision guidance:
+Compare the appraisal descriptions against the overall appraisal pattern, not against any single cue alone. Use the tie-breaking notes only when two labels both seem plausible.
+
+Tie-breaking within the six dimensions:
+- Fear vs Anger: choose Fear if Certainty is lower and Circumstance is more relevant; choose Anger if Certainty, Attention, and Effort are higher while Circumstance is lower.
+- Anger vs Disgust: choose Anger if Attention and Effort are higher; choose Disgust if Attention and Effort are lower or more avoidant.
+- Sadness vs Fear: choose Sadness if Effort is lower and Circumstance is higher; choose Fear if Certainty is lower and Effort is higher.
+- Shame vs Guilt: choose Shame if Certainty is lower and Attention or Effort is somewhat higher; choose Guilt if Certainty is closer to neutral and Attention is more withdrawn. Both typically have very high Responsibility-Control.
+- Guilt/Shame vs Sadness: choose Guilt or Shame if Responsibility-Control is very high; choose Sadness if Responsibility-Control is low and Circumstance is high.
+
+The dialog:
+
+{context_text}
+
+Appraisal descriptions (one per dimension):
+
+{appraisal_expansion_block}
+
+Think silently through the appraisal pattern match. Output only that single label. No punctuation, no explanation, no other text.

@@ -1,0 +1,16 @@
+{"sample_id": "sample_0776__to_guilt", "given_information": "dialog", "predicted_emotion": "guilt", "golden_emotion": "guilt", "prediction": true}
+{"sample_id": "sample_0195__to_disgust", "given_information": "dialog", "predicted_emotion": "Not Clear", "golden_emotion": "disgust", "prediction": false}
+{"sample_id": "sample_0097__to_sadness", "given_information": "dialog", "predicted_emotion": "sadness", "golden_emotion": "sadness", "prediction": true}
+{"sample_id": "sample_0722__to_guilt", "given_information": "dialog", "predicted_emotion": "guilt", "golden_emotion": "guilt", "prediction": true}
+{"sample_id": "sample_0310__to_shame", "given_information": "dialog", "predicted_emotion": "guilt", "golden_emotion": "shame", "prediction": false}
+{"sample_id": "sample_0133__to_sadness", "given_information": "dialog", "predicted_emotion": "guilt", "golden_emotion": "sadness", "prediction": false}
+{"sample_id": "sample_0463__to_fear", "given_information": "dialog", "predicted_emotion": "sadness", "golden_emotion": "fear", "prediction": false}
+{"sample_id": "sample_0410__to_sadness", "given_information": "dialog", "predicted_emotion": "sadness", "golden_emotion": "sadness", "prediction": true}
+{"sample_id": "sample_0353__to_sadness", "given_information": "dialog", "predicted_emotion": "sadness", "golden_emotion": "sadness", "prediction": true}
+{"sample_id": "sample_0099__to_disgust", "given_information": "dialog", "predicted_emotion": "sadness", "golden_emotion": "disgust", "prediction": false}
+{"sample_id": "sample_0371__to_anger", "given_information": "dialog", "predicted_emotion": "anger", "golden_emotion": "anger", "prediction": true}
+{"sample_id": "sample_0007__to_fear", "given_information": "dialog", "predicted_emotion": "fear", "golden_emotion": "fear", "prediction": true}
+{"sample_id": "sample_0689__to_disgust", "given_information": "dialog", "predicted_emotion": "anger", "golden_emotion": "disgust", "prediction": false}
+{"sample_id": "sample_0016__to_disgust", "given_information": "dialog", "predicted_emotion": "anger", "golden_emotion": "disgust", "prediction": false}
+{"sample_id": "sample_0163__to_shame", "given_information": "dialog", "predicted_emotion": "guilt", "golden_emotion": "shame", "prediction": false}
+{"sample_id": "sample_0930__to_anger", "given_information": "dialog", "predicted_emotion": "anger", "golden_emotion": "anger", "prediction": true}

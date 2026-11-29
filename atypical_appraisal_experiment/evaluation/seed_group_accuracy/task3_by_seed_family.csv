@@ -1,0 +1,17 @@
+group,correct,total,accuracy
+anger_to_fear_certainty_circumstance,7,30,0.23333333333333334
+anger_to_guilt_rc,20,23,0.8695652173913043
+anger_to_sadness_circumstance_effort,27,36,0.75
+anger_to_shame_rc,0,17,0.0
+fear_to_anger_certainty_circumstance,19,34,0.5588235294117647
+fear_to_sadness_certainty_effort,18,46,0.391304347826087
+guilt_to_disgust_rc_attention,5,30,0.16666666666666666
+guilt_to_sadness_rc_circ,15,26,0.5769230769230769
+joy_to_disgust_pleasant_attention,24,47,0.5106382978723404
+sadness_to_anger_circumstance_effort,11,27,0.4074074074074074
+sadness_to_disgust_attention_circumstance,0,23,0.0
+sadness_to_fear_certainty_effort,2,22,0.09090909090909091
+sadness_to_guilt_rc_circ,12,12,1.0
+sadness_to_shame_rc_circ,0,6,0.0
+shame_to_disgust_rc_attention,1,18,0.05555555555555555
+shame_to_sadness_rc_circ,11,19,0.5789473684210527

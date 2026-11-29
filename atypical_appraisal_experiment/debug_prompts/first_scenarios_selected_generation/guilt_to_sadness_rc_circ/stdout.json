@@ -1,0 +1,61 @@
+{
+  "id": "sample_0001__to_sadness",
+  "source_sampleid": "sample_0001",
+  "source_emotion": "guilt",
+  "emotion": "sadness",
+  "seed_event": "I could not help a friend when she was really in need of help because I had already promised to be somewhere else that week and could not let that person down.",
+  "scenario": "The person had promised weeks earlier to be present for a prior engagement that required logistical arrangements but minimal ongoing effort to uphold. During the same week, a friend unexpectedly reached out, explaining that she was struggling and specifying the support she needed, along with a clear timeline. The friend’s request coincided directly with the person’s preexisting commitment, and re-planning or negotiation to adjust availability was not possible due to the nature of the earlier obligation. While fulfilling the prior commitment, the person briefly thought about the friend’s situation and the assistance she had asked for, but the timing prevented the person from providing the requested help.",
+  "appraisals": {
+    "attention": {
+      "value": 1,
+      "scenario_expansion": "Even as she fulfilled her prior commitment, the person briefly thought about her friend’s request and the specific support she had asked for.",
+      "appraisal_expansion": "The person remained aware of the friend’s situation but felt her focus needed to stay primarily on the planned obligation she couldn’t change."
+    },
+    "certainty": {
+      "value": 3,
+      "scenario_expansion": "The person knew with total clarity that her friend was struggling and had reached out for help, explaining specifically what was needed and when.",
+      "appraisal_expansion": "The person did not leave any room for doubt about the situation, fully grasping the gravity of the friend's needs and the impossibility of providing assistance at that time."
+    },
+    "effort": {
+      "value": 0,
+      "scenario_expansion": "The person was already bound to prior obligations that demanded logistical arrangements, but those plans were firmly set and required little additional effort to uphold.",
+      "appraisal_expansion": "The person did not experience strain in determining their course of action because the commitment made earlier was straightforward and already in motion."
+    },
+    "pleasantness": {
+      "value": 0,
+      "appraisal_expansion": "The person evaluated the situation as one with no joy or satisfaction because it forced a difficult and unwanted inability to assist a close friend in distress."
+    },
+    "responsibility_control": {
+      "value": 0,
+      "scenario_expansion": "The person had pledged their presence for the prior obligations long before knowing the friend would be in need, and no amount of re-planning or negotiation could have altered their availability.",
+      "appraisal_expansion": "The person did not see themselves as having caused the conflicting priorities or being able to reverse what was already locked in place due to external commitments."
+    },
+    "circumstance": {
+      "value": 3,
+      "scenario_expansion": "The timing of the friend's need arose suddenly and coincided directly with an unavoidable engagement that had been agreed to weeks earlier.",
+      "appraisal_expansion": "The situation seemed dictated by timing alone, leaving everyone affected unable to reshape how the overlapping events came to conflict."
+    }
+  },
+  "original_appraisal_values": {
+    "attention": 1,
+    "certainty": 3,
+    "effort": 0,
+    "pleasantness": 0,
+    "responsibility_control": 2,
+    "circumstance": 1
+  },
+  "converted_appraisal_values": {
+    "responsibility_control": 0,
+    "circumstance": 3
+  },
+  "generation_appraisal_values": {
+    "attention": 1,
+    "certainty": 3,
+    "effort": 0,
+    "pleasantness": 0,
+    "responsibility_control": 0,
+    "circumstance": 3
+  },
+  "source_file": "/home/jiawen/AppraisalBench_6dim/atypical_appraisal_framing/2d/seed/guilt_to_sadness_rc_circ.jsonl",
+  "model": "gpt-4o"
+}

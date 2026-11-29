@@ -1,0 +1,25 @@
+Sentence_id	Prior_Emotion	Sentence	flagged	gpt_prediction	Attention	Certainty	Effort	Pleasant	Responsibility_Control	Circumstance
+83	Anger	I felt ... at a recent news story, where a rapist was trying to get sole custody of the child that resulted from the rape.	1	Disgust	2	1	0	0	0	0
+54	Anger	I felt ... when terrorist killed many young people at a Ariana Grande concert in Manchester, England.	1	Sadness	2	2	1	0	0	0
+53	Anger	I felt ... when the police did not update me on a crime.	1	Anger	3	2	1	0	0	1
+5	Anger	"I felt ... when it was late at night and my cat was out, I left my front door open slightly so she could come back in. I heard my door open fully and saw a man I didn't know standing in my flat without permission, shocked I asked, ""who are you?"" and he seemed drunk / on drugs and started murmuring as he wondered in. I demanded that he leave and he started to argue in my flat uninvited, I became extremely ... and I frightened him out of the door as I shouted at him going nuts. I lost my temper and felt like I could hit him hard, but I didn't. (background: I was born autistic and some people would describe my reaction as a meltdown, I felt terrible afterwards for ages and have little recollection of the event itself, I now use an alarm system by the door)."	1	Guilt	3	0	3	0	2	1
+20	Anger	I felt ... when I saw a man and his son walking their dog, and the son was throwing stones at the dog and the father said nothing.	1	Disgust	2	2	3	0	0	0
+60	Anger	I felt ... when my colleagues did not even bother to say goodbye to me when I got made redundant or even call me to say they were sorry I was going.	1	Sadness	2	1	2	0	0	0
+64	Anger	I felt ... when my house was burgled as my children were asleep in bed at the time, and it was the thought that anything could have happened to them.	1	Fear	2	1	3	0	0	0
+86	Anger	I felt ... when I was dumped by being ignored by the man I loved.	1	Sadness	2	2	3	0	0	0
+37	Anger	I felt ... when watching Prime Ministers Questions on TV at the way the MPs barracked and behaved. It was not appropriate.	1	Disgust	2	3	0	0	1	0
+77	Anger	I felt ... when we lost the Referendum on brexit.	1	Sadness	3	2	0	1	0	1
+36	Anger	I felt ... when Donald Trump was elected US President.	1	Sadness	2	3	1	0	0	0
+713	Anger	I felt … when I broke the screen of my laptop by accident.	1	Sadness	2	3	1	0	2	1
+682	Anger	I felt … when I saw dog dirt left on a public footpath probably because the owner couldn't pick it up.	1	Disgust	0	3	1	0	0	1
+491	Anger	I feel … when I see politicians grinning at food bank photo opportunities before swanning off in their warm cars to a heated house with a full kitchen of food.	1	Disgust	2	3	0	0	0	0
+688	Anger	I felt … when as a young hairdresser I was closing up the shop.  My boss came in and was annoyed and angry that I had let my girlfriend into the shop while I was closing up.  We had an altercation over the incident.	1	Shame	2	2	3	0	2	0
+666	Anger	I felt … because my ex-husband bullied me and my children, and threatened to knock down our house door.	1	Fear	3	1	3	0	0	0
+667	Anger	I felt … when I saw on the news that a guy had been stabbed to death by a stranger on a train and it was in front of his son.	1	Sadness	2	2	0	0	0	0
+452	Anger	I felt … after reading on social media about all the petty crime occurring in my home town at the moment.	1	Fear	3	3	1	0	0	1
+689	Anger	I felt … when I was watching a horror movie but my wife made me feel … me by saying that watching a horror movie attracts satanic possession. And I felt serious … because of that.	1	Fear	2	0	2	0	1	0
+677	Anger	I felt … when Liverpool FC lost against Wolves.	1	Sadness	1	3	0	0	0	0
+672	Anger	I felt … because I made a mistake and ended up losing quite a lot of money on a business deal that I should have known wasn't a good way of investing.	1	Guilt	1	3	2	0	2	0
+711	Anger	I felt … when my mobile fell down and broke.	1	Sadness	3	3	0	0	1	2
+719	Anger	I felt … when I saw a advert on tv for an animal charity for abused animals and I felt … at how people can treat animals so badly.	1	Sadness	2	3	0	0	0	0
+707	Anger	I felt … when I was pestered for change by a street beggar as I walked along the road.	1	Disgust	1	3	0	0	0	0
