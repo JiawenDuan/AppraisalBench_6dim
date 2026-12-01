@@ -35,6 +35,17 @@ output/*
 !output/seed2scenario/
 output/seed2scenario/*
 !output/seed2scenario/.gitkeep
+!output/seed2scenario/scenarios.jsonl
+!output/dialog/
+output/dialog/*
+!output/dialog/gpt4o/
+output/dialog/gpt4o/*
+!output/dialog/gpt4o/dialog.jsonl
+!output/evaluation/
+output/evaluation/*
+!output/evaluation/task1/
+output/evaluation/task1/*
+!output/evaluation/task1/gpt-4o.jsonl
 run_tasks/logs/*
 !run_tasks/logs/.gitkeep
 appraisal_recovery_training/logs/*
