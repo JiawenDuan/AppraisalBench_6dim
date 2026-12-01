@@ -45,7 +45,7 @@ output/dialog/gpt4o/*
 output/evaluation/*
 !output/evaluation/task1/
 output/evaluation/task1/*
-!output/evaluation/task1/gpt-4o.jsonl
+!output/evaluation/task1/*.jsonl
 run_tasks/logs/*
 !run_tasks/logs/.gitkeep
 appraisal_recovery_training/logs/*
