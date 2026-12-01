@@ -1,0 +1,300 @@
+condition	sample_id	gold	turn	role	kind	word	utterance
+congruent	sample_0005	fear	1	Experiencer	dimension_term	control	"An aeroplane I was on hit heavy turbulence and dropped a long way down suddenly.  
+
+It felt like everything was out of control for a while, and I couldn’t stop bracing for whatever was coming next."
+congruent	sample_0005	fear	2	Responder	dimension_term	control	Wow, that sounds terrifying. It must have been intense feeling so out of control—what was going through your mind during all of that?
+congruent	sample_0009	joy	5	Experiencer	other_emotion	shame	I picked it up, of course—felt like it’d be a shame to leave it there for the wind to carry off again.
+congruent	sample_0010	anger	5	Experiencer	dimension_term	attention	Yeah, they kept weaving in and out, and it was impossible to tell what they’d do next. It felt like I had to stay ready for anything because they just weren’t paying attention.
+congruent	sample_0011	shame	5	Experiencer	dimension_term	attention	No, I didn’t say anything in the end. I figured it might just draw more attention, and that was the last thing I wanted.
+congruent	sample_0014	joy	4	Responder	dimension_term	effort	That’s awesome to hear—sounds like he’s really putting in the effort to grow and make an impact. What’s stood out to you the most about how he’s been doing that?
+congruent	sample_0015	fear	2	Responder	dimension_term	control	Sounds like the waiting really put you on edge, especially with so much feeling out of your control. What ended up happening in the meeting?
+congruent	sample_0015	fear	4	Responder	dimension_term	effort	That must have been frustrating, not being able to read their reaction while you were putting so much effort into explaining. How did it feel when the meeting wrapped up?
+congruent	sample_0021	sadness	2	Responder	gold	sad	It’s sad to think about how easy it is for them to be overlooked. What was the cat like?
+congruent	sample_0022	joy	4	Responder	dimension_term	effort	That must have been so rewarding to witness. It sounds like all their effort really shone through.
+congruent	sample_0030	joy	1	Experiencer	gold	happy	Those days felt so full, like the kind of moments you want to hold onto—watching the waves dance in the sunlight while the gulls skimmed by, with everyone close and happy around me.
+congruent	sample_0033	joy	1	Experiencer	dimension_term	attention	I got a cricket bat for my birthday when young. It felt like someone had really paid attention to what I love, and holding it in my hands, I could already picture the games I’d play with it.
+congruent	sample_0039	shame	5	Experiencer	dimension_term	responsibility	I think I just hesitated, maybe because I didn’t want to get involved or overstep when they didn’t ask me directly. But honestly, it feels like an excuse now—like I was avoiding the responsibility.
+congruent	sample_0040	anger	4	Responder	dimension_term	effort	That must have been so exhausting, putting in all that effort and still feeling like they weren’t meeting you halfway.
+congruent	sample_0040	anger	5	Experiencer	dimension_term	effort	Exactly. It felt like I was constantly fighting to keep the session from falling apart, and it was draining to have that effort go nowhere.
+congruent	sample_0046	anger	3	Experiencer	dimension_term	effort	I keep thinking about how deliberate it all was—the way they built up the story, stuck to it so confidently. It’s unsettling to realize how much effort went into hiding the truth.
+congruent	sample_0049	joy	4	Responder	dimension_term	effort	I can tell how much this means to you. It sounds like all that effort was so worth it.
+congruent	sample_0050	fear	4	Responder	dimension_term	control	That sounds terrifying, like you were constantly balancing between danger and trying to stay in control. How did it feel once you finally made it through?
+congruent	sample_0051	joy	3	Experiencer	dimension_term	effort	I kept thinking about all the effort they poured into reaching that point and how everything—the late nights, the challenges, the guidance they received—came together so perfectly in that moment.
+congruent	sample_0056	guilt	4	Responder	dimension_term	effort	That sounds frustrating, like you’re putting in so much effort but still can’t quite piece it all together.
+congruent	sample_0057	fear	6	Responder	dimension_term	effort	That must’ve taken so much effort and determination. What happened right after you got away?
+congruent	sample_0062	disgust	1	Experiencer	dimension_term	control	"I drove through my nearest city late one Saturday night and saw groups of young males vomiting and urinating in various shop doorways.  
+
+It’s honestly baffling to me how that kind of behavior is just allowed to spill out onto the streets like that—does nobody step in to keep things under control anymore?"
+congruent	sample_0062	disgust	4	Responder	dimension_term	control	That must've made the whole scene feel even more out of control. Did it seem like that kind of thing happens there often?
+congruent	sample_0065	anger	3	Experiencer	dimension_term	control	I kept an eye on them and the cars around me, trying to make sure nothing else would spiral out of control.
+congruent	sample_0066	fear	2	Responder	dimension_term	control	That sounds terrifying, like everything was out of control in that moment. What was going through your mind when it was happening?
+congruent	sample_0072	sadness	6	Responder	gold	sadness	That mix of comfort and sadness must be so heavy. What do you find yourself remembering most about her?
+congruent	sample_0075	sadness	4	Responder	dimension_term	effort	That sounds exhausting, like you’re putting in so much effort but not seeing it pay off. What does it feel like when you’re in the middle of that climb?
+congruent	sample_0077	joy	2	Responder	gold	joyful	That sounds like such a joyful moment—like everything just clicked in that instant. What was it about the way he moved that stood out to you?
+congruent	sample_0077	joy	3	Experiencer	gold	joy	It was how naturally he matched the rhythm, like he was completely in sync with the music without even thinking about it—it was just pure, unfiltered joy in motion.
+congruent	sample_0079	fear	3	Experiencer	dimension_term	control	It was exhausting—every day felt like walking into something I couldn't predict or control, and I just kept trying to keep my head down, hoping it wouldn't get worse.
+congruent	sample_0085	joy	6	Responder	gold	joy	It sounds like it left you with such a deep sense of fulfillment and joy. What was it like to see that lasting connection begin right in front of you?
+congruent	sample_0089	sadness	2	Responder	dimension_term	effort	That sounds devastating, like all that effort and meaning just slipped away. What was it like trying to sort through everything?
+congruent	sample_0094	guilt	5	Experiencer	dimension_term	control	I kept thinking about how wrong it was, how something so important was being destroyed right in front of me—and yet I couldn’t shake this feeling that stepping in might not change anything, or worse, make things spiral out of control.
+congruent	sample_0095	joy	4	Responder	dimension_term	attention	I can picture that so clearly—tiny little explorers on a mission. Did they find anything that caught their attention the most?
+congruent	sample_0098	guilt	3	Experiencer	other_emotion	happy	I kept it simple—I apologized, wished them a happy belated birthday, and let them know I’d love to make it up to them soon.
+congruent	sample_0101	sadness	6	Responder	dimension_term	effort	That does sound exhausting, like you’re putting in all this effort without knowing if it’ll even matter. What’s been standing out to you most about dealing with it?
+congruent	sample_0104	joy	2	Responder	dimension_term	effort	That sounds amazing, like all the effort really paid off in that moment. What was it like when it all clicked?
+congruent	sample_0109	joy	3	Experiencer	dimension_term	attention	His face—just seeing him there, so small and new—felt like the whole world had shifted focus to him. Every detail, even the way he moved his fingers, felt like it was asking me to pay attention.
+congruent	sample_0112	joy	2	Responder	gold	happy	That’s such happy news, and the photos must be adorable! What was it like seeing them for the first time?
+congruent	sample_0112	joy	4	Responder	gold	joy	That sounds so heartwarming, like you can really sense the joy in their new chapter. What else stood out to you in those pictures?
+congruent	sample_0114	joy	5	Experiencer	dimension_term	effort	I just kept thinking about everything it took to get there—the late nights, the risks I took, the decisions I made—and how it all led to that one moment. It felt like every bit of effort finally had a purpose.
+congruent	sample_0125	joy	2	Responder	gold	joyful	That sounds like such a joyful moment to share with her. What stood out to you most about how she described it?
+congruent	sample_0127	joy	6	Responder	dimension_term	attention	It sounds like he’s completely captured your attention. What’s it like being in that moment with him?
+congruent	sample_0133	guilt	5	Experiencer	other_emotion	afraid	I think I was afraid of saying it wrong, or not enough—like if I tried to put it into words, it wouldn’t match what I meant, and it wouldn’t mean as much to them as I wanted it to.
+congruent	sample_0152	guilt	5	Experiencer	dimension_term	circumstances	I imagine a mix of reactions—some probably understanding, but others maybe questioning why I didn’t make it work. It’s hard not to feel like I let someone down, even if I know the circumstances were out of my hands.
+congruent	sample_0155	guilt	5	Experiencer	other_emotion	fear	I guess it’s the fear that bringing it up might just highlight how badly I messed up, like drawing attention to something they might already be trying to brush off.
+congruent	sample_0155	guilt	5	Experiencer	dimension_term	attention	I guess it’s the fear that bringing it up might just highlight how badly I messed up, like drawing attention to something they might already be trying to brush off.
+congruent	sample_0157	sadness	4	Responder	dimension_term	certainty	That certainty must have hit you hard. How are you feeling about the way he said it?
+congruent	sample_0158	shame	6	Responder	other_emotion	fear	It’s like the fear just followed you, even after it was done. What was going through your mind during all of that?
+congruent	sample_0166	guilt	4	Responder	dimension_term	effort	That must have been so frustrating, especially since you put so much effort into trying to make it work.
+congruent	sample_0168	sadness	3	Experiencer	dimension_term	effort	I don’t really know how to put it into words—it’s like I was holding everything together for so long, and now there’s this emptiness where all that effort used to go.
+congruent	sample_0184	joy	4	Responder	dimension_term	effort	That must feel so satisfying after all that effort. What was the toughest part of the day for you?
+congruent	sample_0187	sadness	1	Experiencer	gold	sad	I watched some of the sad cases of children in need. It's hard to sit here knowing there's nothing I can do to change what’s happening to them.
+congruent	sample_0191	joy	2	Responder	gold	happy	She must have been so excited to have you back. Sounds like such a warm, happy reunion.
+congruent	sample_0191	joy	3	Experiencer	gold	joy	It really was—she just threw herself into the moment, like nothing else mattered. You could feel her joy in every little movement.
+congruent	sample_0191	joy	4	Responder	gold	happiness	That sounds so full of life, like she was completely caught up in the happiness of seeing you. Must've been amazing to feel that energy.
+congruent	sample_0191	joy	5	Experiencer	gold	happiness	It was incredible—almost like her happiness spilled over and wrapped around me. Just being there with her felt so natural and grounding.
+congruent	sample_0191	joy	6	Responder	gold	joy	That sounds so comforting, like her joy became yours too. It must’ve been such a grounding moment to share with her.
+congruent	sample_0198	joy	2	Responder	gold	joyful	That’s incredible—it sounds like such a joyful and life-changing moment! What’s been the most special part of it so far?
+congruent	sample_0211	guilt	5	Experiencer	dimension_term	attention	I think it was a combination of him pulling away and me realizing I couldn’t keep holding everything together on my own. It felt like his attention was always somewhere else, and I started questioning if we were even moving in the same direction.
+congruent	sample_0211	guilt	6	Responder	dimension_term	effort	It sounds like you were putting in a lot of effort and felt like you were on different paths. What do you remember most about that time when things started to change?
+congruent	sample_0217	shame	3	Experiencer	other_emotion	fear	I think it’s the fear of what they might say or how they’ll see me—it feels easier to keep things as they are than to risk upsetting the balance.
+congruent	sample_0217	shame	4	Responder	other_emotion	fear	Yeah, that fear can make it really hard to take the first step. What’s the balance you’re worried about upsetting?
+congruent	sample_0220	shame	6	Responder	dimension_term	control	It sounds like you were on edge, just trying to keep things under control. How was he acting after you both moved away from the situation?
+congruent	sample_0226	sadness	1	Experiencer	dimension_term	attention	"I had to attend my grandmother's funeral.  
+
+It felt like every little detail demanded so much attention, and even then, there were things I couldn't quite piece together or fully control."
+congruent	sample_0226	sadness	1	Experiencer	dimension_term	control	"I had to attend my grandmother's funeral.  
+
+It felt like every little detail demanded so much attention, and even then, there were things I couldn't quite piece together or fully control."
+congruent	sample_0226	sadness	3	Experiencer	dimension_term	circumstances	I think it was the constant push to make everything just right for everyone, even when the circumstances weren't ideal. Balancing all of that while carrying my own sense of loss was definitely overwhelming.
+congruent	sample_0230	sadness	6	Responder	dimension_term	effort	It sounds like you’re putting so much effort into making sure everything is taken care of for everyone else. How has it been for you, juggling all of that?
+congruent	sample_0246	sadness	6	Responder	dimension_term	control	I get that—it’s wild how those little moments can feel so huge after the fact, but still totally out of your control.
+congruent	sample_0252	guilt	3	Experiencer	dimension_term	control	It does, and it makes me question what I’m doing with the resources I have control over.
+congruent	sample_0263	anger	2	Responder	dimension_term	effort	It really sounds like the lack of effort to fix that feels so frustrating to you. What happened?
+congruent	sample_0280	anger	2	Responder	gold	angry	It sounds like you're really angry about how disconnected those in power seem from the lives of the people their decisions impact. What stood out to you the most about what you saw?
+congruent	sample_0286	disgust	4	Responder	gold	disgusting	That sounds absolutely disgusting. How long has it been like that?
+congruent	sample_0291	anger	2	Responder	dimension_term	effort	That sounds really frustrating, like you’re putting in effort but getting left out of the loop. What happened that made you feel overlooked?
+congruent	sample_0294	disgust	2	Responder	gold	disgusting	That sounds absolutely disgusting. People can be so careless with stuff like that.
+congruent	sample_0294	disgust	4	Responder	dimension_term	responsibility	Yeah, it’s like they just dump the responsibility on whoever has to deal with the aftermath. That’s so frustrating.
+congruent	sample_0299	anger	4	Responder	dimension_term	attention	Sounds like you just let it be, even though it caught your attention. What made you decide not to step in?
+congruent	sample_0299	anger	5	Experiencer	dimension_term	effort	It didn’t seem worth the effort—some people just won’t care, no matter what you say.
+congruent	sample_0301	anger	1	Experiencer	dimension_term	control	Somebody nearly crashed into me driving a bus. I had to react so fast just to keep everything under control, and the way they were driving—it was like they didn't care about anyone else on the road.
+congruent	sample_0303	anger	2	Responder	dimension_term	control	That sounds really frustrating, like you're stuck taking the blame for something out of your control. What happened?
+congruent	sample_0305	fear	2	Responder	dimension_term	control	That sounds intense, like everything was completely out of control. What was that moment like for you?
+congruent	sample_0307	fear	2	Responder	dimension_term	control	That sounds terrifying, like everything just spiraled out of control in an instant. What stands out the most when you think about it?
+congruent	sample_0307	fear	3	Experiencer	dimension_term	attention	It’s the way the car came out of nowhere, like it wasn’t even paying attention to the road—I can’t stop trying to piece together how it got so close without me realizing.
+congruent	sample_0307	fear	5	Experiencer	dimension_term	control	Yeah, it’s the swerving—like the car wasn’t steady, like it could’ve been further away if the driver had just been more in control.
+congruent	sample_0308	disgust	6	Responder	dimension_term	responsibility	That’s so frustrating. It’s like nobody bothered to take responsibility for it.
+congruent	sample_0317	fear	6	Responder	dimension_term	attention	That moment with the wind sounds like it really grabbed your attention, like it made everything feel even more uncertain. What did you notice in the shadows?
+congruent	sample_0319	fear	6	Responder	dimension_term	attention	It’s so tough when the details just won’t come into focus like that. Do you think something might’ve pulled your attention away at the time?
+congruent	sample_0322	disgust	3	Experiencer	dimension_term	effort	Exactly! It’s such a small effort, but instead, it turns into this whole ordeal for whoever’s left to handle it.
+congruent	sample_0328	fear	4	Responder	dimension_term	control	Sounds like you were carrying a lot of pressure to stay in control the whole time. How did it feel when you finally got to the top?
+congruent	sample_0331	fear	1	Experiencer	dimension_term	attention	"On one of my first airline flights, we hit some air turbulence and the plane was bouncing up and down.  
+
+I couldn’t stop watching everything—the window, the crew, the other passengers—as if I could figure out what was going on if I just paid enough attention."
+congruent	sample_0334	disgust	3	Experiencer	dimension_term	effort	I took a very small bite, mostly out of respect for the effort and tradition behind it, but I couldn’t bring myself to go beyond that.
+congruent	sample_0338	fear	5	Experiencer	dimension_term	control	I kept watching the flight attendants, hoping their faces would give something away—like some kind of clue that things were under control—but it was impossible to tell.
+congruent	sample_0341	fear	4	Responder	dimension_term	attention	That must’ve put you on edge, not knowing what they might do. Did anything else about them catch your attention?
+congruent	sample_0348	fear	5	Experiencer	dimension_term	attention	It felt like the whole place was working against me—so much noise, so many people. I tried to get help, but it was like no one was paying attention. I just kept pushing through, aisle after aisle, hoping I wasn’t too late.
+congruent	sample_0349	disgust	2	Responder	gold	disgusting	Ugh, that sounds absolutely disgusting. It must've been horrible to deal with something that gross.
+congruent	sample_0353	anger	1	Experiencer	dimension_term	effort	"Someone I gave a job to lied about me to my boss and helped get me fired.  
+
+It’s exhausting to think about how much effort I’ve had to put into defending myself, only to feel like I’m shouting into a void where no one’s really listening or cares to check the facts."
+congruent	sample_0353	anger	2	Responder	dimension_term	attention	That sounds so draining, especially when it feels like no one’s paying attention to the truth. What’s been standing out the most to you about all of this?
+congruent	sample_0354	anger	3	Experiencer	dimension_term	attention	I just stood there, trying to catch their attention, but they kept busying themselves with other things, like I wasn’t even a priority.
+congruent	sample_0360	fear	1	Experiencer	gold	afraid	I lay awake during the night and kept hearing unusual sounds coming from downstairs, though I tried to rationalize them so as not to get up and investigate. Something about the way they came and went kept me on edge, like I was waiting for them to form into something I could understand—or something I should be afraid of.
+congruent	sample_0362	fear	3	Experiencer	dimension_term	control	I couldn’t let my mind wander for even a second—every step had to be planned, every handhold double-checked, or it felt like things could spiral out of control.
+congruent	sample_0366	anger	5	Experiencer	dimension_term	responsibility	I haven’t yet—it feels pointless, like they’ll just throw more generic answers at me instead of actually breaking it down or taking any responsibility for how confusing this all is.
+congruent	sample_0376	disgust	3	Experiencer	dimension_term	attention	It was the mix of seeing how badly he was hurt and watching the staff move with such purpose—like every second mattered. It kept pulling my attention, even though part of me wanted to look anywhere else.
+congruent	sample_0381	fear	3	Experiencer	dimension_term	control	The moment I jumped felt like letting go of control entirely, even though I'd tried so hard to keep everything in check. It was chaos—wind, motion, and the feeling of falling, all hitting at once.
+congruent	sample_0390	fear	3	Experiencer	dimension_term	attention	Yeah, it felt like I had to keep checking—like the second I stopped paying attention, something might change, and I wouldn’t be ready.
+congruent	sample_0398	fear	2	Responder	dimension_term	control	Yeah, that sounds really frustrating—especially if the dog wasn’t under control. What happened?
+congruent	sample_0400	shame	1	Experiencer	dimension_term	attention	I wish I could’ve held it back—I didn’t mean to draw attention like that.
+congruent	sample_0410	fear	1	Experiencer	gold	fear	Life is an unknown, and it's not knowing in life that brings me fear. I try to prepare, to anticipate, but it feels like no matter what I do, I'm always caught off guard.
+congruent	sample_0412	sadness	5	Experiencer	dimension_term	attention	She really was—she had this way of being present in everything without demanding attention, just quietly there. It’s strange how something so steady can leave such a big emptiness behind.
+congruent	sample_0440	shame	3	Experiencer	other_emotion	angry	I keep wondering what they thought—if they were angry, disgusted, or just brushed it off. I hate that I’ll never know, but honestly, I don’t think I deserve to.
+congruent	sample_0440	shame	3	Experiencer	other_emotion	disgusted	I keep wondering what they thought—if they were angry, disgusted, or just brushed it off. I hate that I’ll never know, but honestly, I don’t think I deserve to.
+congruent	sample_0476	anger	3	Experiencer	dimension_term	responsibility	I spent a good amount of time looking over the damage, hoping to find any clue that might point to who did it, but it seems like no one wants to take responsibility for their careless driving.
+congruent	sample_0481	fear	1	Experiencer	gold	fearing	Standing on the river bank at Cantley on Christmas Eve, about to take a photo, fearing falling in, I found myself intensely focused on capturing the perfect shot despite the slippery ground beneath me.
+congruent	sample_0493	joy	5	Experiencer	gold	happy	I think it was the way we all contributed to the vibe, but especially how my partner kept things light and fun—it felt like we were all in this happy bubble together.
+congruent	sample_0493	joy	6	Responder	gold	joyful	It sounds like your partner played a big role in creating that joyful atmosphere. How did that make the experience feel for you?
+congruent	sample_0495	joy	4	Responder	dimension_term	effort	It sounds like she really put in a lot of effort and thought into it. It's great to see her hard work paying off like this.
+congruent	sample_0496	guilt	5	Experiencer	dimension_term	control	It's the realization that I had complete control over my actions, yet I let myself indulge more than I should have. That’s what’s really sticking with me.
+congruent	sample_0496	guilt	6	Responder	dimension_term	control	It’s sticking with you that you had the control but still chose to indulge. What’s been going through your mind about that?
+congruent	sample_0512	disgust	5	Experiencer	dimension_term	attention	I didn’t say anything—I figured it was better not to give him more attention for it.
+congruent	sample_0517	disgust	3	Experiencer	dimension_term	effort	Exactly. It’s not like it takes much effort—just a bit of consideration for everyone else using the path.
+congruent	sample_0524	fear	3	Experiencer	dimension_term	attention	It’s the not knowing that’s the hardest—whether she’s going to pull through or if this is the end. Every little twitch or sound she makes feels like it could mean something, and I’m terrified I’ll miss it if I stop paying attention.
+congruent	sample_0525	anger	3	Experiencer	dimension_term	control	"""It was infuriating—he wasn’t even trying to control his dog, just watching like he wanted a reaction from me."""
+congruent	sample_0528	fear	1	Experiencer	gold	scared	"My youngest son went into hospital for another set of tests, and I was scared that it would be something life-threatening.  
+
+It’s unbearable not knowing—just waiting, watching every movement like it might hold an answer, but none of it does."
+congruent	sample_0530	guilt	3	Experiencer	dimension_term	effort	I did care, and that’s part of what makes it so hard—knowing I couldn’t be there as much as I wanted to. It feels like no amount of effort was ever going to be enough.
+congruent	sample_0540	fear	3	Experiencer	dimension_term	control	It was sudden, like it wanted to remind me how little control I actually had up there—every sway felt sharper than the last, and I kept adjusting, hoping I was doing enough to stay steady.
+congruent	sample_0548	sadness	1	Experiencer	other_emotion	happy	I didn’t hear from an old friend that I messaged to wish a Happy Christmas. I guess I keep wondering if they saw it or if something’s keeping them tied up.
+congruent	sample_0549	sadness	5	Experiencer	other_emotion	fears	It’s how deeply her fears seem tied to everything she’s been through—it’s like her past losses make the idea of taking on something fragile feel impossible for her.
+congruent	sample_0549	sadness	6	Responder	other_emotion	fears	That connection between her past and her fears sounds really striking. How do you see that playing out for her?
+congruent	sample_0551	sadness	6	Responder	gold	sad	Yeah, those routines become such a big part of your day—it must feel so strange and sad without him there waiting for you.
+congruent	sample_0553	joy	4	Responder	dimension_term	attention	Wow, it sounds like they really paid attention to what you like. What was it?
+congruent	sample_0555	joy	5	Experiencer	dimension_term	certainty	Afterward, I couldn’t stop replaying it in my head—his tone, the way it all felt so effortless but meaningful. It left me with this quiet certainty about us.
+congruent	sample_0556	guilt	3	Experiencer	dimension_term	attention	I think I just didn’t give it the attention it deserved—I saw what he needed, but I let myself brush past it too quickly.
+congruent	sample_0558	disgust	5	Experiencer	dimension_term	attention	He said it’s been uncomfortable, but he didn’t make a big deal about it until now. I just feel like it could’ve been caught earlier if we’d paid more attention.
+congruent	sample_0559	anger	2	Responder	dimension_term	effort	That does sound really frustrating, especially after all the effort she’s put into it. How are you feeling about him bringing that up?
+congruent	sample_0560	sadness	1	Experiencer	dimension_term	control	I discovered I have a health problem that although not too serious will limit my life a little and signifies I am getting old. I've started making changes to manage it, but it's unsettling to realize how much I have to adapt to something I can't control.
+congruent	sample_0560	sadness	2	Responder	dimension_term	control	That does sound unsettling, having to make those adjustments and face something that's out of your control. How are you feeling about the changes so far?
+congruent	sample_0560	sadness	5	Experiencer	dimension_term	effort	I think it’s the sense of having to adjust my expectations—things I thought would always be easy now take more planning or effort. It’s not something I ever really prepared for.
+congruent	sample_0563	disgust	6	Responder	other_emotion	sad	Yeah, it’s sad how stuff like that can make people hesitate to help those who really need it.
+congruent	sample_0564	anger	1	Experiencer	dimension_term	attention	It’s like he completely ignored what I said and kept pushing for attention anyway.
+congruent	sample_0564	anger	6	Responder	dimension_term	effort	Sounds like it took a lot of effort to stay on track with all that going on. Did you eventually get through what you were working on?
+congruent	sample_0570	guilt	5	Experiencer	dimension_term	effort	It’s the thought that someone put effort into making it look just right, and I might’ve ignored that care without really thinking it through.
+congruent	sample_0578	guilt	6	Responder	dimension_term	effort	Sounds like it’s really frustrating, like you’re putting in so much effort but still not getting anywhere. How do you handle it when it feels like that?
+congruent	sample_0582	disgust	6	Responder	dimension_term	attention	Totally, it does make you wonder if they’re skipping steps or just not paying attention.
+congruent	sample_0584	anger	6	Responder	dimension_term	responsibility	That’s a tough thing to witness, especially when it seems like no one wants to take responsibility. What did you end up doing in that moment?
+congruent	sample_0591	fear	1	Experiencer	dimension_term	control	It felt like everything was spiraling out of control—I tried to react, but nothing I did seemed to matter with how reckless they were.
+congruent	sample_0592	fear	2	Responder	dimension_term	control	It really sounds wild, like the storm’s in control of everything right now. What’s it like watching it all happen?
+congruent	sample_0593	sadness	1	Experiencer	gold	sad	I watched a sad film. It pulled me in completely, like every scene was designed to hold my attention without letting go.
+congruent	sample_0593	sadness	1	Experiencer	dimension_term	attention	I watched a sad film. It pulled me in completely, like every scene was designed to hold my attention without letting go.
+congruent	sample_0598	joy	3	Experiencer	dimension_term	effort	Honestly, it was how they connected it all to the effort I’ve put in over time—it felt really thoughtful, like they truly saw the impact I’ve been making.
+congruent	sample_0598	joy	6	Responder	dimension_term	effort	It’s great that they recognized the steady effort you’ve been putting in day after day. How does it feel looking back on all those contributions now?
+congruent	sample_0600	guilt	2	Responder	dimension_term	control	That sounds really heavy—it’s hard when it feels like that, even if it wasn’t really in your control. What’s been running through your mind about it?
+congruent	sample_0607	disgust	5	Experiencer	gold	disgusting	I don’t even know—I guess I just focused on getting it over with, one disgusting tray at a time, even though it felt like it would never end.
+congruent	sample_0608	fear	4	Responder	dimension_term	certainty	Sounds like you were searching for some kind of certainty but couldn’t find it. How did that leave you feeling in the moment?
+congruent	sample_0610	anger	3	Experiencer	dimension_term	attention	Honestly, I usually just let them unravel themselves. It’s not worth stepping in when it’s already clear to anyone paying attention what’s going on.
+congruent	sample_0611	anger	3	Experiencer	dimension_term	attention	I had to drop everything and spend hours mopping up water and trying to stop it from ruining the wood floors—every time I thought I was making progress, it felt like something else needed attention.
+congruent	sample_0611	anger	6	Responder	dimension_term	effort	That uncertainty must be so stressful, especially after all that effort. Do you think you’ll know soon if there’s more damage?
+congruent	sample_0613	joy	1	Experiencer	gold	happy	A Christmas present I had bought for someone was greatly appreciated. It's amazing how a simple choice can bring out such a genuine reaction—it felt like I really understood what would make them happy.
+congruent	sample_0617	fear	3	Experiencer	dimension_term	attention	The way the light kept shifting caught my attention the most—it felt like the city was alive, constantly changing, but just out of reach, like I couldn’t quite grasp the full picture no matter how hard I tried.
+congruent	sample_0622	disgust	2	Responder	gold	disgusting	Ugh, that sounds disgusting. Did you get a sense of how bad it was when you saw it?
+congruent	sample_0623	anger	2	Responder	dimension_term	effort	Yeah, that sounds really discouraging, especially after putting in the effort. What happened?
+congruent	sample_0628	joy	6	Responder	gold	joy	That must’ve felt amazing, like a rush of relief and joy all at once. Did you end up celebrating after that moment?
+congruent	sample_0631	fear	4	Responder	dimension_term	control	That sounds so unsettling, feeling like you had to stay on edge even though you couldn’t really control anything. What was it like for you when the ride finally ended?
+congruent	sample_0632	anger	5	Experiencer	dimension_term	effort	Honestly, it was watching the nurse work so meticulously while knowing that not everyone was taking it seriously—it felt like all that effort could be undermined so easily.
+congruent	sample_0643	fear	3	Experiencer	dimension_term	effort	It’s like walking in circles—every step takes effort, but I’m never sure if I’m any closer to being ready for what might happen.
+congruent	sample_0646	fear	5	Experiencer	dimension_term	control	It felt like walking a fine line—there was a strange calm in keeping control, but the edge of uncertainty was always there, pressing in.
+congruent	sample_0648	fear	6	Responder	dimension_term	control	That sounds really intense, like you were swept up in something you couldn’t control. What’s been on your mind about it since?
+congruent	sample_0650	anger	6	Responder	gold	angry	Yeah, it’s hard not to feel angry when the people making the decisions don’t have to deal with the fallout. What’s been on your mind the most about it?
+congruent	sample_0653	sadness	5	Experiencer	dimension_term	effort	I think it’s the sense of inevitability that stands out—how, even with so much effort and care, there was no way to change what was coming.
+congruent	sample_0663	joy	5	Experiencer	gold	joy	They were over the moon about these little doll sets—they couldn’t stop showing everyone and setting up all the tiny pieces. Watching how much joy they got from something so simple was such a highlight.
+congruent	sample_0668	joy	3	Experiencer	dimension_term	effort	She was thrilled, of course, but I think more than anything, she felt a sense of accomplishment—like all those late nights and effort really paid off.
+congruent	sample_0670	joy	4	Responder	dimension_term	effort	That sounds so fulfilling to witness, especially knowing how much effort he’s put in. What kind of things has he been most excited about with this new role?
+congruent	sample_0671	joy	1	Experiencer	dimension_term	effort	I passed my driving test on the third attempt. It feels like everything finally clicked into place, and all the effort leading up to this moment paid off exactly as I hoped.
+congruent	sample_0671	joy	6	Responder	dimension_term	control	That sounds like such a win, especially nailing something that had been tricky before. How did it feel in that moment when you realized you had it under control?
+congruent	sample_0674	joy	2	Responder	gold	happy	That’s so heartwarming—it must have felt incredible to see her that happy. What was it like when you found the cat?
+congruent	sample_0682	guilt	5	Experiencer	dimension_term	attention	She seemed pretty distracted, honestly, so I don’t think she paid much attention to me either way.
+congruent	sample_0687	joy	1	Experiencer	dimension_term	attention	I’d eventually finished a portrait of a relative's pet dog and was very satisfied with the likeness I had achieved. It’s amazing how much life you can bring out with the right blend of colors and attention to the tiniest details—there’s something so rewarding about seeing it all come together.
+congruent	sample_0688	anger	5	Experiencer	dimension_term	attention	I pointed out everything that was left undone, but it felt like I was talking to a wall—he barely reacted and kept his attention on the screen.
+congruent	sample_0693	joy	1	Experiencer	gold	happy	I watched my children open their Christmas presents and saw them being so happy and content. It’s incredible to see how everything came together so perfectly, like the moment was just meant to unfold this way.
+congruent	sample_0693	joy	3	Experiencer	gold	joy	Their faces—just the pure, unfiltered joy in their expressions. It felt like every little effort that went into making this day special was reflected right there in their laughter.
+congruent	sample_0693	joy	3	Experiencer	dimension_term	effort	Their faces—just the pure, unfiltered joy in their expressions. It felt like every little effort that went into making this day special was reflected right there in their laughter.
+congruent	sample_0694	joy	2	Responder	dimension_term	effort	That sounds really satisfying—like all the waiting and effort finally paid off. What do the roses look like?
+congruent	sample_0699	anger	5	Experiencer	dimension_term	control	I keep circling back to the idea that she wanted control, like she needed to dictate how we saw each other—maybe to keep things divided, or to make sure she stayed at the center of everything.
+congruent	sample_0699	anger	6	Responder	dimension_term	control	It sounds like you’re seeing a pattern in how she tried to influence things, almost like it was all about keeping herself in control. How does that realization sit with you?
+congruent	sample_0702	guilt	3	Experiencer	dimension_term	effort	I guess it’s the thought that maybe there was something small I could’ve done, and I chose not to, even though it wouldn’t have taken much effort.
+congruent	sample_0706	guilt	5	Experiencer	dimension_term	effort	Part of me feels like I should at least try the store—it’s better than doing nothing—but I also wonder if it’ll come across as rushed or thoughtless compared to waiting and putting real effort into something later.
+congruent	sample_0708	fear	1	Experiencer	dimension_term	attention	I walked alone at night and saw that someone was walking after me. It felt like every step I took was being mirrored, and I couldn’t shake the sense that they might be paying too much attention to where I was going.
+congruent	sample_0712	joy	6	Responder	gold	joy	That sounds like a great way to use it—something just for yourself that brings joy. What did you end up getting?
+congruent	sample_0725	joy	2	Responder	dimension_term	effort	That’s awesome, congrats! Sounds like all the effort and the right timing really paid off.
+congruent	sample_0726	disgust	1	Experiencer	other_emotion	angry	I read an article about a Trump voter who was angry that he wasn't hurting the people he was supposed to. It's unsettling how deeply some people tie their satisfaction to the suffering of others, as if that's the measure of success or justice.
+congruent	sample_0726	disgust	6	Responder	other_emotion	angry	Totally, it’s like a distraction tactic—keeping people angry at each other instead of looking at the bigger picture.
+congruent	sample_0732	anger	5	Experiencer	dimension_term	effort	It left me with this sinking feeling, like no matter how much effort I put in, it doesn’t really matter to them in the end.
+congruent	sample_0735	fear	4	Responder	dimension_term	control	Sounds like you were really focused, just trying to keep everything under control. Did it hold together in the end?
+congruent	sample_0738	sadness	4	Responder	dimension_term	effort	That foggy feeling sounds really draining. It’s like even small things take so much more effort now.
+congruent	sample_0740	sadness	1	Experiencer	gold	sad	I watched a sad movie. It felt like I knew where everything was heading, but I couldn’t look away—it just pulled me in completely.
+congruent	sample_0740	sadness	2	Responder	dimension_term	attention	Sounds like it really grabbed your attention, even though you saw it coming. What about it hit you the hardest?
+congruent	sample_0747	disgust	4	Responder	dimension_term	attention	Makes sense, no need to linger on something like that. Did anything else catch your attention while you were out?
+congruent	sample_0753	anger	5	Experiencer	dimension_term	effort	"""Exactly! You put in the effort, you plan ahead, and somehow it still feels like you never even had a chance."""
+congruent	sample_0753	anger	6	Responder	dimension_term	effort	"""Yeah, it’s like all that effort just gets thrown out the window—it’s so discouraging."""
+congruent	sample_0755	shame	6	Responder	dimension_term	control	Sounds like you were scrambling to keep it under control. Did she buy your answer?
+congruent	sample_0762	guilt	1	Experiencer	dimension_term	attention	I forgot my dad’s birthday once when I was younger. I still think about how a little more attention on my part could’ve made a difference.
+congruent	sample_0762	guilt	5	Experiencer	dimension_term	attention	I guess I wonder how I didn’t catch it sooner, especially with all the little hints that were there if I’d just paid closer attention.
+congruent	sample_0764	disgust	1	Experiencer	dimension_term	attention	I put my thumb into a mouldy potato when starting to prepare dinner. Honestly, I should have paid more attention to how those were stored—this is just gross.
+congruent	sample_0769	anger	5	Experiencer	other_emotion	scared	Maybe they were scared or unsure of what to do, but it’s hard not to feel frustrated knowing they had a chance to intervene and didn’t take it.
+congruent	sample_0774	anger	3	Experiencer	dimension_term	effort	It’s the sheer effort they put into hiding it—like every single detail was carefully buried to make sure I’d never find out.
+congruent	sample_0774	anger	4	Responder	dimension_term	effort	That must feel so overwhelming, knowing how much effort went into keeping it from you. What’s been going through your mind about that?
+congruent	sample_0776	anger	5	Experiencer	gold	anger	Relieved, mostly. It wasn’t enjoyable dealing with all that misplaced anger, but knowing I handled it professionally made it easier to move on.
+congruent	sample_0780	anger	2	Responder	gold	angry	That sounds so frustrating—having someone disrespect your space like that would make anyone angry. What happened when you noticed it?
+congruent	sample_0782	joy	5	Experiencer	dimension_term	effort	I kept thinking about how spot-on everything was and how much effort must’ve gone into making it all happen—it felt almost unreal in the best way.
+congruent	sample_0784	fear	5	Experiencer	dimension_term	control	I just focused on each moment—watching where I stepped, listening closely, trying to make sense of the sounds and the shifting shapes around me. It felt like the only way to stay in control.
+congruent	sample_0789	anger	6	Responder	dimension_term	control	Yeah, being stuck like that with no control is the absolute worst.
+congruent	sample_0799	sadness	6	Responder	dimension_term	effort	That sounds really overwhelming, like you were putting in so much effort and it didn’t make a difference. How did that feel in the moment?
+congruent	sample_0807	joy	1	Experiencer	gold	joy	My child loved their Christmas gift so much they were almost in tears of joy. Seeing their face light up like that made everything about the moment feel so right, like it all came together in the best possible way.
+congruent	sample_0807	joy	2	Responder	gold	joy	That sounds like such a beautiful moment—seeing that kind of pure joy must have felt amazing. What was the gift?
+congruent	sample_0808	shame	4	Responder	dimension_term	control	It sounds like you were focused on keeping things under control in the moment. What do you think might’ve led up to it?
+congruent	sample_0813	shame	3	Experiencer	dimension_term	attention	I kept wondering if it was something I’d done differently without realizing—like washing them wrong or maybe just not paying enough attention to changes over time.
+congruent	sample_0815	disgust	4	Responder	dimension_term	effort	That sounds so overwhelming, like you’re putting in effort and it’s barely making a dent. What was the worst part of it for you?
+congruent	sample_0817	fear	2	Responder	dimension_term	control	That sounds overwhelming, like everything was slipping out of control. What happened next?
+congruent	sample_0818	anger	4	Responder	dimension_term	effort	Ugh, that sounds exhausting, like you’re putting in all this effort and getting nothing back. How are you holding up with all that?
+congruent	sample_0829	disgust	3	Experiencer	dimension_term	responsibility	Exactly. It’s not asking much to take responsibility—it would spare everyone from having to deal with this kind of mess.
+congruent	sample_0832	anger	6	Responder	dimension_term	effort	That sounds really disheartening, like you’re putting in all this effort and not getting anything back. How does that leave you feeling about the whole situation?
+congruent	sample_0834	anger	5	Experiencer	dimension_term	effort	It left me feeling completely stuck, like nothing I said was going to make a difference no matter how much effort I put in.
+congruent	sample_0834	anger	6	Responder	dimension_term	effort	Feeling stuck like that sounds so discouraging, especially after putting in so much effort. What did you end up doing?
+congruent	sample_0837	anger	1	Experiencer	dimension_term	effort	It’s infuriating to know that all the effort I put in was brushed aside while someone else stood there reaping the benefits like it was theirs to claim.
+congruent	sample_0838	joy	4	Responder	dimension_term	attention	That sounds so peaceful, like you were in sync with the whole place. What caught your attention the most while you were there?
+congruent	sample_0839	fear	5	Experiencer	gold	fears	I kept imagining the worst, replaying scenarios in my head that I couldn’t confirm or dismiss, and every unanswered call just fed those fears more.
+congruent	sample_0839	fear	6	Responder	gold	fears	That sounds so overwhelming, with your fears growing every time you couldn’t get an answer. What did it feel like when those scenarios kept playing out in your mind?
+congruent	sample_0840	joy	2	Responder	gold	joyful	That sounds like such a meaningful and joyful gathering. It must have been amazing to have everyone there and share those moments together.
+congruent	sample_0840	joy	4	Responder	gold	happy	That’s so wonderful, it sounds like such a perfect day. It must have been great to see everyone so connected and happy.
+congruent	sample_0846	shame	3	Experiencer	dimension_term	control	It’s the uncertainty that’s been getting to me—trying to figure out if I’ve done something to make it worse or if it’s just something I had no control over from the start.
+congruent	sample_0861	joy	1	Experiencer	gold	happy	I watched my children open their Christmas presents and saw them so happy. It’s incredible how their unique little ways of doing things can make a moment feel so alive.
+congruent	sample_0861	joy	3	Experiencer	gold	joy	The way each of them approached their gifts—it was like watching their personalities unfold right in front of me, so distinct and yet equally full of joy.
+congruent	sample_0861	joy	4	Responder	dimension_term	attention	It’s amazing how their personalities shine through even in small moments like that. What were they doing that caught your attention?
+congruent	sample_0864	guilt	3	Experiencer	dimension_term	attention	At first, it didn’t even register—just another ordinary day—but then it hit me, and all I could think was how easily I could’ve avoided this if I’d just paid closer attention.
+congruent	sample_0882	anger	5	Experiencer	dimension_term	effort	It’s the fact that no matter how much effort I put in, it feels like the situation was set up to fail from the start, and there’s nothing I can do to change that.
+congruent	sample_0884	joy	1	Experiencer	gold	joy	I witnessed the joy on my children’s faces on Christmas morning. Watching them lose themselves in the magic of it all felt like stepping into a moment where everything was just as it should be.
+congruent	sample_0884	joy	3	Experiencer	gold	happiness	The way their laughter and excitement seemed to fill the whole room—it was like the air itself was alive with their happiness.
+congruent	sample_0884	joy	5	Experiencer	gold	joy	The way they hugged each other after opening their gifts—it was so natural, so unprompted, as if the joy they felt just had to be shared.
+congruent	sample_0886	anger	5	Experiencer	dimension_term	attention	It seems like they just didn’t pay enough attention or take the necessary steps when it mattered—basic diligence could have made all the difference.
+congruent	sample_0898	shame	3	Experiencer	other_emotion	afraid	I just stared at my script like it was the most important thing in the world. I couldn’t even glance up—I was too afraid of what I’d see if I did.
+congruent	sample_0903	joy	6	Responder	dimension_term	control	It must have been amazing to see him take control like that. How did it feel for you to see him handle things so independently?
+congruent	sample_0908	joy	2	Responder	dimension_term	effort	That’s awesome—you must feel so proud seeing all of that effort finally click for her. What’s been the best part about watching her get it?
+congruent	sample_0911	joy	4	Responder	dimension_term	effort	That must have felt incredible, seeing all that effort pay off like that. What stood out to you the most in that moment?
+congruent	sample_0913	joy	3	Experiencer	gold	happy	She kept it simple, just a cheerful little note wishing me a happy Valentine's Day, but somehow every word feels like it carries more weight because it’s hers.
+congruent	sample_0930	sadness	4	Responder	dimension_term	control	Yeah, that kind of thing really sticks with you. It’s hard to watch something so out of anyone’s control.
+congruent	sample_0931	shame	6	Responder	dimension_term	effort	Sounds like you decided it wasn’t worth the effort anymore. How did it feel staying on the sidelines?
+congruent	sample_0200	joy	6	Responder	dimension_term	effort	That must feel incredible, seeing all your effort come together like that. How does it feel to look at it now?
+congruent	sample_0475	disgust	5	Experiencer	other_emotion	fear	It’s almost as if they see it as some kind of game, completely disregarding the stress and fear they’re instilling in the dog—and the ripple effects it could have.
+congruent	sample_0475	disgust	6	Responder	other_emotion	sad	It’s really sad to think they might view it as a game. The impact on the dog and the community is definitely significant.
+congruent	sample_0485	disgust	5	Experiencer	dimension_term	control	I can't say for sure, but it feels like some mix of wanting control or attention, maybe even a way of venting their own frustrations at someone else. It’s hard to understand the mindset behind it.
+congruent	sample_0485	disgust	5	Experiencer	dimension_term	attention	I can't say for sure, but it feels like some mix of wanting control or attention, maybe even a way of venting their own frustrations at someone else. It’s hard to understand the mindset behind it.
+incongruent	sample_0126__to_anger	anger	6	Experiencer	dimension_term	effort	It does—especially when I think about how much effort we’ve had to put into everything since, trying to make up for what feels like their mistakes.
+incongruent	sample_0014__to_disgust	disgust	5	Responder	dimension_term	effort	After all the effort he put in, that must feel like such a careless way to handle it.
+incongruent	sample_0721__to_fear	fear	4	Experiencer	gold	scared	She kept saying she didn’t understand what she’d done wrong—it was like she was scared to go back out there again.
+incongruent	sample_0721__to_fear	fear	5	Responder	gold	afraid	She must have felt so unsure about what she did, especially if it made her afraid to go back.
+incongruent	sample_0372__to_guilt	guilt	6	Experiencer	dimension_term	effort	Pretty much—like she saw the driver pause too, but still didn’t make the effort to fold it up.
+incongruent	sample_0268__to_anger	anger	5	Responder	dimension_term	attention	It stuck with you how little attention they seemed to give during the visit.
+incongruent	sample_0115__to_sadness	sadness	6	Experiencer	dimension_term	control	Yeah, and I did look at it—again and again—but the more I thought about it, the more I realized it wasn’t about fixing anything, just this quiet shift neither of us had control over.
+incongruent	sample_0187__to_anger	anger	1	Responder	other_emotion	sad	I heard you’ve been watching some of those sad stories about kids who need help.
+incongruent	sample_0084__to_anger	anger	2	Experiencer	dimension_term	attention	He was right there, and then he wasn’t—I keep thinking if someone had just been paying a little more attention, maybe this wouldn’t have happened.
+incongruent	sample_0719__to_sadness	sadness	6	Experiencer	dimension_term	attention	Yeah, it’s like the car just carried itself along, and I wasn’t really paying attention to how much it picked up speed. It all happened so quickly.
+incongruent	sample_0661__to_anger	anger	3	Responder	dimension_term	attention	The sign must have really caught your attention, with how worn it looked.
+incongruent	sample_0101__to_anger	anger	3	Responder	dimension_term	effort	All that effort, and now the gear's just sitting there unused.
+incongruent	sample_0532__to_disgust	disgust	6	Experiencer	dimension_term	attention	No, it’s like it’s begging for attention, and honestly, I just don’t want to give it any.
+incongruent	sample_0742__to_sadness	sadness	3	Responder	dimension_term	attention	Like they've already decided everything, whether you're paying attention or not.
+incongruent	sample_0418__to_anger	anger	4	Experiencer	dimension_term	attention	Exactly. A baby choking isn’t something that just happens out of nowhere—someone wasn’t paying attention to what they were doing.
+incongruent	sample_0776__to_fear	fear	2	Experiencer	other_emotion	anger	Yeah, he came in already fuming, like the kind of anger that’s just waiting for an outlet, and I guess I was just the one standing there.
+incongruent	sample_0348__to_anger	anger	6	Experiencer	dimension_term	attention	And that employee by the entrance, blocking everything with their cart—why was no one paying attention to what was happening around them?
+incongruent	sample_0757__to_anger	anger	6	Experiencer	dimension_term	effort	Yeah, it’s like all the effort I put into packing everything so carefully didn’t mean anything when they just went ahead without me.
+incongruent	sample_0341__to_anger	anger	6	Experiencer	dimension_term	attention	It did, especially with how they’d glance over, like they were sizing me up or deciding if I was worth their attention.
+incongruent	sample_0578__to_sadness	sadness	2	Experiencer	other_emotion	angry	Yeah, they get angry, and I get it—there’s always something they need that I can’t quite make happen.
+incongruent	sample_0578__to_sadness	sadness	5	Responder	dimension_term	effort	Like all the effort still doesn’t make a dent in it.
+incongruent	sample_0785__to_sadness	sadness	3	Responder	dimension_term	control	Things must have felt pretty out of control if it all blurred together like that.
+incongruent	sample_0870__to_anger	anger	4	Experiencer	dimension_term	attention	Yeah, and the worst part is I know I had a moment where I could’ve stopped and paid attention, but I didn’t.
+incongruent	sample_0885__to_sadness	sadness	5	Responder	dimension_term	attention	Sounds like she was really paying attention to what was going on.
+incongruent	sample_0843__to_sadness	sadness	4	Experiencer	dimension_term	attention	It is—watching it streak down the glass in these weird, crooked lines kind of pulls your attention without meaning to.
+incongruent	sample_0448__to_disgust	disgust	5	Responder	dimension_term	attention	Like it was demanding attention, whether you wanted it or not.
+incongruent	sample_0817__to_anger	anger	6	Experiencer	dimension_term	attention	Exactly—every time it shifted, I couldn’t stop thinking about how this could’ve been prevented if someone had just paid more attention earlier.
+incongruent	sample_0736__to_shame	shame	4	Experiencer	dimension_term	attention	Yeah, and I couldn't stop thinking about how I’d brushed off those conversations about the violence before—like it wasn’t worth my attention.
+incongruent	sample_0570__to_sadness	sadness	6	Experiencer	dimension_term	attention	Exactly—everything around it felt so messy, like no one was paying attention to what was there anyway.
+incongruent	sample_0676__to_anger	anger	4	Experiencer	dimension_term	control	Exactly, and every second I stood there felt like it might tip everything further out of control.
+incongruent	sample_0676__to_anger	anger	6	Experiencer	dimension_term	attention	It did—because no matter where I turned my attention, something else felt like it was slipping away.
+incongruent	sample_0584__to_guilt	guilt	4	Experiencer	dimension_term	attention	Yeah, and I keep thinking—if I’d paid attention sooner, maybe I could’ve done something about it before it got to this point.
+incongruent	sample_0742__to_guilt	guilt	2	Experiencer	dimension_term	effort	Yeah, and I can’t help but think if I’d put more effort in earlier, I wouldn’t feel so stuck just going along with what they’re saying now.
+incongruent	sample_0650__to_fear	fear	4	Experiencer	dimension_term	control	And the longer it drags on, the more it feels like everyone else is stuck waiting for decisions they have no control over.
+incongruent	sample_0525__to_fear	fear	2	Experiencer	dimension_term	control	He laughed like it was all some kind of joke, but I couldn’t tell if he even had control of his dog or cared what might happen.
+incongruent	sample_0390__to_anger	anger	3	Responder	dimension_term	effort	Sounds like you put in a lot of effort to prepare, only for it to turn out less serious than expected.
